@@ -1,11 +1,12 @@
 # Co-ordinated Sciences · Paper 4 second paper (2/2)
 
-> **Goal:** Finish the 0654 Paper 4 you started last session, working for exactly the remaining 60 minutes of its 2 hours under exam conditions, so the whole paper is ready to mark.
+> **Goal:** Finish the 0973 Paper 4 you started last session, working for exactly the remaining 60 minutes of its 2 hours under exam conditions, so the whole paper is ready to mark.
 
 ## Before you start
 
 - The sealed Paper 4 from last session (Co-ordinated Sciences · Paper 4 second paper (1/2)). Do **not** reread the questions you already answered until the last 5 minutes.
 - Mark scheme and examiner report stay put away — you mark next session.
+- **Mock scope:** as last session, skip any Physics question on nuclear or space physics (not in your P1–P4 mock); cross it out and note its marks.
 - **Timer:** 60 minutes. Together with last session this makes the full **2 hours** of the real paper.
 - **Equipment:** black pen, pencil, ruler, protractor, scientific calculator, rubber. Quiet room, phone off, no notes.
 
@@ -54,6 +55,6 @@ Physics facts often needed in the second half of the paper:
 - Transformer: Vp ÷ Vs = Np ÷ Ns; IpVp = IsVs; high voltage → low current → less power lost (P = I²R).
 - Generator: e.m.f. maximum when the coil is parallel to the field, zero when perpendicular; faster rotation → higher peaks and higher frequency.
 - Motor: turning effect increased by more turns, larger current, stronger field; split-ring commutator reverses the current every half turn.
-- α: helium nucleus, most ionising, stopped by paper. β: electron, stopped by a few mm of aluminium. γ: EM radiation, reduced by thick lead.
-- α-decay: A − 4, Z − 2. β-decay: A same, Z + 1 (neutron → proton + electron).
-- Star life cycle: small mass → red giant → white dwarf + planetary nebula; large mass → red supergiant → supernova → neutron star (very large mass → black hole).
+- Lens: real image where rays meet (inverted); virtual image where rays only appear to come from (upright, magnifying glass). Ray through the centre goes straight on.
+- TIR: only from glass/water towards air **and** angle of incidence greater than the critical angle.
+- EM spectrum (increasing frequency): radio, microwaves, infrared, visible, ultraviolet, X-rays, gamma; all travel at 3.0 × 10⁸ m/s in a vacuum.

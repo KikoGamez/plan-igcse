@@ -89,7 +89,7 @@ footer span{display:block;font:500 .72rem var(--f-mono);color:var(--muted);text-
 <script src="practice.js"></script>
 <script>
 (function(){
-const SUBJ={math:['Maths',20,7],stats:['Statistics',9,4],bio:['Biology',13,4],chem:['Chemistry',13,4],phys:['Physics',12,4],bus:['Business',12,4],eng:['English',12,5],fr:['French',10,4],spa:['Spanish',6,2],geo:['Geography',12,4],cs:['Computer Science',12,4],ger:['German',12,4],music:['Music',12,4],art:['Art and Design',12,4],pe:['Physical Education',12,4]};
+const SUBJ={"math": ["Maths", ["math-r1-01", "math-r1-02", "math-r1-03", "math-r1-04", "math-r1-05", "math-r1-06", "math-r1-07", "math-r1-08", "math-r1-09", "math-r1-10", "math-r1-11", "math-r1-22", "math-r1-12", "math-r1-13", "math-r1-14", "math-r1-15", "math-r1-16", "math-r1-21", "math-r1-17", "math-r1-18", "math-r1-19", "math-r1-20"], ["math-r2-01", "math-r2-02", "math-r2-03", "math-r2-04", "math-r2-05", "math-r2-06"]], "stats": ["Statistics", ["stats-r1-01", "stats-r1-02", "stats-r1-03", "stats-r1-04", "stats-r1-05", "stats-r1-10", "stats-r1-06", "stats-r1-07", "stats-r1-09", "stats-r1-11", "stats-r1-12"], ["stats-r2-01", "stats-r2-02", "stats-r2-03"]], "bio": ["Biology", ["bio-r1-01", "bio-r1-02", "bio-r1-03", "bio-r1-04", "bio-r1-05", "bio-r1-06", "bio-r1-07", "bio-r1-08", "bio-r1-10", "bio-r1-09", "bio-r1-11", "bio-r1-12", "bio-r1-14"], ["bio-r2-01", "bio-r2-02", "bio-r2-03"]], "chem": ["Chemistry", ["chem-r1-01", "chem-r1-02", "chem-r1-03", "chem-r1-04", "chem-r1-05", "chem-r1-06", "chem-r1-07", "chem-r1-08", "chem-r1-09", "chem-r1-10", "chem-r1-11", "chem-r1-12", "chem-r1-13"], ["chem-r2-01", "chem-r2-02", "chem-r2-03"]], "phys": ["Physics", ["phys-r1-01", "phys-r1-02", "phys-r1-03", "phys-r1-04", "phys-r1-05", "phys-r1-06", "phys-r1-07", "phys-r1-08", "phys-r1-09", "phys-r1-10", "phys-r1-11"], ["phys-r2-01", "phys-r2-02", "phys-r2-03"]], "bus": ["Business", ["bus-r1-01", "bus-r1-02", "bus-r1-03", "bus-r1-04", "bus-r1-05", "bus-r1-06", "bus-r1-07", "bus-r1-13", "bus-r1-08", "bus-r1-09", "bus-r1-12"], ["bus-r2-01", "bus-r2-02", "bus-r2-03", "bus-r2-04"]], "eng": ["English", ["eng-r1-01", "eng-r1-08", "eng-r1-13", "eng-r1-09", "eng-r1-10", "eng-r1-11", "eng-r1-14", "eng-r1-12"], ["eng-r2-01", "eng-r2-02", "eng-r2-03", "eng-r2-04", "eng-r2-05"]], "fr": ["French", ["fr-r1-01", "fr-r1-02", "fr-r1-03", "fr-r1-04", "fr-r1-05", "fr-r1-11", "fr-r1-12", "fr-r1-13", "fr-r1-06", "fr-r1-07", "fr-r1-09", "fr-r1-10"], ["fr-r2-01", "fr-r2-03", "fr-r2-04"]], "spa": ["Spanish", ["spa-r1-01", "spa-r1-04", "spa-r1-05", "spa-r1-06", "spa-r1-07"], ["spa-r2-01", "spa-r2-02"]], "geo": ["Geography", ["geo-r1-01", "geo-r1-02", "geo-r1-03", "geo-r1-04", "geo-r1-05", "geo-r1-06", "geo-r1-07", "geo-r1-08", "geo-r1-09", "geo-r1-10", "geo-r1-11", "geo-r1-12"], ["geo-r2-01", "geo-r2-02", "geo-r2-03", "geo-r2-04"]], "cs": ["Computer Science", ["cs-r1-01", "cs-r1-02", "cs-r1-03", "cs-r1-04", "cs-r1-05", "cs-r1-06", "cs-r1-07", "cs-r1-08", "cs-r1-09", "cs-r1-10", "cs-r1-11", "cs-r1-12"], ["cs-r2-01", "cs-r2-02", "cs-r2-03", "cs-r2-04"]], "ger": ["German", ["ger-r1-01", "ger-r1-02", "ger-r1-03", "ger-r1-04", "ger-r1-05", "ger-r1-06", "ger-r1-07", "ger-r1-08", "ger-r1-09", "ger-r1-10", "ger-r1-11", "ger-r1-12"], ["ger-r2-01", "ger-r2-02", "ger-r2-03", "ger-r2-04"]], "music": ["Music", ["music-r1-01", "music-r1-02", "music-r1-03", "music-r1-04", "music-r1-05", "music-r1-06", "music-r1-07", "music-r1-08", "music-r1-09", "music-r1-10", "music-r1-11", "music-r1-12"], ["music-r2-01", "music-r2-02", "music-r2-03", "music-r2-04"]], "art": ["Art and Design", ["art-r1-01", "art-r1-02", "art-r1-03", "art-r1-04", "art-r1-05", "art-r1-06", "art-r1-07", "art-r1-08", "art-r1-09", "art-r1-10", "art-r1-11", "art-r1-12"], ["art-r2-01", "art-r2-02", "art-r2-03", "art-r2-04"]], "pe": ["Physical Education", ["pe-r1-01", "pe-r1-02", "pe-r1-03", "pe-r1-04", "pe-r1-05", "pe-r1-06", "pe-r1-07", "pe-r1-08", "pe-r1-09", "pe-r1-10", "pe-r1-11", "pe-r1-12"], ["pe-r2-01", "pe-r2-02", "pe-r2-03", "pe-r2-04"]]};
 const MON=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
 const DOW=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
 const q=new URLSearchParams(location.search);
@@ -105,7 +105,7 @@ back.addEventListener('click',e=>{if(ret&&ret.url){e.preventDefault();location.h
 const m=id.match(/^([a-z]+)-(r1|r2)-(\d\d)$/);
 const subj=m?m[1]:(id.startsWith('f-')?null:null);
 const meta=[];
-if(m&&SUBJ[m[1]]){meta.push(`<span class="pill" style="background:var(--c-${m[1]})">${SUBJ[m[1]][0]}</span>`);meta.push(`<span class="pill ghost">${m[2]==='r1'?'Round 1 · topic '+(+m[3]):'Round 2 · revision'}</span>`)}
+if(m&&SUBJ[m[1]]){meta.push(`<span class="pill" style="background:var(--c-${m[1]})">${SUBJ[m[1]][0]}</span>`);{const L1=SUBJ[m[1]][1],ix=Array.isArray(L1)?L1.indexOf(id):+m[3]-1;meta.push(`<span class="pill ghost">${m[2]==='r1'?(ix>=0?'Round 1 · topic '+(ix+1):'Round 1 · June (not in the mock)'):'Round 2 · revision'}</span>`)}}
 else meta.push(`<span class="pill" style="background:var(--c-mix)">${id.startsWith('f-')?'Final sprint':'Plan'}</span>`);
 if(/^\d{4}-\d\d-\d\d$/.test(d)){const x=new Date(d+'T12:00:00');meta.push(`<span class="pill ghost">${DOW[x.getDay()]} ${x.getDate()} ${MON[x.getMonth()]} ${x.getFullYear()}</span>`)}
 meta.push('<span class="pill ghost">60 min</span>');
@@ -139,14 +139,14 @@ if(id==='weekly-review'&&topics.length){
 // Previous / next session in the same subject
 if(m&&SUBJ[m[1]]){
   const [name,n1,n2]=SUBJ[m[1]];const seq=[];
-  for(let i=1;i<=n1;i++)seq.push(`${m[1]}-r1-${String(i).padStart(2,'0')}`);
-  for(let i=1;i<=n2;i++)seq.push(`${m[1]}-r2-${String(i).padStart(2,'0')}`);
-  const i=seq.indexOf(id);const out=[];
+  if(Array.isArray(n1))seq.push(...n1);else for(let i=1;i<=n1;i++)seq.push(`${m[1]}-r1-${String(i).padStart(2,'0')}`);
+  if(Array.isArray(n2))seq.push(...n2);else for(let i=1;i<=n2;i++)seq.push(`${m[1]}-r2-${String(i).padStart(2,'0')}`);
+  const i=seq.indexOf(id);const out=[];if(i<0){document.getElementById('pager').innerHTML='';}else{
   const link=(t,label,align)=>{const a=`<a href="session.html?id=${t}&lang=${lang}" style="text-align:${align}"><span>${label}</span><b data-t="${t}">${t}</b></a>`;return a};
   out.push(i>0?link(seq[i-1],'Previous '+name+' session','left'):'<i></i>');
   if(i<seq.length-1)out.push(link(seq[i+1],'Next '+name+' session','right'));
   const p=document.getElementById('pager');p.innerHTML=out.join('');
-  p.querySelectorAll('b[data-t]').forEach(b=>fetch('content/'+b.dataset.t+'.md').then(r=>r.ok?r.text():'').then(md=>{const f=firstLine(md);if(f)b.textContent=f}));
+  p.querySelectorAll('b[data-t]').forEach(b=>fetch('content/'+b.dataset.t+'.md').then(r=>r.ok?r.text():'').then(md=>{const f=firstLine(md);if(f)b.textContent=f}));}
 }
 })();
 </script>

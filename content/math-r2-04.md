@@ -4,7 +4,7 @@
 
 ## Before you start
 
-- **Paper:** a Cambridge IGCSE Mathematics 0580 **Paper 4 (Extended)** from the 2025 syllabus onwards — e.g. May/June 2026, Oct/Nov 2025 or May/June 2025 (variant 41, 42 or 43), or the 2025 specimen Paper 4. Choose one you have **not** done, ideally from the same series as your Paper 2 so you can compare.
+- **Paper:** a Cambridge IGCSE (9–1) Mathematics 0980 **Paper 4 (Extended, calculator)** from the 2025 syllabus onwards — e.g. May/June 2026, Oct/Nov 2025 or May/June 2025, or the 2025 specimen Paper 4. A 0580 Paper 4 (variant 41, 42 or 43) from the same years is equally good: same content and format. Choose one you have **not** done, ideally from the same series as your Paper 2 so you can compare.
 - Older Paper 4s (before 2025) were 2 h 30 min and 130 marks. If you must use one, allow about 1.2 minutes per mark and expect it to take longer than two sessions.
 - **Mark scheme:** downloaded but closed until session 6.
 - **Calculator:** your scientific calculator (the one you will use in the exam), in **degree** mode. Check: sin 30 = 0.5.

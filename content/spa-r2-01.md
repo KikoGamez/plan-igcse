@@ -1,73 +1,54 @@
-# Past paper · Paper 1 condensed
+# Past paper · Section A directed writing timed
 
-> **Goal:** do the core of a real Paper 1 Reading in 45 minutes under exam conditions, then mark it with the official mark scheme in 15 minutes.
+> **Goal:** write a full Section A answer from a real 0502 writing paper (speech, letter or article on two texts, 250–350 words) under exam conditions in 50 minutes, then mark it with the official band tables in 10 minutes.
 
 ## Before you start
 
-- **Paper:** a recent 0502 Paper 1 (e.g. May/June or Oct/Nov 2024 or 2025) that you have **not** done before, with its **insert** (the reading texts) and **mark scheme**. Get them from your teacher or the school's Cambridge resources; if none is available, ask your teacher for a specimen paper for the current syllabus.
-- Timer, two pens, a highlighter, your error log.
+- **Paper:** a 0502 Paper 2 *Directed Writing and Composition* that you have **not** done (e.g. a 2024 or 2025 series, or the specimen paper for the current syllabus), with its **insert** (the two texts) and **mark scheme**. Ask your teacher or use the school's Cambridge resources.
+- Timer, two pens, a highlighter, a blank sheet for the plan, your error log, and the band tables from spa-r1-04.
 - No dictionary — the real exam does not allow one.
-- Read the **front page** first: duration, total marks, number of questions, word guidance. Write these down; they are your reference for the mock.
+- Read the **front page**: 2 hours, 80 marks, answer one question from each section. Section A is compulsory.
 
 ## Exam format reminder
 
-- Paper 1 Reading is typically a **2-hour** paper (confirm on the front page) based on several unseen texts in an insert.
-- It tests: **comprehension** of explicit and implicit meaning (short questions), a **summary** in your own words, **analysis of the writer's language** and its effect, and an **extended response to reading** (e.g. letter, diary, speech, interview based on a text).
-- Reading time is included — no separate reading time is given.
-- Rough timing in the full exam: allocate time **in proportion to the marks** (about 1.3–1.5 minutes per mark), leaving 5 minutes to check.
+- Section A: **two texts on a common theme** (650–750 words in total) in the insert.
+- Task: a discursive, argumentative or persuasive **speech, letter or article** that **evaluates the opinions of both texts** and gives **your own opinion**; sometimes with given opening words.
+- About **250–350 words**; **40 marks = 15 reading + 25 writing**.
+- In the real exam allow about **60 minutes** (10 plan · 40 write · 10 check). Today is a slightly faster rehearsal.
 
 ## How to do it
 
-This is a **condensed** session: you will not finish the whole paper. Choose the sections that give the most practice.
-
 | Time | What to do |
 |---|---|
-| 0–3 min | Read the front page and all the questions. Note the marks for each part. |
-| 3–18 min | **Comprehension questions** on the first text: read the text, then answer. |
-| 18–33 min | **Summary** (plan in note form in your own words → write in continuous prose). |
-| 33–45 min | **Writer's language question**: choose words/phrases, write meaning + effect. *(Alternatively, if this is your weakest area, swap this block for the extended response plan + first half.)* |
-| 45–60 min | **Mark** with the mark scheme (see checklist below). |
+| 0–8 min | Read the task first: underline **form, audience, purpose, register** and the two bullet points. Then read both texts, highlighting ideas (explicit) and attitudes, bias, gaps and contradictions (implicit). |
+| 8–13 min | Plan with the template: evaluation table (idea → ¿pruebas? ¿generaliza? ¿interés? ¿contradicción?), your final opinion, five paragraphs. |
+| 13–45 min | Write. Check the time at paragraph 3 (≈ 25 min). Aim for ≈ 300 words. |
+| 45–50 min | Proofread with the routine from spa-r1-06 (tildes, ¿ ¡, commas, dos puntos in letters, agreement); count words. |
+| 50–60 min | **Mark** with the mark scheme (checklist below). |
 
-Do the remaining question(s) in another session or as homework under timed conditions, so that you have attempted the whole paper before the mock.
+## Exam technique for this section
 
-## Exam technique for this paper
-
-**Comprehension**
-- One point per mark; for [2] give two clearly different ideas.
-- When asked *con sus propias palabras*, paraphrase — copying is not credited.
-- Stay within the lines/paragraphs named.
-
-**Summary**
-- Underline the **focus**; select only relevant ideas.
-- No introduction, examples, quotations or personal opinions.
-- Continuous prose, grouped ideas, linking words, within the word guidance.
-
-**Writer's language**
-- Short quotations; for each: **meaning** in context + **effect** on the reader (connotations, atmosphere).
-- Naming a device without explaining it earns little.
-- Cover all the paragraphs indicated; quality beats quantity.
-
-**Extended response**
-- Adopt the voice and form asked for (e.g. you are a character writing a diary).
-- Use and **develop** details from the text — infer feelings and reasons, do not just retell.
-- Cover **all** bullet points in the task, roughly equally.
-- Register appropriate to the form and audience.
+- Cover **both** bullet points: evaluate **both** texts and give your own opinion.
+- **Evaluate**, don't retell: *este argumento resulta poco convincente porque…*, *el texto B ofrece datos más sólidos…*, *ninguno de los dos tiene en cuenta que…*.
+- Organise by **topic**, comparing A and B, rather than following the order of the texts.
+- **Own words**: a few short quotations as evidence at most.
+- Form conventions: speech (direct address, rhetorical questions, *Muchas gracias por su atención*); letter (*Señor director:* / *Estimado/a…:* … *Atentamente,*); article (title, voice, rhetorical questions).
+- A clear opinion from the introduction to the conclusion; end with a call to action if it is a speech or letter.
 
 ## Checklist while marking
 
-- Mark **strictly**: if the mark scheme says a point must be in your own words and you copied it, no mark.
-- For comprehension: tick each point that matches the mark scheme's list; note alternatives accepted.
-- For the summary: count the content points you hit; then judge the writing (own words, concision, organisation) against the level descriptors.
-- For the language question: for each choice, did you give meaning **and** effect? Compare your best explanation with the scheme's indicative content; place yourself in a level.
-- Record in your **error log**: question type · what went wrong (e.g. *copied phrase*, *only one idea for [2]*, *effect too generic*, *missed tilde*) · the fix for next time.
-- Count spelling/accent errors in your answers: this matters for the writing marks.
+- Use the **two tables separately**: reading (/15) and writing (/25). Read the descriptors, choose the level that **best fits**, then the mark within it.
+- Reading: list every idea you used from each text. Did you evaluate each one? Did you use **implicit** meanings (attitudes, bias, what is missing) and compare the texts? If you mostly retold them, you are at level 3 (5–6) or below.
+- Compare your ideas with the mark scheme's lists of ideas and possible evaluations: which strong evaluation did you miss?
+- Writing: did you follow the texts' order or reuse their words (level 3 or below)? Is the register consistent? Count spelling, accent and punctuation errors per paragraph.
+- Error log: weakness (e.g. *no evaluation of text A*, *register slips*, *missing dos puntos*, *only 220 words*) · one concrete fix · one sentence rewritten correctly.
 
 ## Quick-fire revision
 
-- *Explique con sus propias palabras* = paraphrase.
-- Marks in brackets = number of points needed.
-- Summary: focus → select → reword → group → write. No introduction or opinion.
-- Language: quote short · meaning · effect · connotation · overall atmosphere.
-- Extended response: voice, all bullets, develop with inference, correct form.
-- Tildes in past tense (*llegó, miró*), interrogatives in indirect questions (*no sabía qué hacer*), opening ¿ ¡.
-- Leave 5 minutes to proofread.
+- F-A-P-R and both bullet points before writing.
+- Evaluate, compare, conclude; both texts, own words.
+- Only speech, letter or article in this section.
+- 250–350 words; 15 reading + 25 writing.
+- Carta formal: *Estimado/a señor/a…:* — dos puntos; *Atentamente,*.
+- No tilde: *solo, este, guion, fue, dio, ti*. Tilde: *más, aún* (= todavía), *qué/cómo* in indirect questions, *país, río*.
+- Leave time to proofread.

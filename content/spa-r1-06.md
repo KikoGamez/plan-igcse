@@ -1,6 +1,6 @@
 # Spelling, accents and punctuation
 
-> **In the exam:** accuracy (ortografía, acentuación, puntuación, gramática) counts in **every** writing answer: the summary and extended response in Paper 1, and the directed writing and composition in Paper 2. Missing tildes and comma errors are among the most frequent reasons strong content drops a band. The rules below follow the current RAE/ASALE *Ortografía* (2010).
+> **In the exam:** accuracy (ortografía, acentuación, puntuación, gramática) is assessed in **both** answers of the writing paper: it is part of the **25 writing marks** of the directed writing (E5, together with vocabulary, structure and register) and of the **24 style and accuracy marks** of the composition. The band descriptors move from *almost always accurate* (top) through *occasional minor errors*, *some errors* and *frequent errors* to *persistent errors that impede communication* — so missing tildes and comma errors can drop strong content a whole band. The rules below follow the current RAE/ASALE *Ortografía* (2010).
 
 ## What you need to know
 
@@ -11,6 +11,7 @@
 - Know what **no longer** takes a tilde (*solo, este, guion, fue, ti*).
 - Punctuate correctly: comma, punto y coma, dos puntos, **¿ ¡**, raya in dialogue, comillas «».
 - Avoid common confusions: *haber/a ver, porque/por qué, sino/si no, hecho/echo, hay/ahí/ay*.
+- Know how accuracy is banded in the writing paper and **proofread** in the last 10 minutes of each section with a fixed checklist.
 
 ## Notes
 
@@ -108,6 +109,26 @@ The raya opens each speech turn and frames the narrator's comment; if the speech
 | **hecho** | de *hacer* / sustantivo | *He hecho los deberes. Un hecho histórico.* |
 | **echo** | de *echar* | *Te echo de menos.* |
 | **hay / ahí / ay** | verbo / lugar / exclamación | *Hay un gato ahí. ¡Ay, qué susto!* |
+
+### 9. Accuracy in the mark scheme and a 10-minute proofreading routine
+
+| Accuracy in the descriptors | Roughly what it looks like on your page | Directed writing (writing /25) | Composition (style and accuracy /24) |
+|---|---|---|---|
+| casi siempre precisas | 0–2 slips in the whole answer | level 6 (22–25) | level 6 (21–24) |
+| generalmente precisas, errores menores ocasionales | a slip every paragraph or so | level 5 (18–21) | level 5 (17–20) |
+| generalmente precisas, algunos errores | 2–3 errors per paragraph | level 4 (14–17) | level 4 (13–16) |
+| errores frecuentes, a veces graves | errors in most sentences | level 3 (10–13) | level 3 (9–12) |
+| errores persistentes | errors everywhere; meaning sometimes unclear | levels 1–2 | levels 1–2 |
+
+*(The "roughly" column is a guide, not an official rule: examiners judge the whole answer and place it in the level that fits best, together with vocabulary, structure and register.)*
+
+**Proofreading routine (last 10 minutes of each section):**
+1. **Tildes in verbs:** every past tense (*llegó, miró, salí*), every *había, sentía, oía*.
+2. **Tildes in short words:** *más, también, está, aún, qué/cómo* in questions (direct and indirect), *él/tú/mí/sé*.
+3. **Opening signs:** every *?* and *!* has its *¿ ¡*.
+4. **Commas:** none between subject and verb; commas around incisos and vocativos.
+5. **Form-specific punctuation:** *dos puntos* after the greeting of a letter; **raya** in dialogue.
+6. **Agreement:** gender/number of adjectives; verb with subject.
 
 ## Key terms and definitions
 

@@ -1,6 +1,6 @@
 # Motion and graphs
 
-> **In the exam:** In Co-ordinated Sciences 0654 (Extended) Physics questions sit alongside Biology and Chemistry in every paper. Paper 2 (Multiple Choice, 45 min, 40 questions across all three sciences): expect 1–3 items on motion (reading distance–time or speed–time graphs, scalar vs vector, average speed). Paper 4 (Theory, 2 h, 120 marks): a motion part often opens a Physics question, typically 4–8 marks (speed–time graph, gradient = acceleration, area = distance, explaining a falling object with drag). Paper 6 (Alternative to Practical, 1 h 30 min, 60 marks): timing motion or oscillations (pendulums, rolling balls), measuring multiples, plotting graphs and finding gradients.
+> **In the exam:** In Co-ordinated Sciences 0973 (Extended) Physics questions sit alongside Biology and Chemistry in every paper. Paper 2 (Multiple Choice, 45 min, 40 questions across all three sciences): expect 1–3 items on motion (reading distance–time or speed–time graphs, scalar vs vector, average speed). Paper 4 (Theory, 2 h, 120 marks): a motion part often opens a Physics question, typically 4–8 marks (speed–time graph, gradient = acceleration, area = distance, explaining a falling object with drag). Paper 6 (Alternative to Practical, 1 h 30 min, 60 marks): timing motion or oscillations (pendulums, rolling balls), measuring multiples, plotting graphs and finding gradients.
 
 ## What you need to know
 
@@ -17,7 +17,7 @@ Syllabus sections P1.1 and P1.2 (Core, then *Supplement* for Extended).
 - *Supplement:* determine from data or the shape of a speed–time graph when an object has constant or changing acceleration; calculate acceleration from the gradient of a straight-line section of a speed–time graph.
 - *Supplement:* deceleration is a negative acceleration (use this in calculations); the acceleration of free fall g near the Earth's surface is approximately constant, about 9.8 m/s².
 
-**Not in 0654** (it is in Physics 0625): finding the resultant of two vectors at right angles. Skip it.
+**Not in 0973** (it is in Physics 0625): finding the resultant of two vectors at right angles. Skip it.
 
 ## Notes
 
@@ -47,6 +47,14 @@ A **scalar** has magnitude only; a **vector** has magnitude and direction. Dista
 
 **Gradient = speed.** Use a straight-line section: speed = change in distance ÷ change in time.
 
+<svg viewBox="0 0 620 178" role="img" aria-label="Four distance–time graphs: at rest, constant speed, accelerating and decelerating" style="max-width:100%;height:auto">
+<g fill="none" stroke="currentColor" stroke-width="1.5"><path d="M30 20 V130 H150"/><path d="M180 20 V130 H300"/><path d="M330 20 V130 H450"/><path d="M480 20 V130 H600"/></g>
+<g fill="none" stroke="#2a7ab0" stroke-width="2.5"><path d="M30 80 H145"/><path d="M180 130 L290 35"/><path d="M330 130 Q410 130 440 30"/><path d="M480 130 Q500 40 595 35"/></g>
+<g fill="currentColor" font-family="sans-serif" font-size="13" text-anchor="middle"><text x="20" y="26">d</text><text x="170" y="26">d</text><text x="320" y="26">d</text><text x="470" y="26">d</text><text x="145" y="147">t</text><text x="295" y="147">t</text><text x="445" y="147">t</text><text x="595" y="147">t</text><text x="90" y="170">at rest</text><text x="240" y="170">constant speed</text><text x="390" y="170">accelerating</text><text x="540" y="170">decelerating</text></g>
+</svg>
+
+*Distance–time graphs: horizontal = at rest; straight slope = constant speed; getting steeper = accelerating; getting flatter = decelerating.*
+
 ### Speed–time graphs
 
 | Shape | Meaning |
@@ -60,6 +68,16 @@ A **scalar** has magnitude only; a **vector** has magnitude and direction. Dista
 - **Gradient = acceleration** (Supplement). A negative gradient is a deceleration (negative acceleration).
 - **Area under the line = distance travelled.** Split into rectangles and triangles. Check the units on the axes (minutes? km/h?).
 
+<svg viewBox="0 0 600 272" role="img" aria-label="Speed–time graph of a cyclist: accelerates to 6 m/s in 4 s, constant speed to 14 s, decelerates to rest at 17 s; area under the line shaded" style="max-width:100%;height:auto">
+<polygon points="60,230 171,80 449,80 532,230" fill="#2a7ab0" fill-opacity="0.15" stroke="none"/>
+<path d="M60 20 V230 H570" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<path d="M171 80 V230 M449 80 V230" fill="none" stroke="currentColor" stroke-dasharray="4 4"/>
+<polyline points="60,230 171,80 449,80 532,230" fill="none" stroke="#2a7ab0" stroke-width="2.5"/>
+<g fill="currentColor" font-family="sans-serif" font-size="13"><g text-anchor="middle"><text x="60" y="248">0</text><text x="171" y="248">4</text><text x="449" y="248">14</text><text x="532" y="248">17</text><text x="315" y="266">time / s</text><text x="130" y="60">gradient = acceleration</text><text x="300" y="170">area = distance travelled</text></g><g text-anchor="end"><text x="52" y="234">0</text><text x="52" y="84">6.0</text><text x="590" y="60">negative gradient = deceleration</text></g><text transform="translate(22 175) rotate(-90)">speed / m/s</text></g>
+</svg>
+
+*Speed–time graph for worked example 4: gradient gives acceleration, the shaded area gives the distance (12 m + 60 m + 9 m = 81 m).*
+
 ### Falling objects and drag (applying forces to motion)
 
 - Without air resistance, objects near the Earth fall with the same constant acceleration g ≈ 9.8 m/s², whatever their mass.
@@ -67,7 +85,7 @@ A **scalar** has magnitude only; a **vector** has magnitude and direction. Dista
   1. At the start, speed is zero so drag is zero; resultant force = weight, so the object accelerates.
   2. As speed increases, drag increases; the resultant force (weight − drag) decreases, so the acceleration decreases (speed–time graph gets less steep — changing acceleration).
   3. When drag = weight, the resultant force is zero, so acceleration is zero: constant (terminal) speed.
-- This uses P1.2 (changing acceleration) together with P1.5 (drag, resultant force). "Terminal velocity" is not a named 0654 objective, but explaining this sequence is a typical application question.
+- This uses P1.2 (changing acceleration) together with P1.5 (drag, resultant force). "Terminal velocity" is not a named 0973 objective, but explaining this sequence is a typical application question.
 
 ### Paper 6 skills for this topic
 

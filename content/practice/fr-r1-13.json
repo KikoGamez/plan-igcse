@@ -1,0 +1,165 @@
+{
+  "id": "fr-r1-13",
+  "cards": [
+    {
+      "f": "le genou / la cheville / l'épaule",
+      "b": "knee / ankle / shoulder."
+    },
+    {
+      "f": "le dos / la gorge / le ventre",
+      "b": "back / throat / stomach."
+    },
+    {
+      "f": "avoir mal à + article",
+      "b": "au (m), à la (f), à l' (vowel), aux (pl): j'ai mal au dos, à la gorge, à l'oreille, aux pieds."
+    },
+    {
+      "f": "I broke my arm",
+      "b": "Je me suis cassé le bras (le, not mon, with a reflexive verb)."
+    },
+    {
+      "f": "être enrhumé(e) / avoir de la fièvre / avoir la grippe",
+      "b": "have a cold / have a temperature / have flu."
+    },
+    {
+      "f": "le grenier / la cave / le couloir / l'escalier",
+      "b": "attic / cellar / corridor / stairs."
+    },
+    {
+      "f": "l'armoire / la commode / l'étagère / le placard",
+      "b": "wardrobe / chest of drawers / shelf / cupboard."
+    },
+    {
+      "f": "le lave-vaisselle / la machine à laver / l'aspirateur",
+      "b": "dishwasher / washing machine / vacuum cleaner."
+    },
+    {
+      "f": "allumer ≠ éteindre; pousser ≠ tirer",
+      "b": "switch on ≠ switch off; push ≠ pull."
+    },
+    {
+      "f": "Colours that never change",
+      "b": "marron, orange and two-word colours: des yeux marron, une jupe bleu foncé."
+    },
+    {
+      "f": "blanc, violet (feminine)",
+      "b": "blanche, violette."
+    },
+    {
+      "f": "la taille / la pointure",
+      "b": "clothes size / shoe size."
+    },
+    {
+      "f": "Ça me va. / C'est trop étroit. / C'est trop large.",
+      "b": "It suits/fits me. / It's too tight. / It's too big."
+    },
+    {
+      "f": "en bois, en cuir, en laine, en verre, en or",
+      "b": "wooden, leather, woollen, glass, gold (en + material, no article)."
+    },
+    {
+      "f": "malgré / sauf / selon / vers / jusqu'à",
+      "b": "despite / except / according to / towards (about) / as far as, until."
+    }
+  ],
+  "gaps": [
+    {
+      "s": "J'ai mal ___ tête. (à + la)",
+      "a": [
+        "à la"
+      ]
+    },
+    {
+      "s": "Elle porte une robe ___ (blanc).",
+      "a": [
+        "blanche"
+      ]
+    },
+    {
+      "s": "Il a les yeux ___ (marron).",
+      "a": [
+        "marron"
+      ]
+    },
+    {
+      "s": "Je voudrais une table ___ bois.",
+      "a": [
+        "en"
+      ]
+    },
+    {
+      "s": "Quelle est votre ___ ? — Je fais du 39. (shoe size)",
+      "a": [
+        "pointure"
+      ]
+    },
+    {
+      "s": "Le chat dort ___ du lit. (next to)",
+      "a": [
+        "à côté",
+        "a cote",
+        "à coté"
+      ]
+    },
+    {
+      "s": "Le magasin est ouvert tous les jours ___ le dimanche. (except)",
+      "a": [
+        "sauf"
+      ]
+    },
+    {
+      "s": "Il faut ___ la lumière quand on sort. (switch off)",
+      "a": [
+        "éteindre",
+        "eteindre"
+      ]
+    }
+  ],
+  "short": [
+    {
+      "q": "Write what hurts using avoir mal à: (a) back (b) throat (c) ear (d) feet. [4]",
+      "model": "(a) J'ai mal au dos. (b) J'ai mal à la gorge. (c) J'ai mal à l'oreille. (d) J'ai mal aux pieds.",
+      "points": [
+        "au dos (1)",
+        "à la gorge (1)",
+        "à l'oreille (1)",
+        "aux pieds (1)"
+      ]
+    },
+    {
+      "q": "Describe a lost object in one sentence: size, colour, material and where you left it. [3]",
+      "model": "J'ai perdu un grand sac à dos rouge en coton dans le bus, sous mon siège.",
+      "points": [
+        "Object with size/colour agreeing (1)",
+        "en + material (1)",
+        "Place with a preposition (1)"
+      ]
+    },
+    {
+      "q": "Correct: (a) des chaussures oranges (b) une veste vert foncée (c) j'ai mal à le genou. [3]",
+      "model": "(a) des chaussures orange (b) une veste vert foncé (c) j'ai mal au genou.",
+      "points": [
+        "orange invariable (1)",
+        "two-word colour invariable (1)",
+        "au genou (1)"
+      ]
+    },
+    {
+      "q": "Name four household appliances in French with le/la. [2]",
+      "model": "le frigo, le four, la machine à laver, le lave-vaisselle (also l'aspirateur, le congélateur, la cuisinière, le fer à repasser).",
+      "points": [
+        "Two correct (1)",
+        "Four correct with genders (1)"
+      ]
+    },
+    {
+      "q": "Translate: (a) The bank is opposite the post office. (b) Despite the cold, I am wearing shorts. (c) Go as far as the bridge. [3]",
+      "model": "(a) La banque est en face de la poste. (b) Malgré le froid, je porte un short. (c) Allez jusqu'au pont.",
+      "points": [
+        "en face de (1)",
+        "malgré + porter (1)",
+        "jusqu'au (1)"
+      ]
+    }
+  ]
+}

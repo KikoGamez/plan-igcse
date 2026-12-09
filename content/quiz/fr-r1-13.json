@@ -1,0 +1,52 @@
+{
+  "id": "fr-r1-13",
+  "questions": [
+    {
+      "type": "mcq",
+      "q": "Complete: J'ai mal ___ dents.",
+      "options": [
+        "à les",
+        "aux",
+        "au",
+        "à la"
+      ],
+      "answer": 1,
+      "why": "à + les = aux (plural). au = masculine singular, à la = feminine singular."
+    },
+    {
+      "type": "mcq",
+      "q": "Which is correct for 'brown shoes'?",
+      "options": [
+        "des chaussures marrons",
+        "des chaussures marronnes",
+        "des chaussures marron",
+        "des marron chaussures"
+      ],
+      "answer": 2,
+      "why": "marron (like orange) never changes and goes after the noun."
+    },
+    {
+      "type": "mcq",
+      "q": "You hear: « Mon portefeuille n'est pas en plastique, il est en cuir. » What is the wallet made of?",
+      "options": [
+        "plastic",
+        "leather",
+        "wool",
+        "metal"
+      ],
+      "answer": 1,
+      "why": "en cuir = leather; plastique is negated (n'est pas)."
+    },
+    {
+      "type": "short",
+      "q": "Translate into French: I lost a small black leather bag under the table.",
+      "model": "J'ai perdu un petit sac noir en cuir sous la table.",
+      "points": [
+        "petit before the noun, noir after it",
+        "en cuir (no article)",
+        "sous la table",
+        "passé composé: j'ai perdu"
+      ]
+    }
+  ]
+}

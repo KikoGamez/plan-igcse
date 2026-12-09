@@ -1,0 +1,50 @@
+{
+ "id": "stats-r1-12",
+ "questions": [
+  {
+   "type": "mcq",
+   "q": "For a normal distribution, approximately what percentage of values lie within 2 standard deviations of the mean?",
+   "options": [
+    "68%",
+    "95%",
+    "99.7%",
+    "50%"
+   ],
+   "answer": 1,
+   "why": "68% within 1σ, 95% within 2σ, almost all (99.7%) within 3σ."
+  },
+  {
+   "type": "mcq",
+   "q": "Heights are N(170, 6²). Approximately what percentage of heights are above 176 cm?",
+   "options": [
+    "34%",
+    "32%",
+    "16%",
+    "2.5%"
+   ],
+   "answer": 2,
+   "why": "176 = μ + σ. 68% are within 1σ, so 32% are outside, half of them above: 16%."
+  },
+  {
+   "type": "mcq",
+   "q": "A control chart has target 200 g and the standard deviation of the sample means is 1.5 g. Where are the action lines?",
+   "options": [
+    "197 g and 203 g",
+    "198.5 g and 201.5 g",
+    "195.5 g and 204.5 g",
+    "194 g and 206 g"
+   ],
+   "answer": 2,
+   "why": "Action lines = target ± 3 × 1.5 = 200 ± 4.5."
+  },
+  {
+   "type": "short",
+   "q": "A sample mean lies between the upper warning line and the upper action line. What should be done?",
+   "model": "Take another sample immediately. If that sample mean is also outside the warning lines, stop the process and adjust the machine; if it is inside, carry on.",
+   "points": [
+    "take another sample",
+    "stop and adjust if it is outside again"
+   ]
+  }
+ ]
+}

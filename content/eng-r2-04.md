@@ -1,63 +1,51 @@
-# Past paper · Paper 2 timed (2/2)
+# Past paper · full Paper 2 timed (2 hours)
 
-> **Goal:** Write one Section B composition from the same 0500 Paper 2 in one hour under exam conditions.
+> **Goal:** A full dress rehearsal of the mock: a second, unseen Paper 2 – Section A and Section B – in 2 hours without a break. Choose the **other** composition type from the one you wrote in session 2.
 
 ## Before you start
 
-- **Paper:** the same 0500 Paper 2 you used in session 3 (Section A done). Look only at Section B today.
-- **Mark scheme:** still aside – marking is in session 5.
-- **Equipment:** black pen, timer, lined paper.
-- Have your error log open at the "writing" page so you remember your usual mistakes **before** you start.
+- **Paper:** a different 0500/21, 22 or 23 Paper 2 (another series or variant) with its insert. Not one you have seen.
+- **Action list:** read the three points from session 3 before you start.
+- **Equipment:** black pen, highlighter, a watch (no phone), lined paper. No dictionary.
+- Plan a 2-hour slot (this session counts double).
 
 ## Exam format reminder
 
-- **Paper 2:** 2 hours, 80 marks.
-- **Section B – Composition (40 marks):** choose **one** of four titles – two descriptive, two narrative.
-- **Marks:** 16 for content and structure, 24 for style and accuracy.
-- **Length:** 350–450 words.
-- **Time:** about 1 hour.
+- **Paper 2:** 2 hours, 80 marks. Answer Question 1 and one of Questions 2–5.
+- **Section A:** 40 = 15 reading + 25 writing; speech, letter or article; 250–350 words.
+- **Section B:** 40 = 16 content and structure + 24 style and accuracy; 350–450 words.
 
 ## How to do it
 
 | Time | Task |
 |---|---|
-| 0:00–0:04 | Read all four titles. Choose the one you can plan most clearly. Check: is it **descriptive** or **narrative**? Is there a required opening line, ending or event? |
-| 0:04–0:12 | Plan. Descriptive: structure (zoom / time shift / walk-through), 4–5 paragraph focuses, key images, a closing echo. Narrative: character, want, obstacle, turning point, ending; one setting; short time span. |
-| 0:12–0:50 | Write about 400 words. Paragraph as you go. |
-| 0:50–0:60 | Proofread with the checklist: comma splices, apostrophes, homophones, tense, dialogue punctuation, paragraphing. |
+| 0:00–0:20 | Section A: task (form, audience, purpose) → read and annotate → plan with the template. |
+| 0:20–0:52 | Write Section A. |
+| 0:52–1:00 | Check Section A. **Stop at 1:00** even if you want to add more. |
+| 1:00–1:07 | Section B: read the four titles, choose (the other type from session 2 if you can plan it), plan to the end. |
+| 1:07–1:50 | Write Section B. |
+| 1:50–2:00 | Proofread Section B, then glance back at Section A for errors. |
+
+(If you prefer composition first, swap the halves – but decide before the start and keep to 60 + 60.)
 
 ## Exam technique for this paper
 
-**Descriptive**
-- Create atmosphere and a vivid picture; avoid a plot.
-- Use all the senses, precise nouns and verbs, and fresh imagery linked to one mood.
-- Give the piece a shape: movement through space or time, contrast, a circular ending.
-- Vary sentence length and openings; one-word or minor sentences can add impact.
-
-**Narrative**
-- Keep it small: 1–2 characters, one main setting, a short time.
-- Start close to the action; build tension by slowing down at the key moment.
-- Show character through actions and a little dialogue.
-- Prepare the ending with earlier clues; avoid "it was all a dream".
-
-**Both**
-- Vocabulary should be ambitious but **accurate** – examiners reward precision over showy words.
-- Stay within the word guidance: under 350 often lacks development; well over 450 often loses control.
-- Leave 8–10 minutes to proofread; accuracy is a large part of the 24 style marks.
+- Use the same routines as sessions 1–2: they should now be automatic.
+- Watch the clock at 0:20, 0:52, 1:00, 1:07 and 1:50 – write these times at the top of the paper.
+- If Section A runs over, cut your third body paragraph short and write the conclusion: an ending with a clear judgement is worth more than an extra paragraph.
+- In Section B, if your plot is growing too big, shrink it to one scene.
 
 ## Checklist while marking
 
-(Full marking in session 5. Today, after time, quickly:)
+(Marking in session 5. Today, straight after time:)
 
-- Content and structure: Is the structure clear? Did a descriptive piece stay descriptive? Is the ending prepared?
-- Style and accuracy: underline five precise words; circle every error in one paragraph and count them.
-- Note the title type you chose and why – does your choice play to your strengths?
-- Error log: your top two accuracy errors from today.
+- Did you keep to 60 + 60? Write the actual times.
+- Which of your three action points did you manage? Which did you forget?
+- One sentence: what felt easier than last time?
 
 ## Quick-fire revision
 
-- Section B: 40 = 16 content/structure + 24 style/accuracy; 350–450 words.
-- Descriptive toolkit: senses, precise verbs, extended metaphor, pathetic fallacy, contrast, zoom, minor sentences.
-- Narrative toolkit: in medias res, want + obstacle, pace control, foreshadowing, show don't tell, prepared ending.
-- Dialogue: new speaker, new line; punctuation inside speech marks.
-- Proofread for: comma splices, its/it's, their/there/they're, then/than, tense consistency.
+- Timings: 20 plan · 32 write · 8 check | 7 plan · 43 write · 10 proofread.
+- Evaluate, own words, both texts, by theme.
+- Right form and register from the first line to the last.
+- Descriptive: picture, not plot. Narrative: small plot, climax, prepared ending.

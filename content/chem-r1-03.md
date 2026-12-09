@@ -1,6 +1,6 @@
 # Stoichiometry: formulae and equations
 
-> **In the exam:** Equations run through all the chemistry in 0654. **Paper 2** (Multiple Choice, 45 min, 40 questions, about a third of them chemistry) usually tests formulae and balancing directly in 1–2 questions. In **Paper 4** (Theory, 2 h, 120 marks across biology, chemistry and physics) most chemistry questions contain "write a balanced symbol equation" or "write an ionic equation" (usually 1–2 marks each), and state symbols are sometimes required. **Paper 6** (Alternative to Practical, 1 h 30 min, 60 marks) may ask you to write an equation for a reaction you observe in a test.
+> **In the exam:** Equations run through all the chemistry in 0973. **Paper 2** (Multiple Choice, 45 min, 40 questions, about a third of them chemistry) usually tests formulae and balancing directly in 1–2 questions. In **Paper 4** (Theory, 2 h, 120 marks across biology, chemistry and physics) most chemistry questions contain "write a balanced symbol equation" or "write an ionic equation" (usually 1–2 marks each), and state symbols are sometimes required. **Paper 6** (Alternative to Practical, 1 h 30 min, 60 marks) may ask you to write an equation for a reaction you observe in a test.
 
 ## What you need to know
 
@@ -13,7 +13,7 @@
 - *Supplement:* construct symbol equations with state symbols, including ionic equations.
 - *Supplement:* deduce the symbol equation with state symbols for a chemical reaction, given relevant information.
 
-*Not in 0654:* empirical formulae (separate Chemistry 0620 only).
+*Not in 0973:* empirical formulae (separate Chemistry 0620 only).
 
 ## Notes
 
@@ -64,7 +64,7 @@ Combustion of propane: C₃H₈ + 5O₂ → 3CO₂ + 4H₂O.
 (s) solid, (l) liquid, (g) gas, (aq) aqueous (dissolved in water).
 
 - Water is (l). Precipitates are (s). Acids and soluble salts in solution are (aq).
-- The general solubility rules are not required in 0654: a question will tell you, or describe a precipitate (s) forming.
+- The general solubility rules are not required in 0973: a question will tell you, or describe a precipitate (s) forming.
 
 ### Ionic equations (Supplement)
 

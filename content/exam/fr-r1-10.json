@@ -1,107 +1,143 @@
 {
-  "id": "fr-r1-10",
-  "questions": [
+ "id": "fr-r1-10",
+ "questions": [
+  {
+   "lvl": 1,
+   "marks": 4,
+   "q": "Jeu de rôle. Vous êtes à la gare en France. Professeur : employé(e). Répondez aux questions (à l'oral ou par écrit).\n1. Bonjour, où voulez-vous aller ?\n2. Vous voulez partir à quelle heure ?",
+   "ms": [
+    "1. a destination in a sentence, e.g. Je voudrais aller à Lyon, s'il vous plaît. (2)",
+    "2. a time, e.g. Je voudrais partir vers dix heures / à 10h. (2)",
+    "2 marks each if the information is communicated accurately; 1 if partly communicated or ambiguous"
+   ],
+   "model": "1. Bonjour, je voudrais aller à Lyon, s'il vous plaît.\n2. Je voudrais partir vers dix heures du matin.",
+   "tip": "A short, complete, accurate sentence earns the full 2 marks; use vous with the employee."
+  },
+  {
+   "lvl": 1,
+   "marks": 4,
+   "q": "Jeu de rôle (suite, à la gare).\n3. Vous êtes déjà venu(e) dans cette ville ? [pause] Qu'est-ce que vous avez visité ?\n4. Vous préférez voyager en train ou en avion ? [pause] Pourquoi ?",
+   "ms": [
+    "3. yes/no + something visited in the passé composé, e.g. Oui, l'année dernière ; j'ai visité la cathédrale. (2)",
+    "4. a preference + a reason, e.g. Je préfère le train parce que c'est plus confortable. (2)",
+    "1 mark only if one part of the two-part question is missing or the meaning is ambiguous"
+   ],
+   "model": "3. Oui, je suis venu(e) l'année dernière avec ma famille. J'ai visité le vieux quartier.\n4. Je préfère le train, parce que c'est plus écologique et on peut regarder le paysage.",
+   "tip": "Two-part questions: answer both halves, or you drop to 1 mark."
+  },
+  {
+   "lvl": 2,
+   "marks": 10,
+   "q": "Jeu de rôle complet. Votre ami(e) français(e) vient vous voir pour le week-end. Vous parlez de vos projets. Candidat(e) : vous-même. Professeur : ami(e) français(e).\n1. On se retrouve où samedi ?\n2. Qu'est-ce qu'on va manger à midi ?\n3. Qu'est-ce que tu as fait le week-end dernier ?\n4. Tu préfères aller au cinéma ou au parc ? [pause] Pourquoi ?\n5. Qu'est-ce que tu voudrais faire dimanche ?",
+   "ms": [
+    "1. a meeting place (2)",
+    "2. a food or a place to eat (2)",
+    "3. past activity in the passé composé (2)",
+    "4. preference + reason (both parts) (2)",
+    "5. wish in the conditional or future (2)",
+    "each: 2 communicated + accurate (minor errors allowed), 1 partly/ambiguous, 0 nothing creditable; tu register"
+   ],
+   "model": "1. On se retrouve devant la gare à dix heures.\n2. On va manger des tapas dans un petit restaurant près de chez moi.\n3. Le week-end dernier, j'ai joué au basket et je suis allé(e) au cinéma.\n4. Je préfère le parc, parce qu'il fait beau et on peut faire du vélo.\n5. Dimanche, je voudrais visiter le musée d'art moderne avec toi.",
+   "tip": "Re-use the question's verb in the right person and tense: Qu'est-ce que tu as fait… ? → J'ai fait…"
+  },
+  {
+   "lvl": 2,
+   "marks": 8,
+   "q": "Conversation (sujet A/B : la santé). Préparez une réponse développée à chaque question (30–60 secondes chacune).\n(a) Qu'est-ce que tu fais pour être en forme ?\n(b) Parle-moi de la dernière fois que tu as été malade.",
+   "ms": [
+    "(a) present-tense habits (sport, food, sleep) with frequency words",
+    "(a) a reason or opinion (parce que, car)",
+    "(b) narrated in the passé composé (je suis resté(e), j'ai pris…)",
+    "(b) description/feelings in the imparfait (j'avais de la fièvre, c'était…)",
+    "range: avoir mal à, depuis, comparatives, negatives",
+    "accuracy and pronunciation-friendly structures"
+   ],
+   "levels": [
     {
-      "lvl": 1,
-      "marks": 2,
-      "q": "Jeu de rôle — à la gare. Vous êtes au guichet d'une gare en France. L'examinateur/L'examinatrice est l'employé(e). Que dites-vous ? (une phrase par tâche)\n1. Demandez un aller simple pour Marseille.\n2. Demandez de quel quai part le train.",
-      "ms": [
-        "1. e.g. Je voudrais un aller simple pour Marseille, s'il vous plaît.",
-        "2. e.g. Le train part de quel quai ? / De quel quai part le train ?",
-        "reject aller-retour for task 1; a clear question is needed for task 2"
-      ],
-      "model": "1. Bonjour, je voudrais un aller simple pour Marseille, s'il vous plaît.\n2. Le train part de quel quai, s'il vous plaît ?",
-      "tip": "'aller simple' = single; 'aller-retour' = return — a classic trap."
+     "m": "7–8",
+     "d": "Like Communication 13–15 and Quality of Language 13–15: answers every question confidently and relevantly, frequently develops and justifies; wide range of accurate syllabus structures (several time frames), wide vocabulary; only occasional errors in complex language."
     },
     {
-      "lvl": 1,
-      "marks": 3,
-      "q": "Jeu de rôle — chez le médecin. Vous êtes en vacances en France et vous êtes malade. L'examinateur/L'examinatrice est le médecin. Que dites-vous ?\n1. Dites ce qui ne va pas (deux symptômes).\n2. Dites depuis quand vous êtes malade.\n3. Demandez si vous devez rester au lit.",
-      "ms": [
-        "1. two symptoms, e.g. J'ai mal à la tête et j'ai de la fièvre.",
-        "2. duration with depuis + present, e.g. Je suis malade depuis deux jours.",
-        "3. question, e.g. Est-ce que je dois rester au lit ?"
-      ],
-      "model": "1. J'ai mal à la gorge et j'ai de la fièvre.\n2. Je suis malade depuis hier soir.\n3. Est-ce que je dois rester au lit ?",
-      "tip": "avoir mal à + body part: j'ai mal au ventre, à la tête, aux dents."
+     "m": "5–6",
+     "d": "Like the 10–12 bands: responds well, gives reasons for some answers, sometimes develops; good range of structures and vocabulary with some errors."
     },
     {
-      "lvl": 2,
-      "marks": 5,
-      "q": "Jeu de rôle — dans un magasin de vêtements. Vous voulez rapporter un tee-shirt. L'examinateur/L'examinatrice est le vendeur/la vendeuse. Écrivez vos réponses.\nVendeur : Bonjour, je peux vous aider ?\n1. Dites que vous avez acheté un tee-shirt ici et quand.\nVendeur : Quel est le problème ?\n2. Expliquez le problème.\nVendeur : Vous avez le ticket de caisse ?\n3. Répondez à la question.\nVendeur : Qu'est-ce que vous voulez faire ?\n4. Dites ce que vous voulez (échange ou remboursement).\nVendeur : Très bien.\n5. Demandez jusqu'à quelle heure le magasin est ouvert.",
-      "ms": [
-        "1. purchase in the past with time, e.g. J'ai acheté ce tee-shirt ici samedi dernier.",
-        "2. a clear problem, e.g. Il est trop petit / Il y a un trou.",
-        "3. an answer to the unexpected question, e.g. Oui, le voici. / Non, je l'ai perdu.",
-        "4. e.g. Je voudrais l'échanger contre une taille plus grande / Je voudrais être remboursé(e).",
-        "5. question, e.g. Le magasin est ouvert jusqu'à quelle heure ?"
-      ],
-      "model": "1. Bonjour, j'ai acheté ce tee-shirt ici samedi dernier.\n2. Il est trop petit et il y a un trou sur la manche.\n3. Oui, le voici.\n4. Je voudrais l'échanger contre une taille plus grande, s'il vous plaît.\n5. Le magasin est ouvert jusqu'à quelle heure ?",
-      "tip": "Listen to the examiner's question in task 3 — the unexpected question is often in a different tense."
+     "m": "3–4",
+     "d": "Like the 7–9 bands: simple, straightforward answers and opinions with little development; some structures, frequent errors."
     },
     {
-      "lvl": 2,
-      "marks": 4,
-      "q": "Conversation. Répondez à la question de l'examinateur/l'examinatrice en 4–5 phrases.\n« Qu'est-ce que tu penses de la mode ? »",
-      "ms": [
-        "clear opinion (j'adore / je ne m'intéresse pas à…)",
-        "a justification (parce que / car…)",
-        "a developed example (what you wear, brands, shopping habits)",
-        "a second time frame (past or future/conditional) used correctly"
-      ],
-      "levels": [
-        {"m": "4", "d": "Developed answer with a clear opinion, reason and example; at least two time frames used accurately; good range."},
-        {"m": "3", "d": "Opinion with reason and some development; mostly present tense with one other attempt; mostly accurate."},
-        {"m": "1–2", "d": "Short or simple answer (e.g. J'aime la mode); little development; frequent errors."}
-      ],
-      "model": "Honnêtement, je ne suis pas fan de la mode, parce que les vêtements de marque coûtent trop cher. Je préfère porter un jean et un sweat confortables. Par contre, ma sœur adore ça : elle achète des vêtements chaque mois. Le mois dernier, j'ai acheté une veste d'occasion sur internet, et je trouve que c'est meilleur pour l'environnement. À l'avenir, j'aimerais acheter moins mais de meilleure qualité.",
-      "tip": "Opinion + reason + example + another tense: a four-step answer to every conversation question."
-    },
-    {
-      "lvl": 3,
-      "marks": 8,
-      "q": "Conversation (topic E). Préparez une réponse développée (environ 1 minute à l'oral) aux questions de l'examinateur/l'examinatrice :\n« Est-ce que tu aimerais habiter à l'étranger plus tard ? Pourquoi ? »\n« Tu as déjà visité un autre pays ? C'était comment ? »",
-      "ms": [
-        "clear answer to the first question with conditional (j'aimerais / je voudrais habiter…)",
-        "justification(s) — language, job, culture, climate, family",
-        "an acknowledged disadvantage (mais… ma famille me manquerait)",
-        "past visit narrated in the passé composé",
-        "description / opinion of the visit in the imparfait (c'était…, il faisait…)",
-        "range: connectives, comparatives, si clause, pronouns y / en",
-        "accurate verbs and pronunciation-friendly structures",
-        "spontaneous, developed delivery rather than a list"
-      ],
-      "levels": [
-        {"m": "7–8", "d": "Both questions answered fully and spontaneously, with justified opinions. Wide range of vocabulary and complex structures; past, present and conditional used accurately."},
-        {"m": "5–6", "d": "Both questions answered with some development. Good range; tenses mostly correct; occasional errors."},
-        {"m": "3–4", "d": "Questions answered simply with little development. Limited range; tense errors common."},
-        {"m": "1–2", "d": "Minimal answers; very limited language; frequent errors make meaning unclear."}
-      ],
-      "model": "Oui, j'aimerais beaucoup habiter à l'étranger pendant quelques années, surtout au Canada, parce que je voudrais parler français et anglais tous les jours. En plus, je pense qu'on apprend énormément quand on découvre une autre culture. Par contre, ma famille me manquerait, donc je ne voudrais pas y rester toute ma vie.\nOui, l'année dernière, je suis allée à Paris avec mon collège. Nous avons visité le Louvre et nous sommes montés en haut de la tour Eiffel. Il faisait froid, mais c'était inoubliable, et j'ai pu parler français dans les magasins. Si j'avais l'occasion, j'y retournerais demain !",
-      "tip": "Answer, justify, add a 'mais', then switch tense — that pattern keeps you talking and shows range."
-    },
-    {
-      "lvl": 3,
-      "marks": 8,
-      "q": "Conversation (topic D). Préparez une réponse développée (environ 1 minute à l'oral) aux questions de l'examinateur/l'examinatrice :\n« À ton avis, est-ce important d'apprendre des langues étrangères ? »\n« Comment est-ce que tu as appris le français ? »\n« Qu'est-ce que tu feras avec tes langues plus tard ? »",
-      "ms": [
-        "clear opinion on learning languages",
-        "at least two justifications (travel, jobs, meeting people, brain/culture)",
-        "how French was learnt — past tense (j'ai commencé…, je regardais…)",
-        "a 'depuis + present' or imparfait detail",
-        "future plans with futur simple or conditionnel",
-        "work vocabulary (métier, entreprise, traducteur, international…)",
-        "range of connectives and complex structures",
-        "accuracy and spontaneity"
-      ],
-      "levels": [
-        {"m": "7–8", "d": "All three questions answered fully and spontaneously, with well-justified opinions. Wide range of vocabulary and complex structures; three time frames accurate."},
-        {"m": "5–6", "d": "All questions answered with some development. Good range; tenses mostly correct; occasional errors."},
-        {"m": "3–4", "d": "Questions answered simply with little development. Limited range; tense errors common."},
-        {"m": "1–2", "d": "Minimal answers; very limited language; frequent errors make meaning unclear."}
-      ],
-      "model": "Oui, c'est très important, parce qu'aujourd'hui beaucoup d'entreprises travaillent avec d'autres pays. En plus, quand on voyage, c'est plus facile de rencontrer des gens si on parle leur langue.\nJ'apprends le français depuis quatre ans au collège. Au début, je trouvais ça difficile, surtout la prononciation, mais j'ai commencé à regarder des séries françaises avec des sous-titres et ça m'a beaucoup aidé.\nPlus tard, je voudrais travailler dans le tourisme ou pour une entreprise internationale. L'été prochain, je ferai un stage linguistique à Nice pour améliorer mon français.",
-      "tip": "Use 'depuis + present' for how long you have been learning: j'apprends le français depuis quatre ans."
+     "m": "1–2",
+     "d": "Like the 4–6 and 1–3 bands: some simple relevant information only; limited, rarely accurate language."
     }
-  ]
+   ],
+   "model": "(a) Pour être en forme, je fais de la natation deux fois par semaine et je vais au collège à pied. J'essaie aussi de manger des fruits tous les jours, parce que c'est bon pour la santé. Par contre, je ne dors pas assez pendant les examens.\n(b) Le mois dernier, j'ai eu la grippe. J'avais de la fièvre et j'avais mal à la tête, donc je suis restée au lit pendant trois jours. Ma mère m'a emmenée chez le médecin et j'ai pris des médicaments. C'était ennuyeux, car j'ai raté un match important.",
+   "tip": "Habits in the present, the illness in the passé composé, symptoms and feelings in the imparfait."
+  },
+  {
+   "lvl": 3,
+   "marks": 8,
+   "q": "Conversation (sujet D : le travail). Répondez aux questions 4 et 5 de façon développée (environ 1 minute chacune).\n4. Est-ce qu'un bon salaire est plus important qu'un travail intéressant ? Pourquoi ?\n5. Quel métier voudrais-tu faire plus tard ? Pourquoi ?",
+   "ms": [
+    "Q4: clear opinion with justification and a counter-argument (d'un côté… de l'autre…)",
+    "Q4: comparative used correctly (plus/moins/aussi… que)",
+    "Q5: job named; conditional (je voudrais, j'aimerais) and/or future",
+    "Q5: reasons and steps (études, université, stage)",
+    "range: si clause, relative pronouns, pour + infinitif",
+    "accuracy: no article after être with jobs (je voudrais être médecin)"
+   ],
+   "levels": [
+    {
+     "m": "7–8",
+     "d": "Like Communication 13–15 and Quality of Language 13–15: answers every question confidently and relevantly, frequently develops and justifies; wide range of accurate syllabus structures (several time frames), wide vocabulary; only occasional errors in complex language."
+    },
+    {
+     "m": "5–6",
+     "d": "Like the 10–12 bands: responds well, gives reasons for some answers, sometimes develops; good range of structures and vocabulary with some errors."
+    },
+    {
+     "m": "3–4",
+     "d": "Like the 7–9 bands: simple, straightforward answers and opinions with little development; some structures, frequent errors."
+    },
+    {
+     "m": "1–2",
+     "d": "Like the 4–6 and 1–3 bands: some simple relevant information only; limited, rarely accurate language."
+    }
+   ],
+   "model": "4. À mon avis, un travail intéressant est plus important qu'un bon salaire, parce qu'on passe beaucoup d'heures au travail. Si on s'ennuie tous les jours, on n'est pas heureux. D'un autre côté, il faut gagner assez d'argent pour vivre et payer un logement.\n5. Je voudrais être vétérinaire, car j'adore les animaux depuis que je suis petite. Pour y arriver, je vais étudier les sciences au lycée, puis j'irai à l'université. L'été dernier, j'ai fait un stage dans une clinique et ça m'a beaucoup plu.",
+   "tip": "Opinion + reason + 'd'un autre côté' + a si-clause covers Communication and range in one answer."
+  },
+  {
+   "lvl": 3,
+   "marks": 8,
+   "q": "Conversation (sujet C : l'environnement). Répondez de façon développée aux trois questions.\n1. Qu'est-ce que tu fais pour protéger l'environnement ?\n3. Qu'est-ce que ton collège a fait récemment pour l'environnement ?\n5. Que feras-tu à l'avenir pour protéger la planète ?",
+   "ms": [
+    "Q1 present habits with precise verbs (recycler, trier, éteindre, économiser)",
+    "Q3 past: passé composé + an opinion in the imparfait (c'était utile)",
+    "Q5 future simple (je prendrai, j'achèterai) or conditional with justification",
+    "development and justification in each answer",
+    "range of syllabus structures (si clause, pour + inf., ce qui, comparatives)",
+    "accurate verb forms"
+   ],
+   "levels": [
+    {
+     "m": "7–8",
+     "d": "Like Communication 13–15 and Quality of Language 13–15: answers every question confidently and relevantly, frequently develops and justifies; wide range of accurate syllabus structures (several time frames), wide vocabulary; only occasional errors in complex language."
+    },
+    {
+     "m": "5–6",
+     "d": "Like the 10–12 bands: responds well, gives reasons for some answers, sometimes develops; good range of structures and vocabulary with some errors."
+    },
+    {
+     "m": "3–4",
+     "d": "Like the 7–9 bands: simple, straightforward answers and opinions with little development; some structures, frequent errors."
+    },
+    {
+     "m": "1–2",
+     "d": "Like the 4–6 and 1–3 bands: some simple relevant information only; limited, rarely accurate language."
+    }
+   ],
+   "model": "1. Chez moi, nous trions les déchets et je recycle le papier et le plastique. J'éteins toujours la lumière quand je quitte une pièce, parce qu'il faut économiser l'énergie.\n3. Le mois dernier, mon collège a organisé une journée sans plastique : tout le monde a apporté une gourde et nous avons nettoyé le parc. C'était fatigant mais très utile.\n5. À l'avenir, je prendrai le vélo au lieu de la voiture et j'achèterai moins de vêtements neufs, ce qui est meilleur pour la planète. Si tout le monde faisait un petit effort, la situation changerait.",
+   "tip": "Each question asks for a different time frame: present, passé composé, future. Listen for the tense in the question."
+  }
+ ]
 }

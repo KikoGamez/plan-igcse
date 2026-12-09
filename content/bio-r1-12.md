@@ -1,6 +1,6 @@
-# Inheritance, variation and selection
+# Inheritance: chromosomes, cell division and genetic crosses
 
-> **In the exam:** In Co-ordinated Sciences 0654 (B16, B17) this topic is narrower than in Biology 0610: **no** protein synthesis/mRNA, codominance, blood-group crosses, sex linkage, test crosses, stem cells, sickle-cell anaemia, xerophytes/hydrophytes or causes of mutation. Genetic crosses are limited to **1 : 1 and 3 : 1** ratios. **Paper 2** (Multiple Choice, 45 min, 40 four-option questions across Biology, Chemistry and Physics, 30 %) often has a definition or a ratio question. **Paper 4** (Theory, 2 h, 120 marks, 50 %): Biology questions appear alongside Chemistry and Physics (Q1–4 are Biology in the 2025 specimen, about 9–11 marks each, often mixing topics); a genetic diagram or pedigree (3–5 marks) and a natural selection or selective breeding explanation (3–5 marks) are likely parts. **Paper 6** (Alternative to Practical, 1 h 30 min, 60 marks, 20 %) lists **continuous and discontinuous variation** as a practical context: measuring a sample, tallying, drawing histograms or bar charts.
+> **In the exam:** In Co-ordinated Sciences 0973 (B16 Inheritance) this topic is narrower than in Biology 0610: **no** protein synthesis/mRNA, codominance, blood-group crosses, sex linkage, test crosses, stem cells or sickle-cell anaemia. Genetic crosses are limited to **1 : 1 and 3 : 1** ratios. **Paper 2** (Multiple Choice, 45 min, 40 four-option questions across Biology, Chemistry and Physics, 30 %) often has a definition, a chromosome-number or a ratio question. **Paper 4** (Theory, 2 h, 120 marks, 50 %): Biology questions appear alongside Chemistry and Physics (Q1–4 are Biology in the 2025 specimen, about 9–11 marks each, often mixing topics); a genetic diagram or Punnett square (3–5 marks), a pedigree to interpret, and mitosis/meiosis or haploid/diploid facts (2–3 marks) are likely parts. **Paper 6** (Alternative to Practical, 1 h 30 min, 60 marks, 20 %) rarely tests this directly; variation practicals are in the next session, *Variation and selection* (B17).
 
 ## What you need to know
 
@@ -14,15 +14,11 @@
 - Describe heterozygous as having two different alleles of a particular gene; state that a heterozygous individual will not be pure-breeding.
 - Describe a dominant allele as an allele that is expressed if it is present in the genotype; a recessive allele as an allele that is only expressed when there is no dominant allele of the gene present in the genotype.
 - Interpret pedigree diagrams; use genetic diagrams to predict the results of monohybrid crosses and calculate phenotypic ratios, limited to 1 : 1 and 3 : 1; use Punnett squares in crosses which result in more than one genotype.
-- Describe variation as differences between individuals of the same species; continuous variation (a range of phenotypes between two extremes, e.g. body length) and discontinuous variation (a limited number of phenotypes with no intermediates, e.g. ABO blood groups).
-- Describe mutation as a genetic change; state that mutation is the way in which new alleles are formed.
-- Describe natural selection and selective breeding (see notes); outline how selective breeding by artificial selection is carried out over many generations to improve crop plants and domesticated animals, and apply this to given contexts.
 
 **Supplement**
 - Describe a haploid nucleus as a nucleus containing a single set of chromosomes; a diploid nucleus as a nucleus containing two sets of chromosomes; state that in a diploid cell there is a pair of each type of chromosome and in a human diploid cell there are 23 pairs.
 - Describe mitosis as nuclear division giving rise to genetically identical cells; state its role in growth, repair of damaged tissues, replacement of cells and asexual reproduction; state that the exact replication of chromosomes occurs before mitosis and that during mitosis the copies separate, maintaining the chromosome number.
 - State that meiosis is involved in the production of gametes; describe meiosis as reduction division in which the chromosome number is halved from diploid to haploid resulting in genetically different cells.
-- Describe the development of strains of antibiotic-resistant bacteria as an example of natural selection.
 
 ## Notes
 
@@ -54,6 +50,30 @@ Supplement:
 | Daughter cells | genetically identical | genetically different |
 | Chromosome number | kept the same (diploid → diploid) | halved (diploid → haploid) |
 | Used for | growth, repair, replacement, asexual reproduction | production of gametes |
+
+<svg viewBox="0 0 720 255" role="img" aria-label="Mitosis gives two identical diploid cells; meiosis gives four genetically different haploid cells" style="max-width:100%;height:auto" xmlns="http://www.w3.org/2000/svg" font-family="sans-serif" font-size="13" fill="none" stroke="currentColor" stroke-width="1.5">
+<circle cx="100" cy="130" r="42"/><rect x="83" y="115.0" width="6" height="30" rx="3" fill="#2a7ab0" stroke="#2a7ab0" stroke-width="1"/><rect x="92" y="115.0" width="6" height="30" rx="3" fill="#d1495b" stroke="#d1495b" stroke-width="1"/><rect x="102" y="121.0" width="6" height="18" rx="3" fill="#2a7ab0" stroke="#2a7ab0" stroke-width="1"/><rect x="111" y="121.0" width="6" height="18" rx="3" fill="#d1495b" stroke="#d1495b" stroke-width="1"/>
+<text x="100" y="195" text-anchor="middle" font-size="12" fill="currentColor" stroke="none">parent cell: 2 pairs</text>
+<text x="100" y="211" text-anchor="middle" font-size="12" fill="currentColor" stroke="none">(diploid, 2n = 4)</text>
+<line x1="150" y1="100" x2="260" y2="60" stroke="currentColor" stroke-width="1.5"/><path d="M254.1,65.4 L260,60 L252.0,59.6 Z" fill="currentColor" stroke="currentColor" stroke-width="1"/>
+<line x1="150" y1="160" x2="260" y2="200" stroke="currentColor" stroke-width="1.5"/><path d="M252.0,200.4 L260,200 L254.1,194.6 Z" fill="currentColor" stroke="currentColor" stroke-width="1"/>
+<text x="205" y="62" text-anchor="middle" font-size="13" font-weight="bold" fill="currentColor" stroke="none">mitosis</text>
+<text x="205" y="214" text-anchor="middle" font-size="13" font-weight="bold" fill="currentColor" stroke="none">meiosis</text>
+<circle cx="310" cy="60" r="36"/><rect x="293" y="45.0" width="6" height="30" rx="3" fill="#2a7ab0" stroke="#2a7ab0" stroke-width="1"/><rect x="302" y="45.0" width="6" height="30" rx="3" fill="#d1495b" stroke="#d1495b" stroke-width="1"/><rect x="312" y="51.0" width="6" height="18" rx="3" fill="#2a7ab0" stroke="#2a7ab0" stroke-width="1"/><rect x="321" y="51.0" width="6" height="18" rx="3" fill="#d1495b" stroke="#d1495b" stroke-width="1"/>
+<circle cx="400" cy="60" r="36"/><rect x="383" y="45.0" width="6" height="30" rx="3" fill="#2a7ab0" stroke="#2a7ab0" stroke-width="1"/><rect x="392" y="45.0" width="6" height="30" rx="3" fill="#d1495b" stroke="#d1495b" stroke-width="1"/><rect x="402" y="51.0" width="6" height="18" rx="3" fill="#2a7ab0" stroke="#2a7ab0" stroke-width="1"/><rect x="411" y="51.0" width="6" height="18" rx="3" fill="#d1495b" stroke="#d1495b" stroke-width="1"/>
+<text x="460" y="55" font-size="12" fill="currentColor" stroke="none">2 cells, genetically identical,</text>
+<text x="460" y="71" font-size="12" fill="currentColor" stroke="none">diploid (same number: 4)</text>
+<circle cx="300" cy="205" r="28"/><rect x="291" y="190.0" width="6" height="30" rx="3" fill="#2a7ab0" stroke="#2a7ab0" stroke-width="1"/><rect x="303" y="196.0" width="6" height="18" rx="3" fill="#d1495b" stroke="#d1495b" stroke-width="1"/>
+<circle cx="370" cy="205" r="28"/><rect x="361" y="190.0" width="6" height="30" rx="3" fill="#d1495b" stroke="#d1495b" stroke-width="1"/><rect x="373" y="196.0" width="6" height="18" rx="3" fill="#2a7ab0" stroke="#2a7ab0" stroke-width="1"/>
+<circle cx="440" cy="205" r="28"/><rect x="431" y="190.0" width="6" height="30" rx="3" fill="#2a7ab0" stroke="#2a7ab0" stroke-width="1"/><rect x="443" y="196.0" width="6" height="18" rx="3" fill="#2a7ab0" stroke="#2a7ab0" stroke-width="1"/>
+<circle cx="510" cy="205" r="28"/><rect x="501" y="190.0" width="6" height="30" rx="3" fill="#d1495b" stroke="#d1495b" stroke-width="1"/><rect x="513" y="196.0" width="6" height="18" rx="3" fill="#d1495b" stroke="#d1495b" stroke-width="1"/>
+<text x="580" y="195" font-size="12" fill="currentColor" stroke="none">4 cells, genetically</text>
+<text x="580" y="211" font-size="12" fill="currentColor" stroke="none">different, haploid (2):</text>
+<text x="580" y="227" font-size="12" fill="currentColor" stroke="none">gametes</text>
+<text x="20" y="250" font-size="12" fill="currentColor" stroke="none">blue / red = chromosome inherited from each parent</text>
+</svg>
+
+*Figure: mitosis keeps the chromosome number and gives genetically identical cells (growth, repair, replacement, asexual reproduction); meiosis halves it from diploid to haploid and gives genetically different cells (gametes).*
 
 ### Monohybrid inheritance
 
@@ -97,46 +117,72 @@ Also: TT × tt → all Tt (all tall); TT × TT or tt × tt → all the same (pur
 - If two **unaffected** parents have an **affected** child, the condition is caused by a **recessive** allele and both parents must be **heterozygous**.
 - An affected (recessive) person must be homozygous recessive (e.g. aa).
 
-### Variation
+<svg viewBox="0 0 700 365" role="img" aria-label="A genetic diagram for a cross between two heterozygous tall plants" style="max-width:100%;height:auto" xmlns="http://www.w3.org/2000/svg" font-family="sans-serif" font-size="13" fill="none" stroke="currentColor" stroke-width="1.5">
+<text x="20" y="30" fill="currentColor" stroke="none">parental phenotypes</text>
+<text x="330" y="30" text-anchor="middle" fill="currentColor" stroke="none">tall</text>
+<text x="400" y="30" text-anchor="middle" fill="currentColor" stroke="none">×</text>
+<text x="470" y="30" text-anchor="middle" fill="currentColor" stroke="none">tall</text>
+<text x="20" y="62" fill="currentColor" stroke="none">parental genotypes</text>
+<text x="330" y="62" text-anchor="middle" font-size="14" font-weight="bold" fill="currentColor" stroke="none">Tt</text>
+<text x="400" y="62" text-anchor="middle" fill="currentColor" stroke="none">×</text>
+<text x="470" y="62" text-anchor="middle" font-size="14" font-weight="bold" fill="currentColor" stroke="none">Tt</text>
+<text x="20" y="100" fill="currentColor" stroke="none">gametes</text>
+<circle cx="305" cy="95" r="15"/><text x="305" y="100" text-anchor="middle" font-size="14" font-weight="bold" fill="currentColor" stroke="none">T</text>
+<circle cx="355" cy="95" r="15"/><text x="355" y="100" text-anchor="middle" font-size="14" font-weight="bold" fill="currentColor" stroke="none">t</text>
+<circle cx="445" cy="95" r="15"/><text x="445" y="100" text-anchor="middle" font-size="14" font-weight="bold" fill="currentColor" stroke="none">T</text>
+<circle cx="495" cy="95" r="15"/><text x="495" y="100" text-anchor="middle" font-size="14" font-weight="bold" fill="currentColor" stroke="none">t</text>
+<text x="20" y="215" fill="currentColor" stroke="none">offspring genotypes</text>
+<text x="20" y="231" fill="currentColor" stroke="none">(Punnett square)</text>
+<rect x="330" y="170" width="120" height="120" stroke-width="1.5"/>
+<line x1="390" y1="170" x2="390" y2="290" stroke-width="1"/>
+<line x1="330" y1="230" x2="450" y2="230" stroke-width="1"/>
+<circle cx="360.0" cy="150" r="15"/><text x="360.0" y="155" text-anchor="middle" font-size="14" font-weight="bold" fill="currentColor" stroke="none">T</text>
+<circle cx="420.0" cy="150" r="15"/><text x="420.0" y="155" text-anchor="middle" font-size="14" font-weight="bold" fill="currentColor" stroke="none">t</text>
+<circle cx="308" cy="200.0" r="15"/><text x="308" y="205.0" text-anchor="middle" font-size="14" font-weight="bold" fill="currentColor" stroke="none">T</text>
+<circle cx="308" cy="260.0" r="15"/><text x="308" y="265.0" text-anchor="middle" font-size="14" font-weight="bold" fill="currentColor" stroke="none">t</text>
+<text x="360.0" y="205.0" text-anchor="middle" font-size="14" fill="currentColor" stroke="none">TT</text>
+<text x="420.0" y="205.0" text-anchor="middle" font-size="14" fill="currentColor" stroke="none">Tt</text>
+<text x="360.0" y="265.0" text-anchor="middle" font-size="14" fill="currentColor" stroke="none">Tt</text>
+<text x="420.0" y="265.0" text-anchor="middle" font-size="14" fill="#d1495b" stroke="none">tt</text>
+<text x="480" y="195" font-size="12" fill="currentColor" stroke="none">gametes from one parent across the top,</text>
+<text x="480" y="211" font-size="12" fill="currentColor" stroke="none">from the other down the side</text>
+<text x="20" y="325" fill="currentColor" stroke="none">offspring phenotypes</text>
+<text x="390" y="325" text-anchor="middle" font-size="13" font-weight="bold" fill="currentColor" stroke="none">3 tall (TT, Tt, Tt) : 1 short (tt)</text>
+<text x="20" y="353" fill="currentColor" stroke="none">ratio</text>
+<text x="390" y="353" text-anchor="middle" font-size="14" font-weight="bold" fill="currentColor" stroke="none">3 : 1</text>
+</svg>
 
-- **Variation**: differences between individuals of the same species.
-- **Continuous variation**: a range of phenotypes between two extremes, e.g. **body length**, height, mass → plot a **histogram** (bars touching).
-- **Discontinuous variation**: a limited number of phenotypes with no intermediates, e.g. **ABO blood groups** (A, B, AB, O) → plot a **bar chart** (bars separate).
-- **Mutation**: a genetic change. Mutation is the way in which **new alleles** are formed.
+*Figure: setting out a genetic diagram (Tt × Tt). Each gamete carries one allele, circled; the Punnett square gives the offspring genotypes, which you convert to phenotypes and a ratio.*
 
-### Natural selection
+<svg viewBox="0 0 640 215" role="img" aria-label="Pedigree diagram showing two unaffected parents with an affected daughter" style="max-width:100%;height:auto" xmlns="http://www.w3.org/2000/svg" font-family="sans-serif" font-size="13" fill="none" stroke="currentColor" stroke-width="1.5">
+<rect x="186" y="36" width="28" height="28"/>
+<circle cx="320" cy="50" r="14"/>
+<line x1="214" y1="50" x2="306" y2="50"/>
+<line x1="260" y1="50" x2="260" y2="95"/>
+<line x1="170" y1="95" x2="350" y2="95"/>
+<line x1="170" y1="95" x2="170" y2="121"/>
+<line x1="260" y1="95" x2="260" y2="121"/>
+<line x1="350" y1="95" x2="350" y2="121"/>
+<circle cx="170" cy="135" r="14" fill="currentColor"/>
+<rect x="246" y="121" width="28" height="28"/>
+<circle cx="350" cy="135" r="14"/>
+<text x="40" y="55" font-size="12" fill="currentColor" stroke="none">generation I</text>
+<text x="40" y="140" font-size="12" fill="currentColor" stroke="none">generation II</text>
+<text x="200" y="82" text-anchor="middle" font-size="12" fill="currentColor" stroke="none">Aa</text>
+<text x="320" y="82" text-anchor="middle" font-size="12" fill="currentColor" stroke="none">Aa</text>
+<text x="170" y="170" text-anchor="middle" font-size="12" fill="currentColor" stroke="none">aa</text>
+<rect x="430" y="25" width="16" height="16"/>
+<text x="452" y="38" font-size="12" fill="currentColor" stroke="none">unaffected male</text>
+<circle cx="438" cy="63" r="8"/>
+<text x="452" y="67" font-size="12" fill="currentColor" stroke="none">unaffected female</text>
+<rect x="430" y="85" width="16" height="16" fill="currentColor"/>
+<text x="452" y="98" font-size="12" fill="currentColor" stroke="none">affected male</text>
+<circle cx="438" cy="123" r="8" fill="currentColor"/>
+<text x="452" y="127" font-size="12" fill="currentColor" stroke="none">affected female</text>
+<text x="300" y="205" text-anchor="middle" font-size="12" fill="currentColor" stroke="none">Two unaffected parents have an affected child: the allele is recessive and both parents are heterozygous (Aa).</text>
+</svg>
 
-Learn these five points in order (syllabus list):
-1. **Genetic variation** within populations.
-2. **Production of many offspring**.
-3. **Struggle for survival**, including **competition for resources** (food, water, space, mates).
-4. A **greater chance of reproduction** by individuals that are **better adapted** to the environment than others.
-5. These individuals **pass on their alleles** to the next generation.
-
-Over many generations the population changes, with more individuals carrying the useful alleles.
-
-**Supplement — antibiotic-resistant bacteria**:
-- A random **mutation** gives some bacteria resistance to an antibiotic.
-- When the antibiotic is used, non-resistant bacteria are killed; resistant bacteria survive.
-- Resistant bacteria **reproduce** (asexually, quickly) and pass on the **resistance allele**.
-- A **strain** of resistant bacteria develops (e.g. MRSA). This is why antibiotics should only be used when essential.
-
-### Selective breeding
-
-Described with reference to:
-1. **Selection by humans** of individuals with **desirable features**;
-2. **crossing** these individuals to produce the next generation;
-3. **selection of offspring** showing the desirable features;
-4. repeated over **many generations**.
-
-Examples: crop plants with high yield, disease resistance or drought tolerance; cows with high milk yield; sheep with more wool; dogs with a calm temperament.
-Key contrast: in **selective breeding humans** choose which individuals breed; in **natural selection** the **environment** determines which individuals survive and reproduce.
-
-### Paper 6 skills on this topic
-
-- Measure a feature (e.g. leaf length or hand span) in a sample of 20–30; choose **equal class widths** (e.g. 30–39 mm, 40–49 mm), tally, draw a **histogram** with no gaps for continuous data.
-- Discontinuous data (e.g. tongue rolling: yes/no; blood group) → **bar chart** with gaps.
-- Larger, random samples are more representative; state units in column headings.
+*Figure: reading a pedigree diagram. Squares are males, circles are females, shaded symbols are affected; a horizontal line joins parents and vertical lines lead to their children.*
 
 ## Key terms and definitions
 
@@ -151,8 +197,6 @@ Key contrast: in **selective breeding humans** choose which individuals breed; i
 | Heterozygous | having two different alleles of a particular gene |
 | Dominant allele | an allele that is expressed if it is present in the genotype |
 | Recessive allele | an allele that is only expressed when there is no dominant allele of the gene present in the genotype |
-| Variation | differences between individuals of the same species |
-| Mutation | a genetic change |
 | Haploid nucleus (S) | a nucleus containing a single set of chromosomes |
 | Diploid nucleus (S) | a nucleus containing two sets of chromosomes |
 | Mitosis (S) | nuclear division giving rise to genetically identical cells |
@@ -172,12 +216,12 @@ Key contrast: in **selective breeding humans** choose which individuals breed; i
 - Pp × pp gives 1 purple : 1 white (1)
 - 120 ÷ 2 = **60 white** (1)
 
-**3.** Explain how a population of insects becomes resistant to an insecticide. [4]
+**3.** In a family, neither parent has cystic fibrosis, but their first child does. Cystic fibrosis is caused by a recessive allele, f. Use a Punnett square to find the probability that their second child has cystic fibrosis. [4]
 
-- genetic variation: a mutation gives some insects resistance (1)
-- insecticide kills non-resistant insects (1)
-- resistant insects survive and reproduce (1)
-- pass on the resistance allele to the next generation; over many generations most are resistant (1)
+- parents must both be Ff (unaffected but carry f) (1)
+- gametes F, f and F, f (1)
+- Punnett square: FF, Ff, Ff, ff (1)
+- probability ff = 1 in 4 / 0.25 / 25 % (1) — the same for every child
 
 **4.** Supplement: state **two** differences between mitosis and meiosis. [2]
 
@@ -189,9 +233,9 @@ Key contrast: in **selective breeding humans** choose which individuals breed; i
 - Confusing **gene** and **allele**.
 - Writing gametes with two letters — each gamete carries **one** allele.
 - Leaving out the **phenotypes and ratio** at the end of a genetic diagram.
-- Saying organisms "adapt because they need to" — mutation is **random**; the environment then selects.
+- Thinking that a 3 : 1 ratio means exactly 3 of every 4 offspring — it is a **probability**; real numbers are only close to it.
 - Saying mitosis produces gametes (it is **meiosis**).
-- Drawing a bar chart for continuous data (it needs a **histogram**).
+- Calling a pedigree's unaffected parents "homozygous" when they have an affected child — they must be **heterozygous**.
 - Writing "3 : 1" when the question asks for numbers — convert the ratio into numbers of offspring.
 
 ## Practice questions
@@ -201,9 +245,9 @@ Key contrast: in **selective breeding humans** choose which individuals breed; i
 3. Two black guinea pigs have a white offspring. Explain what this shows about the alleles and the parents' genotypes. [2]
 4. Use a genetic diagram to show that the chance of a child being a boy is 50 %. [3]
 5. Supplement: state **three** roles of mitosis. [3]
-6. State **one** example of continuous and **one** of discontinuous variation in humans, and the type of graph for each. [2]
-7. Describe how a farmer could use selective breeding to produce wheat with a higher yield. [3]
-8. Supplement: explain why using antibiotics only when essential limits the development of resistant bacteria. [3]
+6. State the number of chromosomes in a human egg cell and in a human zygote. [2]
+7. In mice, black fur (B) is dominant to brown fur (b). A black mouse is crossed with a brown mouse and they have 9 black and 8 brown offspring. State the genotype of the black parent and explain your answer. [3]
+8. Supplement: state what happens to the chromosomes before mitosis and during mitosis. [2]
 
 <details><summary>Answers</summary>
 
@@ -212,9 +256,9 @@ Key contrast: in **selective breeding humans** choose which individuals breed; i
 3. White is recessive (1); both parents are heterozygous / Bb (1).
 4. Parents XX × XY (1); gametes X and X, X and Y (1); offspring XX, XX, XY, XY → 1 female : 1 male / 50 % boys (1).
 5. Any three: growth; repair of damaged tissues; replacement of cells; asexual reproduction.
-6. Continuous: body length / height / mass, histogram (1); discontinuous: ABO blood group, bar chart (1).
-7. Select plants with the highest yield (1); cross them / let them breed (1); select the offspring with highest yield and repeat over many generations (1).
-8. Antibiotic kills non-resistant bacteria, resistant ones survive (1); survivors reproduce and pass on resistance allele (1); fewer uses means less selection / fewer chances for resistant strains to develop and spread (1).
+6. Egg: 23 (haploid) (1); zygote: 46 / 23 pairs (diploid) (1).
+7. Bb (1); brown offspring are bb so each received a b allele from the black parent (1); Bb × bb gives a 1 : 1 ratio, close to 9 : 8 (1).
+8. Exact replication / copying of the chromosomes before mitosis (1); the copies separate during mitosis, so each daughter cell keeps the same chromosome number (1).
 
 </details>
 

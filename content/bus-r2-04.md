@@ -1,72 +1,52 @@
-# Past paper · Paper 2 case study (2/2)
+# Specimen paper · Paper 2 marking and rewrite (2/2)
 
-> **Goal:** Finish the Paper 2 case study, mark it level by level with the official mark scheme, and upgrade your two weakest 12-mark answers to top-level standard.
+> **Goal:** Mark the Paper 2 case study level by level with the 2027 specimen mark scheme, and upgrade your two weakest 12-mark answers to Level 3.
 
 ## Before you start
 
-- Your answer script and annotated insert from session 1/2 (Paper 2, variant 21/22/23, from a recent series such as 2024 or 2025).
-- The **official mark scheme** for that exact variant, and the **examiner report** for the series if you can get it.
-- Different-coloured pen, calculator, error log.
+- Your answers from session 1/2, the **2027 Specimen Paper 2 mark scheme (version 2, July 2025 — Question 2(b) was updated)** and the insert.
+- Error log and a different-coloured pen.
 
 ## Exam format reminder
 
-- 1 h 30, 80 marks, 50% of the IGCSE; one case study with appendices in an insert.
-- Four compulsory 20-mark questions, typically (a) ≈ 8 marks "Explain…" and (b) ≈ 12 marks "Consider… Recommend… Justify".
-- Longer parts are marked with **levels of response**: knowledge → application → analysis → evaluation. The mark scheme lists the indicative content (possible points) and the level descriptors.
+Four questions × 20 marks: (a) 8, (b) 12. Paper 2 weights AO1 30%, AO2 application 30%, AO3 analysis 25%, AO4 evaluation 15% — most marks are for using the case.
 
 ## How to do it
 
 | Time | What to do |
 |---|---|
-| 0–10 min | Finish any unanswered parts in a different colour. |
-| 10–40 min | Mark each part. For level-marked parts: first decide the **highest level** your answer clearly reaches, then the mark within that level. |
-| 40–45 min | Total: mark in time and mark with extra time, out of 80; convert to %. |
-| 45–60 min | Rewrite your weakest 12-mark answer in full, aiming for the top level. Fill in the error log. |
+| 0:00–0:20 | Mark the (a) parts with the point-based scheme. |
+| 0:20–0:40 | Mark the (b) parts: decide the **level** first, then the mark within the level. |
+| 0:40–0:50 | Error log for every lost mark. |
+| 0:50–1:00 | Start rewriting the weakest 12-mark answer (finish it as homework). |
 
-## Exam technique for this paper
+## Exam technique for this paper — the 12-mark levels (2027 specimen)
 
-How to judge the level of your answer honestly:
+| Level | Marks | Descriptor |
+|---|---|---|
+| 3 | 9–12 | Excellent knowledge and understanding in context, appropriate terminology; detailed discussion of two or more options; **well-justified recommendation**. Top marks: all options in detail and in context, plus why the alternatives were rejected. |
+| 2 | 5–8 | Good knowledge in context; detailed discussion of at least one option; judgement with some justification. Top of band: two or more options in detail and in context. |
+| 1 | 1–4 | Limited knowledge in context; little or no explanation; simple judgement. Top of band: all options outlined in context. |
+| 0 | 0 | No creditable response. |
 
-- **Knowledge only:** correct business points but no reference to the case → could be about any business.
-- **Application:** points are linked to the business (its name, products, workers, data).
-- **Analysis:** each point is developed — "this means… so… which leads to…" — to an effect on the business. Two well-developed points beat five undeveloped ones.
-- **Evaluation:** a supported judgement. Top-level evaluation in a recommendation question usually:
-  - chooses one option clearly;
-  - explains why it is better than the alternatives, using case evidence (e.g. cost compared with cash available, effect on the stated objective);
-  - adds a condition or qualification ("this depends on…", "in the long term…").
-
-Compare your answers with the indicative content. Ask:
-- Did I use the appendix data the examiner expected (look for figures quoted in the mark scheme)?
-- Did my judgement just repeat earlier points? If so, it is probably not credited as evaluation.
-- Did I cover both advantages and disadvantages when asked to "consider"?
-- Was any part far too long for its marks?
+How to place your answer: (1) Is there a recommendation? (2) How many options are discussed *in detail and in context*? (3) Does the recommendation explain why the others were rejected? An answer with two detailed options and a weak decision is usually Level 2 top / Level 3 bottom.
 
 ## Checklist while marking
 
-- [ ] Highlight K, App, An and Ev in each answer; any missing letter shows where marks went.
-- [ ] Check every (b) answer has a final decision paragraph.
-- [ ] Check calculations from appendices: formula, data, units.
-- [ ] Note whether you reached the required number of points in each (a) part.
-- [ ] Note timing: which question was rushed?
+- Did any answer stay generic (could be about any café)? That caps it at Level 1.
+- Did the recommendation add a new argument, or just repeat a point?
+- For (a): did you write exactly the number of points asked for (e.g. two advantages **and** two disadvantages)?
 
-**Error log** (one line per issue):
+## Rewrite
 
-| Paper / Q | Topic | Marks lost | Error type | Fix |
-|---|---|---|---|---|
-| e.g. 2025 P2 Q2(b) | Sources of finance | 4 | Judgement without comparison | Add "better than… because…" sentence |
-| e.g. Q4(a) | Location | 3 | Ignored Appendix 3 data | Quote and use one figure per point |
-
-Then write your **two targets** for the mock (e.g. "use one appendix figure in every (b) answer"; "start each (b) decision with 'I recommend…'").
+Rewrite one 12-mark answer with this frame:
+1. Option 1 — advantage (applied, analysed) / disadvantage (applied, analysed).
+2. Option 2 — same. (Option 3 — same, if there is one.)
+3. "TT should use … because … [link to its objective or main problem]. … is less suitable because … [figure from the case]. This depends on …"
 
 ## Quick-fire revision
 
-A model structure for a 12-mark recommendation (learn it):
-
-1. **Option A** — advantage (App + An); disadvantage (App + An).
-2. **Option B** — advantage (App + An); disadvantage (App + An).
-3. **(Option C** if given — same.)
-4. **Decision:** "I recommend B because… [link to objective/main problem, use data]. A is less suitable because… C is less suitable because… However, B will only succeed if…"
-
-Useful analysis links: → higher/lower costs → profit; → sales/revenue → market share; → cash flow → ability to pay debts; → motivation → productivity/labour turnover; → brand image → customer loyalty.
-
-Useful evaluation angles: short term vs long term; cost vs benefit; the business's objectives; its size, finance and legal form; risk; stakeholders' reactions; what the data does not tell you.
+- Formulas to know without a sheet: labour productivity; market share; total, average and variable cost; break-even; contribution; margin of safety; revenue; profit; working capital.
+- Seven factors in choosing a source of finance: size, legal form, amount, length of time, existing loans, cost, purpose.
+- Location: manufacturing v service factors; choosing a country.
+- Four PLC stages and four extension strategies.

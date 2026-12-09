@@ -1,6 +1,6 @@
 # The mole: calculations
 
-> **In the exam:** In Co-ordinated Sciences 0654 the mole is **Supplement** content, so it appears on the Extended papers. **Paper 4** (Theory, 2 h, 120 marks across biology, chemistry and physics) often has a short mole calculation inside a chemistry question (typically 2–4 marks, split into steps such as "calculate the number of moles of …", "calculate the volume of …"). **Paper 2** (Multiple Choice, 45 min, 40 questions) usually has 1–2 calculation questions. **Paper 6** (Alternative to Practical, 1 h 30 min, 60 marks) may ask you to process mass or gas-volume readings. The Periodic Table (with Ar values, e.g. Cl = 35.5, Cu = 64) and the molar gas volume, 24 dm³ at r.t.p., are printed on the paper.
+> **In the exam:** In Co-ordinated Sciences 0973 the mole is **Supplement** content, so it appears on the Extended papers. **Paper 4** (Theory, 2 h, 120 marks across biology, chemistry and physics) often has a short mole calculation inside a chemistry question (typically 2–4 marks, split into steps such as "calculate the number of moles of …", "calculate the volume of …"). **Paper 2** (Multiple Choice, 45 min, 40 questions) usually has 1–2 calculation questions. **Paper 6** (Alternative to Practical, 1 h 30 min, 60 marks) may ask you to process mass or gas-volume readings. The Periodic Table (with Ar values, e.g. Cl = 35.5, Cu = 64) and the molar gas volume, 24 dm³ at r.t.p., are printed on the paper.
 
 ## What you need to know
 
@@ -13,7 +13,7 @@
 - *Supplement:* use the molar gas volume, taken as 24 dm³ at room temperature and pressure, r.t.p., in calculations involving gases.
 - *Supplement:* calculate stoichiometric reacting masses, limiting reactants, volumes of gases at r.t.p., including conversion between cm³ and dm³.
 
-*Not in 0654 (separate Chemistry 0620 only):* concentrations in mol/dm³, titration calculations, empirical formulae, percentage yield, percentage purity and percentage composition. Limiting reactants are practised in the next session.
+*Not in 0973 (separate Chemistry 0620 only):* concentrations in mol/dm³, titration calculations, empirical formulae, percentage yield, percentage purity and percentage composition. Limiting reactants are practised in the next session.
 
 ## Notes
 

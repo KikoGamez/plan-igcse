@@ -1,0 +1,162 @@
+{
+ "id": "math-r1-22",
+ "cards": [
+  {
+   "f": "How do you estimate a calculation?",
+   "b": "Round every number to 1 significant figure, write the rounded calculation down, then work it out."
+  },
+  {
+   "f": "Significant figures vs decimal places",
+   "b": "s.f. count from the first non-zero digit; d.p. count after the decimal point. 0.004 507 = 0.004 51 (3 s.f.)."
+  },
+  {
+   "f": "5764 to 2 s.f.",
+   "b": "5800 (keep the zeros for place value)."
+  },
+  {
+   "f": "How do you order fractions, decimals and percentages?",
+   "b": "Convert them all to decimals, then compare."
+  },
+  {
+   "f": "Meaning of ≠, ≥, ≤",
+   "b": "Not equal to; greater than or equal to; less than or equal to."
+  },
+  {
+   "f": "Calculator rule for accuracy",
+   "b": "Never round in the middle; keep the full value and round only the final answer."
+  },
+  {
+   "f": "How do you enter 2 hours 30 minutes on a calculator?",
+   "b": "As 2.5 hours, or 2° 30′ 0″ with the degrees–minutes–seconds key."
+  },
+  {
+   "f": "Calculator shows 3.25 hours",
+   "b": "3 hours 15 minutes (0.25 × 60 = 15)."
+  },
+  {
+   "f": "Calculator shows 4.8 in a money answer",
+   "b": "$4.80: money is written to 2 decimal places."
+  },
+  {
+   "f": "3.15 a.m. and 3.15 p.m. in the 24-hour clock",
+   "b": "03 15 and 15 15."
+  },
+  {
+   "f": "How do you find a duration between two clock times?",
+   "b": "Count on: to the next hour, then whole hours, then the remaining minutes. Do not subtract as decimals."
+  },
+  {
+   "f": "Time zones: destination ahead by n hours",
+   "b": "Local time at the destination = time at the start + n hours."
+  },
+  {
+   "f": "Exchange rate $1 = €0.92: dollars to euros?",
+   "b": "Multiply by 0.92. Euros to dollars: divide by 0.92."
+  },
+  {
+   "f": "Units of time to know",
+   "b": "60 s = 1 min, 60 min = 1 h, 24 h = 1 day, 7 days = 1 week, 365 days = 1 year, 12 months = 1 year."
+  },
+  {
+   "f": "Rounding in context: 47 people, minibuses hold 12",
+   "b": "47 ÷ 12 = 3.9…, so 4 minibuses (you must round up)."
+  }
+ ],
+ "gaps": [
+  {
+   "s": "6.0849 rounded to 2 significant figures is ___ .",
+   "a": [
+    "6.1"
+   ]
+  },
+  {
+   "s": "0.008 362 rounded to 1 significant figure is ___ .",
+   "a": [
+    "0.008"
+   ]
+  },
+  {
+   "s": "Estimate: 19.6 × 3.04 ≈ ___ .",
+   "a": [
+    "60"
+   ]
+  },
+  {
+   "s": "1.75 hours = 1 hour and ___ minutes.",
+   "a": [
+    "45"
+   ]
+  },
+  {
+   "s": "9.20 p.m. in the 24-hour clock is ___ .",
+   "a": [
+    "21 20",
+    "2120",
+    "21:20"
+   ]
+  },
+  {
+   "s": "The time from 09 50 to 12 15 is 2 hours and ___ minutes.",
+   "a": [
+    "25"
+   ]
+  },
+  {
+   "s": "£1 = $1.25. £40 = $___ .",
+   "a": [
+    "50",
+    "50.00"
+   ]
+  },
+  {
+   "s": "There are ___ days in a year (use the syllabus value).",
+   "a": [
+    "365"
+   ]
+  }
+ ],
+ "short": [
+  {
+   "q": "Estimate the value of (21.4 + 38.9) ÷ 0.512, showing the rounded values.",
+   "model": "(20 + 40) ÷ 0.5 = 60 ÷ 0.5 = 120.",
+   "points": [
+    "20, 40 and 0.5",
+    "60 ÷ 0.5",
+    "120"
+   ]
+  },
+  {
+   "q": "Write these in order, smallest first: 0.6, 5/8, 61%, 0.6̇.",
+   "model": "0.6 = 0.600, 61% = 0.610, 5/8 = 0.625, 0.6̇ = 0.666…, so 0.6, 61%, 5/8, 0.6̇.",
+   "points": [
+    "Convert to decimals",
+    "0.6, 61%, 5/8, 0.6̇"
+   ]
+  },
+  {
+   "q": "A bus leaves at 14 48 and arrives at 17 05. How long is the journey?",
+   "model": "14 48 → 15 00 = 12 min; 15 00 → 17 00 = 2 h; 17 00 → 17 05 = 5 min. Total 2 h 17 min.",
+   "points": [
+    "Count on to 15 00",
+    "2 h 17 min"
+   ]
+  },
+  {
+   "q": "A cyclist rides 45 km in 3 hours 45 minutes. Find the average speed.",
+   "model": "3 h 45 min = 3.75 h. Speed = 45 ÷ 3.75 = 12 km/h.",
+   "points": [
+    "3.75 h",
+    "45 ÷ 3.75",
+    "12 km/h"
+   ]
+  },
+  {
+   "q": "Sydney is 9 hours ahead of Paris. A call is at 19 30 in Sydney. What time is it in Paris?",
+   "model": "Paris is behind, so subtract 9 hours: 19 30 − 9 h = 10 30.",
+   "points": [
+    "Subtract 9 hours",
+    "10 30"
+   ]
+  }
+ ]
+}

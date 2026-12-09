@@ -1,0 +1,51 @@
+{
+  "id": "bio-r1-14",
+  "questions": [
+    {
+      "type": "mcq",
+      "q": "Which is an example of discontinuous variation in humans?",
+      "options": [
+        "body length",
+        "body mass",
+        "ABO blood group",
+        "hand span"
+      ],
+      "answer": 2,
+      "why": "Blood groups give a limited number of phenotypes (A, B, AB, O) with no intermediates."
+    },
+    {
+      "type": "mcq",
+      "q": "Which statement about mutation is correct?",
+      "options": [
+        "It is a genetic change that forms new alleles.",
+        "It only happens when an organism needs to adapt.",
+        "It always harms the organism.",
+        "It is the transmission of genes to offspring."
+      ],
+      "answer": 0,
+      "why": "Mutation is a genetic change; it is the way new alleles are formed. It is random."
+    },
+    {
+      "type": "mcq",
+      "q": "In selective breeding, what decides which individuals reproduce?",
+      "options": [
+        "competition for resources",
+        "predators",
+        "humans choosing desirable features",
+        "random mutation"
+      ],
+      "answer": 2,
+      "why": "In selective (artificial) selection humans choose; in natural selection the environment does."
+    },
+    {
+      "type": "short",
+      "q": "Supplement: give the stages by which a population of bacteria becomes resistant to an antibiotic.",
+      "model": "A mutation gives some bacteria resistance; the antibiotic kills non-resistant bacteria; resistant bacteria survive, reproduce and pass on the resistance allele.",
+      "points": [
+        "mutation gives resistance",
+        "non-resistant killed, resistant survive and reproduce",
+        "pass on resistance allele"
+      ]
+    }
+  ]
+}

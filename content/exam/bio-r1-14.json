@@ -1,0 +1,88 @@
+{
+  "id": "bio-r1-14",
+  "questions": [
+    {
+      "lvl": 1,
+      "marks": 2,
+      "q": "State whether each of these is an example of continuous or discontinuous variation.\n(a) hand span\n(b) ABO blood group",
+      "ms": [
+        "(a) continuous",
+        "(b) discontinuous"
+      ],
+      "model": "(a) Continuous — any value within a range is possible.\n(b) Discontinuous — there are only four groups and no intermediates.",
+      "tip": "Continuous = a range between two extremes (measured); discontinuous = a few distinct categories."
+    },
+    {
+      "lvl": 1,
+      "marks": 2,
+      "q": "(a) Describe what is meant by a mutation. [1]\n(b) State the importance of mutation for variation. [1]",
+      "ms": [
+        "(a) a genetic change",
+        "(b) it is the way in which new alleles are formed"
+      ],
+      "model": "(a) A mutation is a genetic change.\n(b) Mutation is the way in which new alleles are formed.",
+      "tip": "Two short syllabus statements — no need for causes of mutation in 0973."
+    },
+    {
+      "lvl": 2,
+      "marks": 4,
+      "q": "A student measured the height of 30 classmates and recorded their blood groups.\n(a) State which feature shows continuous variation and which shows discontinuous variation. [2]\n(b) State the type of graph the student should draw for each set of data. [2]",
+      "ms": [
+        "(a) height: continuous",
+        "(a) blood group: discontinuous",
+        "(b) height: histogram (bars touching, equal class widths)",
+        "(b) blood group: bar chart (bars separate)"
+      ],
+      "model": "(a) Height shows continuous variation; blood group shows discontinuous variation.\n(b) Height should be shown on a histogram with touching bars and equal class widths; blood group on a bar chart with separate bars.",
+      "tip": "Measured data → histogram; categories → bar chart."
+    },
+    {
+      "lvl": 2,
+      "marks": 4,
+      "q": "Supplement. A hospital finds that an antibiotic no longer cures infections caused by one type of bacterium. Describe how this antibiotic-resistant strain developed by natural selection.",
+      "ms": [
+        "a mutation gave some bacteria resistance / variation in the population",
+        "the antibiotic killed the non-resistant bacteria",
+        "resistant bacteria survived",
+        "resistant bacteria reproduced",
+        "passed on the resistance allele to the next generation",
+        "over many generations the resistant strain became common"
+      ],
+      "model": "A random mutation gave a few bacteria an allele for resistance. When the antibiotic was used, non-resistant bacteria were killed but the resistant ones survived. They reproduced quickly and passed on the resistance allele, so over many generations the resistant strain became common.",
+      "tip": "Bacteria do not 'become resistant' — resistant ones are already there and are selected."
+    },
+    {
+      "lvl": 3,
+      "marks": 6,
+      "q": "The peppered moth rests on tree trunks during the day and is eaten by birds. Most moths used to be pale, matching the pale lichen on trees. After air pollution blackened the tree trunks with soot, the dark form became the most common form in industrial areas.\nExplain how natural selection caused this change.",
+      "ms": [
+        "variation exists in the population: some moths are pale and some are dark",
+        "the dark colour is caused by an allele (produced originally by mutation)",
+        "on dark trunks, dark moths are better camouflaged / pale moths are more visible",
+        "birds eat more of the pale moths (predation)",
+        "dark moths are more likely to survive and reproduce",
+        "they pass on the allele for dark colour to their offspring",
+        "over many generations the dark form / allele becomes more common"
+      ],
+      "model": "There was variation in the moth population: some moths were pale and a few were dark, the dark colour being caused by an allele that arose by mutation. When the tree trunks became blackened by soot, the dark moths were better camouflaged, while the pale moths were easily seen by birds. Birds ate more of the pale moths, so the dark moths were more likely to survive and reproduce. They passed the allele for dark colour on to their offspring. Over many generations, the proportion of dark moths in the population increased until they became the most common form.",
+      "tip": "Individuals do not change colour to adapt; the population changes because survivors pass on their alleles."
+    },
+    {
+      "lvl": 3,
+      "marks": 6,
+      "q": "A farmer wants a herd of dairy cattle that produce a large volume of milk and are calm and easy to handle.\n(a) Describe how the farmer could use selective breeding to produce this herd. [4]\n(b) State two differences between selective breeding and natural selection. [2]",
+      "ms": [
+        "(a) choose / select the cows that produce the most milk and are calmest",
+        "(a) choose a bull whose mother / female relatives had a high milk yield (and that is calm)",
+        "(a) breed them together",
+        "(a) select the offspring with the best combination of features and breed them",
+        "(a) repeat over many generations",
+        "(b) in selective breeding humans choose which individuals breed; in natural selection the environment does",
+        "(b) selective breeding selects features useful to humans; natural selection selects features that help survival / reproduction",
+        "(b) selective breeding is (usually) faster"
+      ],
+      "model": "(a) The farmer selects the cows in the herd that give the most milk and are calmest, and breeds them with a calm bull whose mother had a high milk yield. From the calves, he selects those that grow into the calmest, highest-yielding cows and breeds them again. This is repeated over many generations until the whole herd has both features.\n(b) In selective breeding humans choose which animals breed, whereas in natural selection the environment determines which individuals survive to breed. Selective breeding selects features that are useful to humans, while natural selection favours features that help survival.",
+      "tip": "Bulls do not produce milk, so the bull is chosen using the milk yield of its female relatives."
+    }
+  ]
+}

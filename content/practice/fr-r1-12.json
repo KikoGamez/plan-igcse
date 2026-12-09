@@ -1,0 +1,161 @@
+{
+  "id": "fr-r1-12",
+  "cards": [
+    {
+      "f": "venir de + infinitive (present / imperfect)",
+      "b": "je viens de manger = I have just eaten; je venais de manger = I had just eaten."
+    },
+    {
+      "f": "depuis + imperfect",
+      "b": "J'attendais depuis une heure quand il est arrivé = I had been waiting for an hour when…"
+    },
+    {
+      "f": "Imperative of -er verbs, tu form",
+      "b": "Drop the -s: Mange ! Regarde ! Va ! (but Vas-y !)."
+    },
+    {
+      "f": "Imperative of être and avoir",
+      "b": "sois, soyons, soyez; aie, ayons, ayez. Formal 'please': veuillez + inf."
+    },
+    {
+      "f": "Reflexive imperative: get up! / don't get up!",
+      "b": "Lève-toi ! / Ne te lève pas !  (vous: Levez-vous ! / Ne vous levez pas !)"
+    },
+    {
+      "f": "Inversion with il/elle/on after a vowel",
+      "b": "Add -t-: A-t-il fini ? Joue-t-elle ? Où va-t-on ?"
+    },
+    {
+      "f": "Verbs + à + infinitive",
+      "b": "aider à, apprendre à, commencer à, continuer à, réussir à, s'intéresser à, inviter à."
+    },
+    {
+      "f": "Verbs + de + infinitive",
+      "b": "décider de, essayer de, oublier de, arrêter de, finir de, refuser de, choisir de, avoir besoin/envie/peur de."
+    },
+    {
+      "f": "Perfect infinitive",
+      "b": "après avoir + participle (après avoir mangé); après être + participle with agreement (après être arrivée)."
+    },
+    {
+      "f": "Present participle + en",
+      "b": "nous form − ons + ant: en faisant, en mangeant = while/by doing. Irregular: étant, ayant, sachant."
+    },
+    {
+      "f": "Recognise the passive",
+      "b": "être + past participle: est organisé (is), a été construit (was), sera ouvert (will be); par = by."
+    },
+    {
+      "f": "Subjunctive forms to recognise",
+      "b": "soit (être), ait (avoir), fasse (faire), aille (aller), puisse (pouvoir) — after il faut que, bien que, pour que, vouloir que."
+    },
+    {
+      "f": "Order of two object pronouns",
+      "b": "me/te/se/nous/vous → le/la/les → lui/leur → y → en. Je le lui donne. Il y en a."
+    },
+    {
+      "f": "qui / que / dont / où",
+      "b": "qui = subject (+ verb); que = object (+ subject); dont = of which/whose; où = where/when."
+    },
+    {
+      "f": "ce qui / ce que",
+      "b": "what: Ce qui m'intéresse (subject), Ce que j'aime (object), c'est…"
+    }
+  ],
+  "gaps": [
+    {
+      "s": "J'ai réussi ___ mon examen de piano. (+ infinitive: passer)",
+      "a": [
+        "à passer",
+        "à"
+      ]
+    },
+    {
+      "s": "___-toi, il est sept heures ! (se lever)",
+      "a": [
+        "Lève",
+        "lève"
+      ]
+    },
+    {
+      "s": "Je ___ de finir mes devoirs. (I have just)",
+      "a": [
+        "viens"
+      ]
+    },
+    {
+      "s": "Le château a été ___ au XVe siècle. (construire)",
+      "a": [
+        "construit"
+      ]
+    },
+    {
+      "s": "J'écoute de la musique en ___ mes devoirs. (faire)",
+      "a": [
+        "faisant"
+      ]
+    },
+    {
+      "s": "C'est le film ___ tout le monde parle. (of which)",
+      "a": [
+        "dont"
+      ]
+    },
+    {
+      "s": "Mon portable est moins cher que le ___ . (yours, tu)",
+      "a": [
+        "tien"
+      ]
+    },
+    {
+      "s": "___ m'intéresse, c'est la musique. (What)",
+      "a": [
+        "Ce qui",
+        "ce qui"
+      ]
+    }
+  ],
+  "short": [
+    {
+      "q": "Give the imperative: (a) tu – finir (b) vous – avoir patience (c) tu – ne pas s'inquiéter. [3]",
+      "model": "(a) Finis ! (b) Ayez de la patience ! (c) Ne t'inquiète pas !",
+      "points": [
+        "Finis (1)",
+        "Ayez (1)",
+        "Ne t'inquiète pas (1)"
+      ]
+    },
+    {
+      "q": "Rewrite with après avoir / après être: (a) Il a mangé, puis il est sorti. (b) Nous sommes arrivés, puis nous avons dormi. [2]",
+      "model": "(a) Après avoir mangé, il est sorti. (b) Après être arrivés, nous avons dormi.",
+      "points": [
+        "après avoir mangé (1)",
+        "après être arrivés with agreement (1)"
+      ]
+    },
+    {
+      "q": "Join the sentences with a relative pronoun: (a) J'ai une tante. Elle habite à Paris. (b) Voici la ville. J'ai passé mes vacances dans cette ville. [2]",
+      "model": "(a) J'ai une tante qui habite à Paris. (b) Voici la ville où j'ai passé mes vacances.",
+      "points": [
+        "qui (1)",
+        "où (1)"
+      ]
+    },
+    {
+      "q": "Replace the words in brackets with pronouns: (a) Je donne [le cadeau] [à ma sœur]. (b) Il met [les livres] [dans le sac]. [2]",
+      "model": "(a) Je le lui donne. (b) Il les y met.",
+      "points": [
+        "le lui (1)",
+        "les y (1)"
+      ]
+    },
+    {
+      "q": "Explain what these mean and which structure they use: (a) La piscine sera ouverte en juin. (b) Il faut que je fasse mes devoirs. [2]",
+      "model": "(a) The pool will be opened in June — passive (être in the future + participle). (b) I have to do my homework — subjunctive (fasse) after il faut que.",
+      "points": [
+        "(a) meaning + passive (1)",
+        "(b) meaning + subjunctive (1)"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,161 @@
+{
+ "id": "stats-r1-12",
+ "cards": [
+  {
+   "f": "Features of a normal distribution",
+   "b": "Continuous; symmetrical; bell-shaped; mean = median = mode."
+  },
+  {
+   "f": "Notation N(μ, σ²)",
+   "b": "Normal distribution with mean μ and standard deviation σ (variance σ²). N(50, 4²) has sd 4."
+  },
+  {
+   "f": "68 / 95 / 99.7",
+   "b": "About 68% within μ ± σ, 95% within μ ± 2σ, almost all (99.7%) within μ ± 3σ."
+  },
+  {
+   "f": "Percentage above μ + σ",
+   "b": "16% (half of the 32% outside μ ± σ)."
+  },
+  {
+   "f": "Percentage above μ + 2σ",
+   "b": "2.5% (half of the 5% outside μ ± 2σ)."
+  },
+  {
+   "f": "Percentage between μ and μ + 2σ",
+   "b": "47.5%"
+  },
+  {
+   "f": "When is a normal model suitable?",
+   "b": "Continuous data, roughly symmetrical and bell-shaped, with mean ≈ median ≈ mode."
+  },
+  {
+   "f": "Unusual value in a normal distribution",
+   "b": "More than 3 standard deviations from the mean (outside μ ± 3σ)."
+  },
+  {
+   "f": "Sample means vs individual values",
+   "b": "Sample means are less spread out, because high and low values in each sample cancel out."
+  },
+  {
+   "f": "Warning lines",
+   "b": "Target ± 2 × standard deviation of the sample means. About 1 in 20 samples fall outside by chance."
+  },
+  {
+   "f": "Action lines",
+   "b": "Target ± 3 × standard deviation of the sample means. Almost no samples fall outside by chance."
+  },
+  {
+   "f": "Sample mean inside the warning lines",
+   "b": "Process in control: continue."
+  },
+  {
+   "f": "Sample mean between warning and action lines",
+   "b": "Take another sample immediately; if also outside the warning lines, stop and adjust."
+  },
+  {
+   "f": "Sample mean outside an action line",
+   "b": "Stop the process and adjust/reset the machine."
+  },
+  {
+   "f": "What does a range control chart show?",
+   "b": "Variability. A large sample range means the process has become inconsistent, even if the mean is on target."
+  }
+ ],
+ "gaps": [
+  {
+   "s": "In a normal distribution the mean, median and ___ are equal.",
+   "a": [
+    "mode"
+   ]
+  },
+  {
+   "s": "About ___ % of values lie within one standard deviation of the mean.",
+   "a": [
+    "68"
+   ]
+  },
+  {
+   "s": "X ~ N(40, 5²). About 95% of values lie between 30 and ___ .",
+   "a": [
+    "50"
+   ]
+  },
+  {
+   "s": "Warning lines are drawn at target ± ___ standard deviations of the sample means.",
+   "a": [
+    "2",
+    "two"
+   ]
+  },
+  {
+   "s": "Action lines are drawn at target ± ___ standard deviations of the sample means.",
+   "a": [
+    "3",
+    "three"
+   ]
+  },
+  {
+   "s": "About 1 in ___ sample means lie outside the warning lines by chance.",
+   "a": [
+    "20",
+    "twenty"
+   ]
+  },
+  {
+   "s": "Heights are N(160, 8²). About ___ % are taller than 176 cm.",
+   "a": [
+    "2.5"
+   ]
+  },
+  {
+   "s": "A value more than 3 standard deviations from the mean is very ___ .",
+   "a": [
+    "unusual",
+    "unlikely",
+    "rare"
+   ]
+  }
+ ],
+ "short": [
+  {
+   "q": "Masses are N(250, 10²). Estimate the percentage of masses between 240 and 270 g. [2]",
+   "model": "240 = μ − σ and 270 = μ + 2σ. 34% + 47.5% = 81.5%.",
+   "points": [
+    "identify μ − σ and μ + 2σ",
+    "81.5%"
+   ]
+  },
+  {
+   "q": "Give two reasons why the waiting times at a doctor's surgery, which have mean 12 min, median 9 min and mode 6 min, should not be modelled by a normal distribution. [2]",
+   "model": "Mean > median > mode, so the data are positively skewed, not symmetrical; a normal distribution needs mean = median = mode.",
+   "points": [
+    "mean, median, mode not equal",
+    "skewed / not symmetrical"
+   ]
+  },
+  {
+   "q": "Target 750 ml; standard deviation of the sample means 2.5 ml. Calculate the warning and action limits. [2]",
+   "model": "Warning: 750 ± 5 → 745 and 755 ml. Action: 750 ± 7.5 → 742.5 and 757.5 ml.",
+   "points": [
+    "745 and 755",
+    "742.5 and 757.5"
+   ]
+  },
+  {
+   "q": "Explain why a quality controller plots sample means rather than individual values. [1]",
+   "model": "Sample means vary less than individual values, so a change in the machine's average is easier to detect.",
+   "points": [
+    "sample means less variable / show changes in the process more clearly"
+   ]
+  },
+  {
+   "q": "Test marks are N(62, 8²). Leo's standardised score is −2. Find his mark and the approximate percentage of students who scored less. [2]",
+   "model": "62 − 2 × 8 = 46. About 2.5% scored less.",
+   "points": [
+    "46",
+    "2.5%"
+   ]
+  }
+ ]
+}

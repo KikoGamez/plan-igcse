@@ -60,6 +60,14 @@
   {
    "f": "How may probabilities be written?",
    "b": "Fraction, decimal or percentage (never a ratio or in words)."
+  },
+  {
+   "f": "Fair, biased, random",
+   "b": "Fair: all outcomes equally likely. Biased: some outcomes more likely. Random: every item has the same chance of being chosen."
+  },
+  {
+   "f": "A ⊈ B",
+   "b": "A is not a subset of B."
   }
  ],
  "gaps": [

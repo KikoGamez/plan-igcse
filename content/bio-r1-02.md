@@ -1,6 +1,6 @@
 # Movement into and out of cells; biological molecules
 
-> **In the exam:** In Co-ordinated Sciences 0654, Biology questions appear alongside Chemistry and Physics in the same papers. **Paper 2** (Multiple Choice, Extended: 45 min, 40 four-option questions across all three sciences, 30 %) is likely to include items on which process is happening, the direction of water movement, or food test results. **Paper 4** (Theory, Extended: 2 h, 120 marks, 50 %; in the 2025 specimen Questions 1–4 are Biology, about 40 marks) often has a few marks on osmosis in plant tissue, active transport into root hairs or food tests inside a mixed-topic Biology question. **Paper 6** (Alternative to Practical: 1 h 30 min, 60 marks, 20 %, all three sciences) lists diffusion, osmosis and food tests among its Biology contexts: expect percentage change in mass, graphs, variables, method and safety.
+> **In the exam:** In Co-ordinated Sciences 0973, Biology questions appear alongside Chemistry and Physics in the same papers. **Paper 2** (Multiple Choice, Extended: 45 min, 40 four-option questions across all three sciences, 30 %) is likely to include items on which process is happening, the direction of water movement, or food test results. **Paper 4** (Theory, Extended: 2 h, 120 marks, 50 %; in the 2025 specimen Questions 1–4 are Biology, about 40 marks) often has a few marks on osmosis in plant tissue, active transport into root hairs or food tests inside a mixed-topic Biology question. **Paper 6** (Alternative to Practical: 1 h 30 min, 60 marks, 20 %, all three sciences) lists diffusion, osmosis and food tests among its Biology contexts: expect percentage change in mass, graphs, variables, method and safety.
 
 ## What you need to know
 
@@ -50,6 +50,67 @@ Factors that influence the **rate** of diffusion (Supplement — investigate):
 | Steeper concentration gradient | faster | greater difference → greater net movement |
 | Shorter distance | faster | particles have less far to travel (thin walls, one cell thick) |
 
+<svg viewBox="0 0 600 260" role="img" aria-label="Diffusion of particles across a membrane down a concentration gradient" style="max-width:100%;height:auto" xmlns="http://www.w3.org/2000/svg" font-family="sans-serif" font-size="13" fill="none" stroke="currentColor" stroke-width="1.5">
+<rect x="40" y="40" width="520" height="170" rx="6"/>
+<line x1="300" y1="40" x2="300" y2="210" stroke-dasharray="6 4" stroke-width="2"/>
+<circle cx="110" cy="131" r="4" fill="#2a7ab0" stroke="none"/>
+<circle cx="140" cy="140" r="4" fill="#2a7ab0" stroke="none"/>
+<circle cx="199" cy="64" r="4" fill="#2a7ab0" stroke="none"/>
+<circle cx="58" cy="172" r="4" fill="#2a7ab0" stroke="none"/>
+<circle cx="115" cy="88" r="4" fill="#2a7ab0" stroke="none"/>
+<circle cx="202" cy="76" r="4" fill="#2a7ab0" stroke="none"/>
+<circle cx="201" cy="177" r="4" fill="#2a7ab0" stroke="none"/>
+<circle cx="175" cy="159" r="4" fill="#2a7ab0" stroke="none"/>
+<circle cx="209" cy="64" r="4" fill="#2a7ab0" stroke="none"/>
+<circle cx="124" cy="59" r="4" fill="#2a7ab0" stroke="none"/>
+<circle cx="220" cy="178" r="4" fill="#2a7ab0" stroke="none"/>
+<circle cx="219" cy="184" r="4" fill="#2a7ab0" stroke="none"/>
+<circle cx="146" cy="167" r="4" fill="#2a7ab0" stroke="none"/>
+<circle cx="157" cy="186" r="4" fill="#2a7ab0" stroke="none"/>
+<circle cx="257" cy="69" r="4" fill="#2a7ab0" stroke="none"/>
+<circle cx="86" cy="85" r="4" fill="#2a7ab0" stroke="none"/>
+<circle cx="199" cy="97" r="4" fill="#2a7ab0" stroke="none"/>
+<circle cx="172" cy="109" r="4" fill="#2a7ab0" stroke="none"/>
+<circle cx="136" cy="137" r="4" fill="#2a7ab0" stroke="none"/>
+<circle cx="189" cy="182" r="4" fill="#2a7ab0" stroke="none"/>
+<circle cx="212" cy="185" r="4" fill="#2a7ab0" stroke="none"/>
+<circle cx="252" cy="194" r="4" fill="#2a7ab0" stroke="none"/>
+<circle cx="209" cy="78" r="4" fill="#2a7ab0" stroke="none"/>
+<circle cx="253" cy="190" r="4" fill="#2a7ab0" stroke="none"/>
+<circle cx="219" cy="85" r="4" fill="#2a7ab0" stroke="none"/>
+<circle cx="121" cy="64" r="4" fill="#2a7ab0" stroke="none"/>
+<circle cx="251" cy="194" r="4" fill="#2a7ab0" stroke="none"/>
+<circle cx="75" cy="167" r="4" fill="#2a7ab0" stroke="none"/>
+<circle cx="149" cy="76" r="4" fill="#2a7ab0" stroke="none"/>
+<circle cx="123" cy="163" r="4" fill="#2a7ab0" stroke="none"/>
+<circle cx="256" cy="61" r="4" fill="#2a7ab0" stroke="none"/>
+<circle cx="196" cy="61" r="4" fill="#2a7ab0" stroke="none"/>
+<circle cx="258" cy="192" r="4" fill="#2a7ab0" stroke="none"/>
+<circle cx="171" cy="195" r="4" fill="#2a7ab0" stroke="none"/>
+<circle cx="126" cy="66" r="4" fill="#2a7ab0" stroke="none"/>
+<circle cx="193" cy="59" r="4" fill="#2a7ab0" stroke="none"/>
+<circle cx="100" cy="112" r="4" fill="#2a7ab0" stroke="none"/>
+<circle cx="195" cy="77" r="4" fill="#2a7ab0" stroke="none"/>
+<circle cx="65" cy="176" r="4" fill="#2a7ab0" stroke="none"/>
+<circle cx="127" cy="189" r="4" fill="#2a7ab0" stroke="none"/>
+<circle cx="521" cy="108" r="4" fill="#2a7ab0" stroke="none"/>
+<circle cx="421" cy="128" r="4" fill="#2a7ab0" stroke="none"/>
+<circle cx="463" cy="138" r="4" fill="#2a7ab0" stroke="none"/>
+<circle cx="444" cy="142" r="4" fill="#2a7ab0" stroke="none"/>
+<circle cx="531" cy="126" r="4" fill="#2a7ab0" stroke="none"/>
+<circle cx="414" cy="156" r="4" fill="#2a7ab0" stroke="none"/>
+<circle cx="540" cy="128" r="4" fill="#2a7ab0" stroke="none"/>
+<circle cx="441" cy="57" r="4" fill="#2a7ab0" stroke="none"/>
+<line x1="230" y1="125" x2="370" y2="125" stroke="#d1495b" stroke-width="3"/><path d="M358.9,129.7 L370,125 L358.9,120.3 Z" fill="#d1495b" stroke="#d1495b" stroke-width="1"/>
+<text x="300" y="112" text-anchor="middle" font-size="13" font-weight="bold" fill="#d1495b" stroke="none">net movement</text>
+<text x="170" y="30" text-anchor="middle" fill="currentColor" stroke="none">higher concentration</text>
+<text x="430" y="30" text-anchor="middle" fill="currentColor" stroke="none">lower concentration</text>
+<text x="300" y="232" text-anchor="middle" fill="currentColor" stroke="none">cell membrane</text>
+<text x="300" y="250" text-anchor="middle" font-size="12" fill="currentColor" stroke="none">(particles move randomly in both directions; more cross from left to right)</text>
+</svg>
+
+*Figure: diffusion — a net movement of particles from a region of higher concentration to a region of lower concentration, down the concentration gradient, because of their random movement.*
+
 ### Osmosis
 
 - Core: water diffuses through **partially permeable membranes** by osmosis; water moves into and out of cells by osmosis through the **cell membrane**.
@@ -78,6 +139,37 @@ Importance of water potential and osmosis in uptake and loss of water (Supplemen
 - Water moves from cell to cell across the root down a water potential gradient.
 - Leaves lose water; if loss is greater than uptake, cells become flaccid and the plant wilts.
 - Animal cells have no wall, so the water potential of blood and tissue fluid must be kept suitable or cells are damaged (they burst or shrink).
+
+<svg viewBox="0 0 720 265" role="img" aria-label="Plant cells that are turgid, flaccid and plasmolysed" style="max-width:100%;height:auto" xmlns="http://www.w3.org/2000/svg" font-family="sans-serif" font-size="13" fill="none" stroke="currentColor" stroke-width="1.5">
+<rect x="40" y="60" width="140" height="150" rx="6" stroke-width="3"/>
+<rect x="46" y="66" width="128" height="138" rx="4" stroke-width="1"/>
+<rect x="58" y="78" width="104" height="114" rx="14" fill="#2a7ab0" fill-opacity="0.15" stroke="#2a7ab0"/>
+<line x1="110" y1="25" x2="110" y2="55" stroke="#2a7ab0" stroke-width="2"/><path d="M106.9,47.6 L110,55 L113.1,47.6 Z" fill="#2a7ab0" stroke="#2a7ab0" stroke-width="1"/>
+<line x1="25" y1="135" x2="45" y2="135" stroke="#2a7ab0" stroke-width="2"/><path d="M37.6,138.1 L45,135 L37.6,131.9 Z" fill="#2a7ab0" stroke="#2a7ab0" stroke-width="1"/>
+<rect x="240" y="60" width="140" height="150" rx="6" stroke-width="3"/>
+<rect x="246" y="66" width="128" height="138" rx="4" stroke-width="1"/>
+<rect x="280" y="105" width="60" height="60" rx="12" fill="#2a7ab0" fill-opacity="0.15" stroke="#2a7ab0"/>
+<line x1="310" y1="55" x2="310" y2="25" stroke="#2a7ab0" stroke-width="2"/><path d="M313.1,32.4 L310,25 L306.9,32.4 Z" fill="#2a7ab0" stroke="#2a7ab0" stroke-width="1"/>
+<rect x="440" y="60" width="140" height="150" rx="6" stroke-width="3"/>
+<path d="M470,90 C490,75 535,78 550,95 C562,120 558,165 540,180 C520,192 485,190 472,175 C458,155 455,110 470,90 Z" stroke-width="1"/>
+<ellipse cx="510" cy="135" rx="22" ry="26" fill="#2a7ab0" fill-opacity="0.15" stroke="#2a7ab0"/>
+<line x1="510" y1="55" x2="510" y2="25" stroke="#2a7ab0" stroke-width="2"/><path d="M513.1,32.4 L510,25 L506.9,32.4 Z" fill="#2a7ab0" stroke="#2a7ab0" stroke-width="1"/>
+<line x1="445" y1="135" x2="425" y2="135" stroke="#2a7ab0" stroke-width="2"/><path d="M432.4,131.9 L425,135 L432.4,138.1 Z" fill="#2a7ab0" stroke="#2a7ab0" stroke-width="1"/>
+<text x="110" y="232" text-anchor="middle" font-size="13" font-weight="bold" fill="currentColor" stroke="none">TURGID</text>
+<text x="110" y="250" text-anchor="middle" font-size="12" fill="currentColor" stroke="none">in water / dilute solution</text>
+<text x="310" y="232" text-anchor="middle" font-size="13" font-weight="bold" fill="currentColor" stroke="none">FLACCID</text>
+<text x="310" y="250" text-anchor="middle" font-size="12" fill="currentColor" stroke="none">water lost by osmosis</text>
+<text x="510" y="232" text-anchor="middle" font-size="13" font-weight="bold" fill="currentColor" stroke="none">PLASMOLYSED</text>
+<text x="510" y="250" text-anchor="middle" font-size="12" fill="currentColor" stroke="none">in concentrated solution</text>
+<line x1="579" y1="95" x2="600" y2="95" stroke-width="1"/><text x="604" y="99" fill="currentColor" stroke="none">cell wall</text>
+<line x1="548" y1="150" x2="600" y2="150" stroke-width="1"/><text x="604" y="154" fill="currentColor" stroke="none">membrane pulled</text>
+<text x="604" y="168" fill="currentColor" stroke="none">away from wall</text>
+<text x="110" y="16" text-anchor="middle" font-size="12" fill="#2a7ab0" stroke="none">water in</text>
+<text x="310" y="16" text-anchor="middle" font-size="12" fill="#2a7ab0" stroke="none">water out</text>
+<text x="510" y="16" text-anchor="middle" font-size="12" fill="#2a7ab0" stroke="none">water out</text>
+</svg>
+
+*Figure: plant cells in solutions of different concentration (blue = vacuole; arrows = net movement of water by osmosis). The cell wall stops a turgid cell bursting; in plasmolysis the membrane and cytoplasm pull away from the wall.*
 
 ### Active transport
 

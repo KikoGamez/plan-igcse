@@ -59,7 +59,7 @@
   },
   {
    "f": "Which texts to use for practice?",
-   "b": "An unseen real 0500 Paper 2 Section A with its mark scheme."
+   "b": "An unseen Section A from a real 0500 Paper 2 (0500/21, 22 or 23 – the same papers as 0990) with its mark scheme."
   }
  ],
  "gaps": [
@@ -101,11 +101,9 @@
    ]
   },
   {
-   "s": "You must use ideas from ___ texts.",
+   "s": "When there are two texts, use ideas from ___ of them.",
    "a": [
-    "both",
-    "two",
-    "2"
+    "both"
    ]
   },
   {

@@ -1,6 +1,6 @@
 # Mass, weight, density and forces
 
-> **In the exam:** In Co-ordinated Sciences 0654 (Extended) these Physics questions appear alongside Biology and Chemistry. Paper 2 (Multiple Choice, 45 min, 40 questions across all three sciences): typically 1–3 items here (mass vs weight, density and floating, resultant force, load–extension graphs). Paper 4 (Theory, 2 h, 120 marks): a common Physics part of 4–8 marks combining W = mg, F = ma and resultant force, or a load–extension graph with k = F ÷ x. Paper 6 (Alternative to Practical, 1 h 30 min, 60 marks): density by displacement and the spring (load–extension) experiment are classic Physics contexts ("experiments using springs and balances" is named in the syllabus).
+> **In the exam:** In Co-ordinated Sciences 0973 (Extended) these Physics questions appear alongside Biology and Chemistry. Paper 2 (Multiple Choice, 45 min, 40 questions across all three sciences): typically 1–3 items here (mass vs weight, density and floating, resultant force, load–extension graphs). Paper 4 (Theory, 2 h, 120 marks): a common Physics part of 4–8 marks combining W = mg, F = ma and resultant force, or a load–extension graph with k = F ÷ x. Paper 6 (Alternative to Practical, 1 h 30 min, 60 marks): density by displacement and the spring (load–extension) experiment are classic Physics contexts ("experiments using springs and balances" is named in the syllabus).
 
 ## What you need to know
 
@@ -16,7 +16,7 @@ Syllabus sections P1.3, P1.4 and P1.5.1 (Core, then *Supplement* for Extended).
 - *Supplement:* F = ma; the resultant force and the acceleration are in the same direction.
 - *Supplement:* sketch, plot and interpret load–extension graphs for an elastic solid and describe the experiment; spring constant k = F ÷ x (force per unit extension); limit of proportionality (the elastic limit is **not** required).
 
-**Not in 0654** (it is in Physics 0625): circular motion. Skip it.
+**Not in 0973** (it is in Physics 0625): circular motion. Skip it.
 
 ## Notes
 
@@ -57,6 +57,15 @@ Conversions: 1 g/cm³ = 1000 kg/m³; 1 m³ = 1 000 000 cm³; 1 cm³ = 1 ml. Wate
 - Friction acts between surfaces, can stop them sliding, and causes heating; drag acts in liquids and gases (air resistance) and increases with speed.
 - **F = ma (Supplement):** always use the **resultant** force. The acceleration is in the direction of the resultant force.
 
+<svg viewBox="0 0 600 262" role="img" aria-label="Force diagram of a car: driving force 800 N forwards, friction and drag 300 N backwards, weight down, normal contact force up; resultant 500 N forwards" style="max-width:100%;height:auto">
+<defs><marker id="p2a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="currentColor"/></marker></defs>
+<rect x="230" y="90" width="140" height="60" rx="6" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<g stroke="currentColor" stroke-width="2" marker-end="url(#p2a)"><line x1="370" y1="120" x2="500" y2="120"/><line x1="230" y1="120" x2="145" y2="120"/><line x1="300" y1="150" x2="300" y2="215"/><line x1="300" y1="90" x2="300" y2="30"/></g>
+<g fill="currentColor" font-family="sans-serif" font-size="13"><text x="300" y="125" text-anchor="middle">car</text><text x="378" y="108">driving force 800 N</text><text x="222" y="108" text-anchor="end">friction + drag 300 N</text><text x="310" y="210">weight</text><text x="310" y="40">normal contact force</text><text x="300" y="248" text-anchor="middle" fill="#2a7ab0">resultant = 800 − 300 = 500 N forwards → the car accelerates</text></g>
+</svg>
+
+*Force diagram: draw each force as an arrow from the object, labelled. Up and down forces balance here; the horizontal resultant decides the motion.*
+
 ### Springs and load–extension graphs (Supplement)
 
 - Extension x = stretched length − original (unstretched) length.
@@ -64,6 +73,17 @@ Conversions: 1 g/cm³ = 1000 kg/m³; 1 m³ = 1 000 000 cm³; 1 cm³ = 1 ml. Wate
 - The graph is a straight line through the origin while extension is proportional to load.
 - **Limit of proportionality:** the point beyond which the graph is no longer a straight line (extension is no longer proportional to load).
 - Spring constant k = F ÷ x = gradient of the straight part of a load–extension graph (load on the y-axis). A stiffer spring has a larger k.
+
+<svg viewBox="0 0 600 270" role="img" aria-label="Load–extension graph: straight line through the origin up to the limit of proportionality, then curving" style="max-width:100%;height:auto">
+<path d="M70 20 V230 H560" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<path d="M70 230 L380 80 Q450 50 540 40" fill="none" stroke="#2a7ab0" stroke-width="2.5"/>
+<circle cx="380" cy="80" r="4" fill="currentColor"/>
+<path d="M150 191 H300 V119" fill="none" stroke="currentColor" stroke-dasharray="4 4"/>
+<line x1="362" y1="63" x2="376" y2="76" stroke="currentColor"/>
+<g fill="currentColor" font-family="sans-serif" font-size="13"><text x="360" y="58" text-anchor="end">limit of proportionality</text><text x="225" y="208" text-anchor="middle">Δx</text><text x="308" y="160">ΔF</text><text x="420" y="170">k = gradient = ΔF ÷ Δx</text><text x="420" y="188">(straight part only)</text><text x="315" y="258" text-anchor="middle">extension / cm</text><text transform="translate(30 160) rotate(-90)">load / N</text></g>
+</svg>
+
+*Load–extension graph for a spring: extension ∝ load up to the limit of proportionality; beyond it the line curves.*
 
 ### Paper 6 skills for this topic
 

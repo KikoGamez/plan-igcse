@@ -1,6 +1,6 @@
 # Characteristics of living organisms and cells
 
-> **In the exam:** In Co-ordinated Sciences 0654, Biology questions appear alongside Chemistry and Physics in the same papers. **Paper 2** (Multiple Choice, Extended: 45 min, 40 four-option questions across all three sciences, 30 %) is likely to include items on the characteristics of living organisms, identifying cell structures or specialised cells, and a magnification calculation. **Paper 4** (Theory, Extended: 2 h, 120 marks, 50 %; in the 2025 specimen Questions 1–4 are Biology, about 40 marks) often uses a cell diagram, a micrograph or a magnification calculation as one part of a mixed-topic Biology question. **Paper 6** (Alternative to Practical: 1 h 30 min, 60 marks, 20 %, all three sciences) can ask you to draw a specimen, measure an image and calculate magnification or actual size.
+> **In the exam:** In Co-ordinated Sciences 0973, Biology questions appear alongside Chemistry and Physics in the same papers. **Paper 2** (Multiple Choice, Extended: 45 min, 40 four-option questions across all three sciences, 30 %) is likely to include items on the characteristics of living organisms, identifying cell structures or specialised cells, and a magnification calculation. **Paper 4** (Theory, Extended: 2 h, 120 marks, 50 %; in the 2025 specimen Questions 1–4 are Biology, about 40 marks) often uses a cell diagram, a micrograph or a magnification calculation as one part of a mixed-topic Biology question. **Paper 6** (Alternative to Practical: 1 h 30 min, 60 marks, 20 %, all three sciences) can ask you to draw a specimen, measure an image and calculate magnification or actual size.
 
 ## What you need to know
 
@@ -23,7 +23,7 @@
 
 ## Notes
 
-*Note: classification (keys, kingdoms, vertebrate and arthropod groups, binomial names) is **not** in the 0654 syllabus. This session covers B1 and B2 only. Viruses are covered with Diseases and immunity (B10); the definition of a species is in Reproduction (B15).*
+*Note: classification (keys, kingdoms, vertebrate and arthropod groups, binomial names) is **not** in the 0973 syllabus. This session covers B1 and B2 only. Viruses are covered with Diseases and immunity (B10); the definition of a species is in Reproduction (B15).*
 
 ### Characteristics of living organisms (MRS GREN)
 
@@ -62,6 +62,80 @@ How to recognise cells in images:
 - Irregular shape, no wall, central nucleus → **animal cell**.
 - Very small, no nucleus, loop of DNA and small rings → **bacterial cell**.
 
+<svg viewBox="0 0 720 315" role="img" aria-label="Labelled diagrams of an animal cell and a plant cell" style="max-width:100%;height:auto" xmlns="http://www.w3.org/2000/svg" font-family="sans-serif" font-size="13" fill="none" stroke="currentColor" stroke-width="1.5">
+<path d="M230,70 C290,65 330,110 325,165 C320,220 285,265 225,262 C165,259 135,215 138,160 C141,105 170,75 230,70 Z"/>
+<circle cx="225" cy="160" r="25"/>
+<circle cx="225" cy="160" r="5" fill="currentColor" stroke="none"/>
+<ellipse cx="275" cy="205" rx="13" ry="7"/>
+<path d="M265,205 l4,-4 l4,8 l4,-8 l4,8 l4,-4" stroke-width="1"/>
+<ellipse cx="180" cy="116" rx="12" ry="6"/>
+<path d="M171,116 l4,-3 l4,6 l4,-6 l4,6" stroke-width="1"/>
+<circle cx="190" cy="200" r="1.8" fill="currentColor" stroke="none"/>
+<circle cx="198" cy="206" r="1.8" fill="currentColor" stroke="none"/>
+<circle cx="270" cy="115" r="1.8" fill="currentColor" stroke="none"/>
+<circle cx="262" cy="108" r="1.8" fill="currentColor" stroke="none"/>
+<circle cx="180" cy="230" r="1.8" fill="currentColor" stroke="none"/>
+<circle cx="187" cy="236" r="1.8" fill="currentColor" stroke="none"/>
+<circle cx="290" cy="240" r="1.8" fill="currentColor" stroke="none"/>
+<line x1="163" y1="96" x2="110" y2="90" stroke-width="1"/><text x="106" y="94" text-anchor="end" fill="currentColor" stroke="none">cell membrane</text>
+<line x1="169" y1="116" x2="110" y2="130" stroke-width="1"/><text x="106" y="134" text-anchor="end" fill="currentColor" stroke="none">mitochondrion</text>
+<line x1="200" y1="160" x2="110" y2="170" stroke-width="1"/><text x="106" y="174" text-anchor="end" fill="currentColor" stroke="none">nucleus</text>
+<line x1="165" y1="190" x2="110" y2="210" stroke-width="1"/><text x="106" y="214" text-anchor="end" fill="currentColor" stroke="none">cytoplasm</text>
+<line x1="180" y1="230" x2="110" y2="250" stroke-width="1"/><text x="106" y="254" text-anchor="end" fill="currentColor" stroke="none">ribosomes</text>
+<text x="230" y="300" text-anchor="middle" font-size="14" font-weight="bold" fill="currentColor" stroke="none">Animal cell</text>
+<rect x="400" y="50" width="170" height="240" rx="6" stroke-width="3"/>
+<rect x="407" y="57" width="156" height="226" rx="4" stroke-width="1"/>
+<rect x="445" y="110" width="100" height="140" rx="18" fill="#2a7ab0" fill-opacity="0.12" stroke="#2a7ab0"/>
+<circle cx="480" cy="82" r="16"/>
+<circle cx="480" cy="82" r="4" fill="currentColor" stroke="none"/>
+<ellipse cx="425" cy="140" rx="7" ry="14" fill="#3a9d5d" fill-opacity="0.35" stroke="#3a9d5d"/>
+<ellipse cx="425" cy="200" rx="7" ry="14" fill="#3a9d5d" fill-opacity="0.35" stroke="#3a9d5d"/>
+<ellipse cx="554" cy="170" rx="6" ry="13" fill="#3a9d5d" fill-opacity="0.35" stroke="#3a9d5d"/>
+<ellipse cx="452" cy="268" rx="14" ry="7" fill="#3a9d5d" fill-opacity="0.35" stroke="#3a9d5d"/>
+<ellipse cx="497" cy="268" rx="14" ry="7" fill="#3a9d5d" fill-opacity="0.35" stroke="#3a9d5d"/>
+<ellipse cx="548" cy="268" rx="9" ry="5"/>
+<path d="M541,268 l3,-2 l3,4 l3,-4 l3,4" stroke-width="1"/>
+<circle cx="455" cy="72" r="1.8" fill="currentColor" stroke="none"/>
+<circle cx="462" cy="68" r="1.8" fill="currentColor" stroke="none"/>
+<circle cx="540" cy="70" r="1.8" fill="currentColor" stroke="none"/>
+<circle cx="548" cy="74" r="1.8" fill="currentColor" stroke="none"/>
+<circle cx="420" cy="110" r="1.8" fill="currentColor" stroke="none"/>
+<circle cx="424" cy="232" r="1.8" fill="currentColor" stroke="none"/>
+<line x1="548" y1="74" x2="590" y2="40" stroke-width="1"/><text x="594" y="44" fill="currentColor" stroke="none">ribosomes</text>
+<line x1="570" y1="80" x2="590" y2="70" stroke-width="1"/><text x="594" y="74" fill="currentColor" stroke="none">cell wall</text>
+<line x1="563" y1="105" x2="590" y2="100" stroke-width="1"/><text x="594" y="104" fill="currentColor" stroke="none">cell membrane</text>
+<line x1="495" y1="86" x2="590" y2="135" stroke-width="1"/><text x="594" y="139" fill="currentColor" stroke="none">nucleus</text>
+<line x1="559" y1="170" x2="590" y2="165" stroke-width="1"/><text x="594" y="169" fill="currentColor" stroke="none">chloroplast</text>
+<line x1="535" y1="200" x2="590" y2="200" stroke-width="1"/><text x="594" y="204" fill="currentColor" stroke="none">vacuole (cell sap)</text>
+<line x1="554" y1="235" x2="590" y2="235" stroke-width="1"/><text x="594" y="239" fill="currentColor" stroke="none">cytoplasm</text>
+<line x1="557" y1="268" x2="590" y2="270" stroke-width="1"/><text x="594" y="274" fill="currentColor" stroke="none">mitochondrion</text>
+<text x="485" y="305" text-anchor="middle" font-size="14" font-weight="bold" fill="currentColor" stroke="none">Plant cell</text>
+</svg>
+
+*Figure: an animal cell and a plant cell. Only the plant cell has a cellulose cell wall, chloroplasts and a large permanent vacuole; both have a nucleus, cytoplasm, cell membrane, mitochondria and ribosomes.*
+
+<svg viewBox="0 0 600 195" role="img" aria-label="Labelled diagram of a bacterial cell" style="max-width:100%;height:auto" xmlns="http://www.w3.org/2000/svg" font-family="sans-serif" font-size="13" fill="none" stroke="currentColor" stroke-width="1.5">
+<rect x="150" y="60" width="260" height="100" rx="50" stroke-width="3"/>
+<rect x="157" y="67" width="246" height="86" rx="43" stroke-width="1"/>
+<path d="M245,105 C250,85 290,85 300,100 C312,118 330,105 325,122 C318,140 275,135 262,128 C240,120 240,115 245,105 Z" stroke="#2a7ab0" stroke-width="2"/>
+<circle cx="365" cy="95" r="8" stroke="#2a7ab0"/>
+<circle cx="205" cy="132" r="7" stroke="#2a7ab0"/>
+<circle cx="215" cy="90" r="1.8" fill="currentColor" stroke="none"/>
+<circle cx="222" cy="96" r="1.8" fill="currentColor" stroke="none"/>
+<circle cx="338" cy="140" r="1.8" fill="currentColor" stroke="none"/>
+<circle cx="346" cy="135" r="1.8" fill="currentColor" stroke="none"/>
+<circle cx="190" cy="110" r="1.8" fill="currentColor" stroke="none"/>
+<line x1="152" y1="95" x2="120" y2="75" stroke-width="1"/><text x="116" y="79" text-anchor="end" fill="currentColor" stroke="none">cell wall</text>
+<line x1="157" y1="118" x2="120" y2="110" stroke-width="1"/><text x="116" y="114" text-anchor="end" fill="currentColor" stroke="none">cell membrane</text>
+<line x1="182" y1="140" x2="120" y2="145" stroke-width="1"/><text x="116" y="149" text-anchor="end" fill="currentColor" stroke="none">cytoplasm</text>
+<line x1="372" y1="90" x2="440" y2="70" stroke-width="1"/><text x="444" y="74" fill="currentColor" stroke="none">plasmids</text>
+<line x1="325" y1="120" x2="440" y2="110" stroke-width="1"/><text x="444" y="114" fill="currentColor" stroke="none">circular DNA</text>
+<line x1="346" y1="137" x2="440" y2="150" stroke-width="1"/><text x="444" y="154" fill="currentColor" stroke="none">ribosomes</text>
+<text x="280" y="185" text-anchor="middle" fill="currentColor" stroke="none">Bacterial cell: no nucleus, no mitochondria; DNA lies free in the cytoplasm</text>
+</svg>
+
+*Figure: a bacterial cell. The cell wall is not made of cellulose; the genetic material is one loop of circular DNA plus small rings called plasmids.*
+
 ### Levels of organisation
 
 | Term | Meaning | Examples from the syllabus |
@@ -82,6 +156,17 @@ How to recognise cells in images:
 | Neurone | conduction of electrical impulses | long fibre carries impulses over long distances |
 | Red blood cell | transport of oxygen | contains haemoglobin; no nucleus; biconcave shape |
 | Sperm and egg cells (gametes) | reproduction | sperm can swim (flagellum); egg has energy stores (details in Reproduction) |
+
+<svg viewBox="0 0 660 330" role="img" aria-label="Six specialised cells: ciliated cell, root hair cell, palisade mesophyll cell, neurone, red blood cell, sperm and egg" style="max-width:100%;height:auto" xmlns="http://www.w3.org/2000/svg" font-family="sans-serif" font-size="13" fill="none" stroke="currentColor" stroke-width="1.5">
+<g transform="translate(0,5)"><rect x="60" y="50" width="70" height="80" rx="4"/><ellipse cx="95" cy="100" rx="12" ry="9"/><path d="M66,50 q-3,-8 0,-14 q3,-6 0,-12" stroke-width="1"/><path d="M74,50 q-3,-8 0,-14 q3,-6 0,-12" stroke-width="1"/><path d="M82,50 q-3,-8 0,-14 q3,-6 0,-12" stroke-width="1"/><path d="M90,50 q-3,-8 0,-14 q3,-6 0,-12" stroke-width="1"/><path d="M98,50 q-3,-8 0,-14 q3,-6 0,-12" stroke-width="1"/><path d="M106,50 q-3,-8 0,-14 q3,-6 0,-12" stroke-width="1"/><path d="M114,50 q-3,-8 0,-14 q3,-6 0,-12" stroke-width="1"/><path d="M122,50 q-3,-8 0,-14 q3,-6 0,-12" stroke-width="1"/><text x="95" y="150" text-anchor="middle" font-size="13" font-weight="bold" fill="currentColor" stroke="none">ciliated cell</text><line x1="128" y1="32" x2="150" y2="22" stroke-width="1"/><text x="154" y="26" fill="currentColor" stroke="none">cilia</text><line x1="70" y1="12" x2="120" y2="12" stroke="#2a7ab0" stroke-width="1.5"/><path d="M112.6,15.1 L120,12 L112.6,8.9 Z" fill="#2a7ab0" stroke="#2a7ab0" stroke-width="1"/><text x="60" y="8" font-size="12" fill="currentColor" stroke="none">mucus moved</text></g>
+<g transform="translate(220,5)"><path d="M20,60 L90,60 L90,75 C120,75 160,70 200,64 L200,72 C160,80 120,86 90,86 L90,100 L20,100 Z"/><ellipse cx="55" cy="80" rx="10" ry="8"/><line x1="150" y1="74" x2="150" y2="40" stroke-width="1"/><text x="150" y="35" text-anchor="middle" fill="currentColor" stroke="none">root hair (large surface area)</text><text x="110" y="150" text-anchor="middle" font-size="13" font-weight="bold" fill="currentColor" stroke="none">root hair cell</text></g>
+<g transform="translate(440,5)"><rect x="40" y="20" width="60" height="110" rx="8"/><ellipse cx="70" cy="75" rx="9" ry="7"/><ellipse cx="52" cy="35" rx="5" ry="8" fill="#3a9d5d" fill-opacity="0.35" stroke="#3a9d5d"/><ellipse cx="88" cy="35" rx="5" ry="8" fill="#3a9d5d" fill-opacity="0.35" stroke="#3a9d5d"/><ellipse cx="52" cy="60" rx="5" ry="8" fill="#3a9d5d" fill-opacity="0.35" stroke="#3a9d5d"/><ellipse cx="88" cy="60" rx="5" ry="8" fill="#3a9d5d" fill-opacity="0.35" stroke="#3a9d5d"/><ellipse cx="52" cy="95" rx="5" ry="8" fill="#3a9d5d" fill-opacity="0.35" stroke="#3a9d5d"/><ellipse cx="88" cy="95" rx="5" ry="8" fill="#3a9d5d" fill-opacity="0.35" stroke="#3a9d5d"/><ellipse cx="52" cy="118" rx="5" ry="8" fill="#3a9d5d" fill-opacity="0.35" stroke="#3a9d5d"/><ellipse cx="88" cy="118" rx="5" ry="8" fill="#3a9d5d" fill-opacity="0.35" stroke="#3a9d5d"/><ellipse cx="70" cy="40" rx="5" ry="8" fill="#3a9d5d" fill-opacity="0.35" stroke="#3a9d5d"/><ellipse cx="70" cy="110" rx="5" ry="8" fill="#3a9d5d" fill-opacity="0.35" stroke="#3a9d5d"/><line x1="93" y1="60" x2="120" y2="60" stroke-width="1"/><text x="124" y="64" fill="currentColor" stroke="none">many</text><text x="124" y="78" fill="currentColor" stroke="none">chloroplasts</text><text x="110" y="150" text-anchor="middle" font-size="13" font-weight="bold" fill="currentColor" stroke="none">palisade mesophyll cell</text></g>
+<g transform="translate(0,170)"><circle cx="40" cy="70" r="14"/><circle cx="40" cy="70" r="4" fill="currentColor" stroke="none"/><path d="M30,60 l-12,-12" stroke-width="1"/><path d="M32,82 l-12,10" stroke-width="1"/><path d="M50,58 l8,-14" stroke-width="1"/><path d="M40,56 l0,-14" stroke-width="1"/><line x1="54" y1="70" x2="180" y2="70"/><path d="M180,70 l12,-10" stroke-width="1"/><path d="M180,70 l12,0" stroke-width="1"/><path d="M180,70 l12,10" stroke-width="1"/><line x1="120" y1="70" x2="120" y2="40" stroke-width="1"/><text x="120" y="35" text-anchor="middle" fill="currentColor" stroke="none">long fibre (axon)</text><text x="110" y="150" text-anchor="middle" font-size="13" font-weight="bold" fill="currentColor" stroke="none">neurone</text></g>
+<g transform="translate(220,170)"><circle cx="60" cy="75" r="32"/><circle cx="60" cy="75" r="14" stroke-dasharray="3 3"/><path d="M120,75 C120,62 133,62 140,68 C147,72 163,72 170,68 C177,62 190,62 190,75 C190,88 177,88 170,82 C163,78 147,78 140,82 C133,88 120,88 120,75 Z"/><text x="60" y="125" text-anchor="middle" font-size="12" fill="currentColor" stroke="none">face view</text><text x="155" y="110" text-anchor="middle" font-size="12" fill="currentColor" stroke="none">side view:</text><text x="155" y="125" text-anchor="middle" font-size="12" fill="currentColor" stroke="none">biconcave</text><text x="110" y="150" text-anchor="middle" font-size="13" font-weight="bold" fill="currentColor" stroke="none">red blood cell</text><text x="110" y="20" text-anchor="middle" font-size="12" fill="currentColor" stroke="none">no nucleus; full of haemoglobin</text></g>
+<g transform="translate(440,170)"><ellipse cx="30" cy="70" rx="10" ry="6"/><rect x="40" y="67" width="12" height="6"/><path d="M52,70 q10,-8 20,0 q10,8 20,0 q10,-8 20,0" stroke-width="1"/><circle cx="160" cy="70" r="36" stroke-dasharray="4 3"/><circle cx="160" cy="70" r="28"/><circle cx="160" cy="70" r="7" fill="currentColor" fill-opacity="0.3"/><text x="50" y="110" text-anchor="middle" font-size="12" fill="currentColor" stroke="none">sperm</text><text x="160" y="125" text-anchor="middle" font-size="12" fill="currentColor" stroke="none">egg (jelly coat)</text><text x="110" y="150" text-anchor="middle" font-size="13" font-weight="bold" fill="currentColor" stroke="none">gametes</text></g>
+</svg>
+
+*Figure: the specialised cells named in the syllabus, each drawn with the feature that suits it to its function.*
 
 ### Magnification
 

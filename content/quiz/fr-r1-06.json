@@ -3,47 +3,49 @@
   "questions": [
     {
       "type": "mcq",
-      "q": "Complete: L'année prochaine, je vais ___ Canada.",
+      "q": "Complete: L'année prochaine, je vais ___ Canada, puis ___ Belgique.",
       "options": [
-        "en",
-        "à",
-        "au",
-        "aux"
-      ],
-      "answer": 2,
-      "why": "Masculine countries take au; feminine take en; plural take aux."
-    },
-    {
-      "type": "mcq",
-      "q": "What does « le car » mean?",
-      "options": [
-        "car",
-        "coach",
-        "train",
-        "lorry"
+        "en … au",
+        "au … en",
+        "à … à",
+        "au … au"
       ],
       "answer": 1,
-      "why": "False friend: le car = coach; a car is la voiture."
+      "why": "au + masculine country (le Canada); en + feminine country (la Belgique)."
     },
     {
       "type": "mcq",
-      "q": "How do you say 'My mother is a nurse'?",
+      "q": "« Séville est dans le sud de l'Espagne. » What does this mean?",
       "options": [
-        "Ma mère est infirmière.",
-        "Ma mère est une infirmière.",
-        "Ma mère est infirmier.",
-        "Ma mère est la infirmière."
+        "Seville is to the south of Spain (outside it).",
+        "Seville is in the south of Spain.",
+        "Seville is in the east of Spain.",
+        "Seville is south-west of Madrid."
       ],
-      "answer": 0,
-      "why": "No article with a job after être, and the feminine form is infirmière."
+      "answer": 1,
+      "why": "dans le sud de = inside the southern part; au sud de = to the south of (outside)."
+    },
+    {
+      "type": "mcq",
+      "q": "Which sentence is correct?",
+      "options": [
+        "Ma sœur est Française et parle le Français.",
+        "Ma sœur est française et parle français.",
+        "Ma sœur est une française et parle Français.",
+        "Ma sœur est française et parle la française."
+      ],
+      "answer": 1,
+      "why": "Nationality adjectives and languages have no capital; no article after être with a nationality adjective."
     },
     {
       "type": "short",
-      "q": "Give the French for (a) unemployment and (b) work experience / placement.",
-      "model": "(a) le chômage (b) le stage (en entreprise)",
+      "q": "Give the French for (a) password, (b) to download, (c) work placement, (d) public holiday.",
+      "model": "(a) le mot de passe (b) télécharger (c) le stage (d) le jour férié",
       "points": [
-        "le chômage",
-        "le stage"
+        "le mot de passe",
+        "télécharger",
+        "le stage",
+        "le jour férié"
       ]
     }
   ]

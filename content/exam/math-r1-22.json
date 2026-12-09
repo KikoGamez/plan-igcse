@@ -1,0 +1,80 @@
+{
+  "id": "math-r1-22",
+  "questions": [
+    {
+      "lvl": 1,
+      "marks": 2,
+      "q": "Do not use a calculator in this question.\nBy writing each number correct to 1 significant figure, estimate the value of\n41.3 ÷ (9.79 × 0.765).\nYou must show all your working.",
+      "ms": [
+        "M1: 40 ÷ (10 × 0.8)",
+        "A1: 5"
+      ],
+      "model": "41.3 ≈ 40, 9.79 ≈ 10, 0.765 ≈ 0.8.\n40 ÷ (10 × 0.8) = 40 ÷ 8 = 5.",
+      "tip": "Write the rounded numbers down: that is the method mark."
+    },
+    {
+      "lvl": 1,
+      "marks": 2,
+      "q": "(a) Write 18 05 as a time using the 12-hour clock. [1]\n(b) Write 0.3̇, 33%, 1/3 and 0.33 in order of size, starting with the smallest. [1]",
+      "ms": [
+        "(a) B1: 6.05 p.m.",
+        "(b) B1: 0.33, 33%, 1/3, 0.3̇ — or 33%, 0.33, … (0.33 and 33% are equal; 1/3 and 0.3̇ are equal)"
+      ],
+      "model": "(a) 18 − 12 = 6, so 6.05 p.m.\n(b) 0.33 = 33% = 0.330 and 1/3 = 0.3̇ = 0.333…, so 0.33 = 33% < 1/3 = 0.3̇.",
+      "tip": "Convert everything to decimals with the same number of places."
+    },
+    {
+      "lvl": 2,
+      "marks": 3,
+      "q": "The table shows part of a train timetable.\nLeeds 06 52 | 07 40 | 09 15\nYork 07 18 | 08 06 | 09 41\nDurham 08 04 | 08 51 | 10 27\n(a) How long does the 07 40 train from Leeds take to reach Durham? [1]\n(b) Ella arrives at York station at 08 20. How long must she wait for the next train to Durham? [1]\n(c) What time does that train arrive in Durham? Give your answer using the 12-hour clock. [1]",
+      "ms": [
+        "(a) B1: 1 h 11 min",
+        "(b) B1: 1 h 21 min",
+        "(c) B1: 10.27 a.m."
+      ],
+      "model": "(a) 07 40 → 08 40 = 1 h, then 08 40 → 08 51 = 11 min: 1 h 11 min.\n(b) Next train from York is 09 41: 08 20 → 09 20 = 1 h, 09 20 → 09 41 = 21 min: 1 h 21 min.\n(c) 10 27 = 10.27 a.m.",
+      "tip": "Read down a column for one train; read along a row for one station."
+    },
+    {
+      "lvl": 2,
+      "marks": 4,
+      "q": "Lucas travels from Madrid to New York. His flight leaves Madrid at 11 40 local time and takes 8 hours 25 minutes. New York is 6 hours behind Madrid.\n(a) Find the local time in New York when he lands. [2]\n(b) He changes €850 into US dollars at €1 = $1.08. How many dollars does he receive? [1]\n(c) He spends $612.50. He changes the rest back to euros at the same rate. How many euros does he get? [1]",
+      "ms": [
+        "(a) M1: 11 40 + 8 h 25 min (= 20 05 Madrid time) or 11 40 − 6 h (= 05 40)",
+        "(a) A1: 14 05",
+        "(b) B1: $918",
+        "(c) B1: €282.87"
+      ],
+      "model": "(a) Landing time in Madrid: 11 40 + 8 h 25 min = 20 05. New York is 6 hours behind: 20 05 − 6 h = 14 05.\n(b) 850 × 1.08 = $918.\n(c) 918 − 612.50 = $305.50; 305.50 ÷ 1.08 = 282.870… = €282.87.",
+      "tip": "Behind means subtract; dollars to euros means divide by 1.08."
+    },
+    {
+      "lvl": 3,
+      "marks": 5,
+      "q": "A water tank holds 2400 litres. It is filled by a pump at a rate of 18 litres per minute.\n(a) How long does it take to fill the empty tank? Give your answer in hours and minutes. [2]\n(b) The pump is switched on at 21 50. At what time is the tank full? [1]\n(c) The pump uses electricity costing $0.32 per hour. Calculate the cost of filling the tank, giving your answer to a sensible degree of accuracy. [2]",
+      "ms": [
+        "(a) M1: 2400 ÷ 18 (= 133.33… min)",
+        "(a) A1: 2 h 13 min (2 h 13 min 20 s)",
+        "(b) B1: 00 03 (or 00 04) FT their (a)",
+        "(c) M1: 0.32 × 2.2222… (or 0.32 × their time in hours)",
+        "(c) A1: $0.71"
+      ],
+      "model": "(a) 2400 ÷ 18 = 133.33 minutes = 2 h 13.3 min, i.e. 2 h 13 min (to the nearest minute).\n(b) 21 50 + 2 h 13 min = 24 03 → 00 03 (the next day).\n(c) Time in hours = 133.33 ÷ 60 = 2.2222 h. Cost = 0.32 × 2.2222 = 0.7111… = $0.71.",
+      "tip": "Keep 133.333… in the calculator; convert to hours by dividing by 60, not by reading 133.33 as 1 h 33 min."
+    },
+    {
+      "lvl": 3,
+      "marks": 5,
+      "q": "Do not use a calculator in this question.\n(a) Estimate the value of √(63.7) × 4.92 ÷ 0.198, showing the rounded values you use. [2]\n(b) Is your estimate bigger or smaller than the exact value? Explain how you can tell. [1]\n(c) A year has 365 days. Work out the number of hours in a year. Give your answer in standard form. [2]",
+      "ms": [
+        "(a) M1: √64 (or √60 ≈ 8) × 5 ÷ 0.2",
+        "(a) A1: 200",
+        "(b) B1: e.g. bigger: 4.92 rounded up and 0.198 rounded up (dividing by a bigger number gives a smaller answer) — accept any correct reasoning with a conclusion consistent with their rounding",
+        "(c) M1: 365 × 24",
+        "(c) A1: 8.76 × 10³"
+      ],
+      "model": "(a) √64 × 5 ÷ 0.2 = 8 × 5 ÷ 0.2 = 40 ÷ 0.2 = 200.\n(b) √63.7 < 8 and 4.92 < 5 were rounded up, which makes the estimate bigger; 0.198 was rounded up to 0.2, which makes it smaller, but only very slightly. Overall the estimate is slightly bigger (exact value 198.3…).\n(c) 365 × 24 = 8760 = 8.76 × 10³.",
+      "tip": "For square roots, rounding to the nearest square number (64) makes the estimate easy."
+    }
+  ]
+}

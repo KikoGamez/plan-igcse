@@ -1,0 +1,50 @@
+{
+  "id": "fr-r1-11",
+  "questions": [
+    {
+      "type": "mcq",
+      "q": "Complete: J'habite dans un ___ appartement au centre-ville.",
+      "options": [
+        "nouveau",
+        "nouvel",
+        "nouvelle",
+        "nouveaux"
+      ],
+      "answer": 1,
+      "why": "Before a masculine noun starting with a vowel, nouveau becomes nouvel (like bel, vieil)."
+    },
+    {
+      "type": "mcq",
+      "q": "Complete: Mon frère joue au tennis ___ que moi.",
+      "options": [
+        "meilleur",
+        "plus bon",
+        "mieux",
+        "plus bien"
+      ],
+      "answer": 2,
+      "why": "It describes how he plays (a verb), so the adverb: bien → mieux."
+    },
+    {
+      "type": "mcq",
+      "q": "Which is correct for 'my friend' (a girl)?",
+      "options": [
+        "ma amie",
+        "mon amie",
+        "ma ami",
+        "mon ami"
+      ],
+      "answer": 1,
+      "why": "Before a feminine noun starting with a vowel, ma becomes mon; amie keeps its -e."
+    },
+    {
+      "type": "short",
+      "q": "Translate into French: It is the most beautiful city in France.",
+      "model": "C'est la plus belle ville de France.",
+      "points": [
+        "la plus belle (BAGS adjective before the noun, feminine)",
+        "'in' after a superlative = de"
+      ]
+    }
+  ]
+}

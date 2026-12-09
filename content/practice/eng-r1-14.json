@@ -1,0 +1,158 @@
+{
+ "id": "eng-r1-14",
+ "cards": [
+  {
+   "f": "Section B: how many titles and which types?",
+   "b": "Four: Q2–3 descriptive, Q4–5 narrative. Answer one."
+  },
+  {
+   "f": "Section B marks?",
+   "b": "16 content and structure (W1, W2) + 24 style and accuracy (W3, W4, W5)."
+  },
+  {
+   "f": "Descriptive top-level specific criteria?",
+   "b": "Well-defined, developed ideas and images; convincing overall picture; close observation, figurative language, varieties of focus."
+  },
+  {
+   "f": "Narrative top-level specific criteria?",
+   "b": "Well-defined, strongly developed plot; description, characterisation, effective climax, convincing details."
+  },
+  {
+   "f": "Content and structure top band?",
+   "b": "14–16: complex, engaging, highly focused; secure, balanced structure managed for effect."
+  },
+  {
+   "f": "Content and structure bands?",
+   "b": "14–16 · 11–13 · 8–10 · 5–7 · 3–4 · 1–2."
+  },
+  {
+   "f": "Style and accuracy bands?",
+   "b": "21–24 · 17–20 · 13–16 · 9–12 · 5–8 · 1–4."
+  },
+  {
+   "f": "Style and accuracy top band?",
+   "b": "Precise, well-chosen vocabulary; varied sentences for effect; highly effective language; almost always accurate."
+  },
+  {
+   "f": "Why is accuracy a ceiling?",
+   "b": "Frequent errors hold the style mark at about 9–12 however good the vocabulary."
+  },
+  {
+   "f": "Effect of narrative drift in a descriptive title?",
+   "b": "It keeps the content mark around levels 3–4 (5–10)."
+  },
+  {
+   "f": "How to choose a title?",
+   "b": "Pick the one you can plan to the end (or final image) in 5 minutes."
+  },
+  {
+   "f": "Required sentence in a narrative title?",
+   "b": "Use it exactly, where the title says (beginning, end or anywhere)."
+  },
+  {
+   "f": "Two-part descriptive title?",
+   "b": "Cover both parts (e.g. past and now; day and night)."
+  },
+  {
+   "f": "Self-marking: error count guide?",
+   "b": "0–1 per paragraph ≈ top levels; 2–4 ≈ level 4; 5+ ≈ level 3."
+  },
+  {
+   "f": "Does Section B change in June 2027?",
+   "b": "No – same tasks and marks; only the wording of the criteria is updated."
+  }
+ ],
+ "gaps": [
+  {
+   "s": "Content and structure is marked out of ___.",
+   "a": [
+    "16"
+   ]
+  },
+  {
+   "s": "Style and accuracy is marked out of ___.",
+   "a": [
+    "24"
+   ]
+  },
+  {
+   "s": "Descriptive writing should create a convincing overall ___.",
+   "a": [
+    "picture"
+   ]
+  },
+  {
+   "s": "A narrative needs an effective ___ (the high point).",
+   "a": [
+    "climax"
+   ]
+  },
+  {
+   "s": "Showing what characters are like is called ___.",
+   "a": [
+    "characterisation",
+    "characterization"
+   ]
+  },
+  {
+   "s": "The top style and accuracy band is 21 to ___.",
+   "a": [
+    "24"
+   ]
+  },
+  {
+   "s": "Changing what the reader looks at is ‘varieties of ___’.",
+   "a": [
+    "focus"
+   ]
+  },
+  {
+   "s": "Section B asks for about 350 to ___ words.",
+   "a": [
+    "450"
+   ]
+  }
+ ],
+ "short": [
+  {
+   "q": "Give two differences between what is rewarded in descriptive and narrative compositions. [2]",
+   "model": "Descriptive: a convincing overall picture with varied focus and imagery. Narrative: a developed plot with characterisation and a climax.",
+   "points": [
+    "descriptive: picture/focus",
+    "narrative: plot/climax"
+   ]
+  },
+  {
+   "q": "Why should you choose the title you can plan fastest? [2]",
+   "model": "Because a complete plan with an ending gives a controlled structure (W2); an exciting title with no plan leads to a rushed or weak ending.",
+   "points": [
+    "structure/ending",
+    "time"
+   ]
+  },
+  {
+   "q": "What two things does the examiner use to fix the content level? [2]",
+   "model": "The general level description and the specific (descriptive or narrative) column.",
+   "points": [
+    "general",
+    "specific"
+   ]
+  },
+  {
+   "q": "Explain why 600 words can score lower than 420. [2]",
+   "model": "Over-long pieces lose control of structure and accuracy and leave no proofreading time; the mark rewards quality, not length.",
+   "points": [
+    "control/accuracy",
+    "quality not length"
+   ]
+  },
+  {
+   "q": "What would lift ‘The sea was very blue and sparkling’ to a higher style band? [2]",
+   "model": "Precise, fresh vocabulary/imagery instead of general words, e.g. ‘The sea glittered like crumpled foil.’",
+   "points": [
+    "precise vocabulary",
+    "example"
+   ]
+  }
+ ]
+}

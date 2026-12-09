@@ -60,6 +60,10 @@
   {
    "f": "Why do 'Z angles' or 'parallel lines' lose marks?",
    "b": "The reason must be the named angle fact, e.g. 'alternate angles are equal'."
+  },
+  {
+   "f": "Equal chords and the centre",
+   "b": "Equal chords are equidistant from the centre (reason to write)."
   }
  ],
  "gaps": [

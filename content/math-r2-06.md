@@ -5,7 +5,7 @@
 ## Before you start
 
 - Your completed Paper 4 (both sessions).
-- The **mark scheme** for the same series and variant (check the code, e.g. 0580/42 Oct/Nov 2025).
+- The **mark scheme** for the same series and variant (check the code, e.g. 0980/42 or 0580/42 Oct/Nov 2025).
 - The **examiner report** and **grade thresholds** for that series.
 - Red pen, calculator, your error log (with the Paper 2 entries from last time).
 

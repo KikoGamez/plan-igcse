@@ -1,16 +1,16 @@
 # Mark Paper 6 — Mark scheme and practical skills review
 
-> **Goal:** Mark the 0654 Paper 6 you sat last session strictly against the mark scheme, then review the practical skills that cost you marks across biology, chemistry and physics.
+> **Goal:** Mark the 0973 Paper 6 you sat last session strictly against the mark scheme, then review the practical skills that cost you marks across biology, chemistry and physics.
 
 ## Before you start
 
-- Your completed **0654 Paper 6** script (variant 61, 62 or 63) from the previous session. If you split the paper, first finish the remaining questions in a strict 30 minutes, then start marking.
+- Your completed **0973 Paper 6** script (variant 61 or 62) from the previous session. If you split the paper, first finish the remaining questions in a strict 30 minutes, then start marking.
 - The **mark scheme** for that exact variant, and the **examiner report** (Principal Examiner Report for Teachers) for that series if you have it — it says which answers were and were not accepted.
 - Two pen colours (one for ticks, one for corrections), ruler, pencil, calculator, your error log.
 
 ## Exam format reminder
 
-- **Paper 6, Alternative to Practical: 1 hour 30 minutes, 60 marks, 20%** of the 0654 qualification; it tests assessment objective AO3 (experimental skills and investigations) only.
+- **Paper 6, Alternative to Practical: 1 hour 30 minutes, 60 marks, 20%** of the 0973 qualification; it tests assessment objective AO3 (experimental skills and investigations) only.
 - Biology, chemistry and physics experiments; usually one planning question.
 - Mark schemes award one mark per creditworthy point. Look for: **/** (alternative answers), **underlined words** (must be present), **ignore**, **reject / not**, **ecf** (error carried forward), **owtte** (or words to that effect).
 

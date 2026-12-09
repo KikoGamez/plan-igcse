@@ -1,0 +1,124 @@
+{
+  "id": "spa-r1-07",
+  "questions": [
+    {
+      "lvl": 1,
+      "marks": 3,
+      "q": "Complete el texto con el pretérito imperfecto o el pretérito indefinido del verbo entre paréntesis.\n\nCuando (1) ___ (ser, yo) pequeña, mi abuela me (2) ___ (llevar) cada domingo al mercado. Un día, (3) ___ (perderse, yo) entre los puestos.",
+      "ms": [
+        "(1) era",
+        "(2) llevaba",
+        "(3) me perdí (con tilde)"
+      ],
+      "model": "Cuando era pequeña, mi abuela me llevaba cada domingo al mercado. Un día, me perdí entre los puestos.",
+      "tip": "Imperfecto para el fondo y las costumbres (cada domingo); indefinido para una acción concreta que hace avanzar la historia (un día)."
+    },
+    {
+      "lvl": 1,
+      "marks": 2,
+      "q": "Corrija la puntuación de este diálogo según las normas del español.\n\n\"No pienso ir\", dijo Lucas, \"estoy cansado\".\n\"Como quieras\", contestó su hermana.",
+      "ms": [
+        "raya de apertura y rayas para el inciso del narrador: —No pienso ir —dijo Lucas—. Estoy cansado.",
+        "—Como quieras —contestó su hermana. (sin comillas; raya al inicio de cada intervención)"
+      ],
+      "model": "—No pienso ir —dijo Lucas—. Estoy cansado.\n—Como quieras —contestó su hermana.",
+      "tip": "Si el personaje sigue hablando tras el inciso, cierre el inciso con raya y punto: «—dijo Lucas—.»"
+    },
+    {
+      "lvl": 2,
+      "marks": 4,
+      "q": "Reescriba cada frase para «mostrar» en lugar de «decir» la emoción del personaje.\n\n(a) «Carlos tenía mucho miedo.» [2]\n(b) «Mi hermana estaba muy contenta con la noticia.» [2]",
+      "ms": [
+        "(a) el miedo se muestra con reacciones físicas o acciones (respiración, manos, mirada, inmovilidad) sin nombrarlo",
+        "(a) detalle preciso o frase corta de impacto",
+        "(b) la alegría se muestra con gestos, acciones o palabras del personaje",
+        "(b) vocabulario preciso / detalle original, sin la palabra «contenta»"
+      ],
+      "model": "(a) Carlos se pegó a la pared y contuvo la respiración. Oía su propio corazón.\n(b) Mi hermana leyó el mensaje dos veces, soltó un grito y se puso a bailar por el pasillo con el móvil en alto.",
+      "tip": "Si la frase contiene el nombre de la emoción («miedo», «contenta»), todavía está «diciendo»."
+    },
+    {
+      "lvl": 2,
+      "marks": 4,
+      "q": "Un alumno escribió este comienzo y este final para el título «La noche de la tormenta»:\n\nComienzo: «Me desperté, me levanté, desayuné y fui al colegio. Era un día normal.»\nFinal: «…y entonces me desperté y todo había sido un sueño.»\n\n(a) Explique un problema del comienzo y uno del final. [2]\n(b) Reescriba el comienzo para que empiece in medias res y cree tensión. [2]",
+      "ms": [
+        "(a) comienzo lento / rutinario, sin relación con la tormenta; no engancha al lector",
+        "(a) final del sueño: poco original, anula la historia / no la resuelve",
+        "(b) empieza en plena acción, con diálogo o imagen llamativa relacionada con la tormenta",
+        "(b) crea tensión o intriga (detalle inquietante, frase corta)"
+      ],
+      "model": "(a) El comienzo cuenta una rutina que no tiene nada que ver con la tormenta y aburre al lector. El final del sueño es un tópico que borra todo lo que ha pasado en la historia.\n(b) El primer trueno hizo temblar los cristales justo cuando se fue la luz. En la oscuridad, alguien llamó tres veces a la puerta.",
+      "tip": "Empiece en el momento en que algo cambia, no en la rutina previa."
+    },
+    {
+      "lvl": 3,
+      "marks": 8,
+      "q": "Escriba una composición narrativa que termine con estas palabras:\n\n«…y entonces comprendí por qué mi hermano nunca hablaba de aquel verano.»\n\nEscriba entre 350 y 450 palabras.",
+      "ms": [
+        "historia con estructura clara: planteamiento, nudo (complicación), clímax y desenlace",
+        "el final dado se integra con sentido / da significado a la historia, no se añade de forma forzada",
+        "creación de tensión o misterio (revelación aplazada, frases cortas en momentos clave)",
+        "personajes convincentes: emociones mostradas mediante acciones y detalles",
+        "comienzo eficaz (in medias res, diálogo o imagen llamativa)",
+        "diálogo, si lo hay, puntuado con raya",
+        "uso correcto de indefinido (acciones) e imperfecto (fondo); tildes en los pasados",
+        "vocabulario variado y preciso; frases de distinta longitud"
+      ],
+      "levels": [
+        {
+          "m": "7–8",
+          "d": "Contenido y estructura: trama bien definida y firmemente desarrollada, con descripción, caracterización, un clímax eficaz y detalles convincentes; el final dado da sentido a toda la historia. Estilo y precisión: vocabulario preciso, frases variadas siempre al servicio del efecto, tiempos verbales y diálogo correctos, casi sin errores."
+        },
+        {
+          "m": "5–6",
+          "d": "Contenido y estructura: trama definida y desarrollada, con clímax y algunos detalles convincentes; el final encaja. Estilo y precisión: vocabulario generalmente bien elegido, cierta variedad, errores menores ocasionales."
+        },
+        {
+          "m": "3–4",
+          "d": "Contenido y estructura: trama sencilla o con demasiados sucesos, pocos rasgos narrativos; el final dado parece añadido. Estilo y precisión: vocabulario sencillo, tiempos mezclados sin control, errores frecuentes."
+        },
+        {
+          "m": "1–2",
+          "d": "Contenido y estructura: narración poco clara o incoherente. Estilo y precisión: vocabulario impreciso y errores persistentes que dificultan la comprensión."
+        }
+      ],
+      "model": "La caja apareció detrás del calentador, envuelta en una bolsa de plástico y cubierta de polvo. Yo solo buscaba el cable de la bicicleta.\n\n—¿Qué haces ahí arriba? —gritó mamá desde la cocina.\n—Nada —mentí, y bajé la caja al suelo del trastero.\n\nDentro había una camiseta del campamento de verano de Pedrosa, con el logo descolorido, una linterna sin pilas y un cuaderno con la letra de mi hermano Álex. Tenía doce años entonces; ahora tiene veinte y vive en otra ciudad. Abrí el cuaderno por la mitad.\n\n«Día 9. Hoy Rubén no ha vuelto al refugio. Los monitores dicen que se ha ido a casa, pero su mochila sigue aquí».\n\nSentí un frío extraño en la nuca. Pasé las páginas deprisa. Las frases se volvían cada vez más cortas, la letra más torcida.\n\n«Día 10. Nadie habla de él. Yo sé lo que vi en el lago».\n\nY después, nada. Diez páginas en blanco.\n\nMe quedé sentado en el suelo del trastero hasta que la bombilla empezó a parpadear. Recordé a Álex al volver de aquel campamento: más delgado, más callado, con una cicatriz nueva en la mano que nunca quiso explicar. Mamá decía que eran cosas de la edad. Yo, que entonces tenía seis años, solo recordaba que durante meses dejó de reírse.\n\nVolví a leer la última frase. «Yo sé lo que vi en el lago». La letra temblaba.\n\nEsa noche busqué en internet el nombre del campamento. Apareció una noticia antigua: un niño de once años se había perdido en el bosque y lo encontraron dos días después, con hipotermia, junto a la orilla. Lo había descubierto un chico del campamento que salió solo a buscarlo de madrugada, contra las normas. La noticia no daba su nombre, pero mostraba una foto borrosa: un niño delgado, envuelto en una manta, con la misma camiseta que yo tenía en las manos.\n\nRecordé cómo Álex cambiaba de tema cada vez que alguien mencionaba los campamentos, cómo dormía siempre con la luz del pasillo encendida. Guardé el cuaderno, cerré la caja y la devolví a su sitio, detrás del calentador, y entonces comprendí por qué mi hermano nunca hablaba de aquel verano.",
+      "tip": "Planifique el final antes de empezar: la historia debe conducir de forma natural a las palabras dadas."
+    },
+    {
+      "lvl": 3,
+      "marks": 8,
+      "q": "Escriba una composición narrativa:\n\n«El autobús escolar se detuvo en mitad de la carretera y el conductor apagó el motor. Continúe la historia.»\n\nEscriba entre 350 y 450 palabras.",
+      "ms": [
+        "empieza justo donde termina el enunciado y respeta sus datos (autobús escolar, carretera, motor apagado)",
+        "un único conflicto claro con tensión creciente (misterio, revelación aplazada)",
+        "clímax eficaz, narrado despacio, con detalles sensoriales",
+        "personajes creíbles mostrados con acciones, gestos o palabras",
+        "desenlace con sentido (resuelto, abierto o sorprendente pero coherente); nunca «era un sueño»",
+        "diálogo breve y puntuado con raya",
+        "control de indefinido / imperfecto / pluscuamperfecto; tildes en los pasados",
+        "vocabulario preciso y frases de longitud variada"
+      ],
+      "levels": [
+        {
+          "m": "7–8",
+          "d": "Contenido y estructura: trama bien definida y firmemente desarrollada, con descripción, caracterización, un clímax eficaz y detalles convincentes; el final dado da sentido a toda la historia. Estilo y precisión: vocabulario preciso, frases variadas siempre al servicio del efecto, tiempos verbales y diálogo correctos, casi sin errores."
+        },
+        {
+          "m": "5–6",
+          "d": "Contenido y estructura: trama definida y desarrollada, con clímax y algunos detalles convincentes; el final encaja. Estilo y precisión: vocabulario generalmente bien elegido, cierta variedad, errores menores ocasionales."
+        },
+        {
+          "m": "3–4",
+          "d": "Contenido y estructura: trama sencilla o con demasiados sucesos, pocos rasgos narrativos; el final dado parece añadido. Estilo y precisión: vocabulario sencillo, tiempos mezclados sin control, errores frecuentes."
+        },
+        {
+          "m": "1–2",
+          "d": "Contenido y estructura: narración poco clara o incoherente. Estilo y precisión: vocabulario impreciso y errores persistentes que dificultan la comprensión."
+        }
+      ],
+      "model": "Durante unos segundos, nadie dijo nada. El zumbido del motor había desaparecido y, con él, la música de los auriculares de Leo, que se quedó con la boca abierta en mitad de una canción. Fuera, la niebla se pegaba a las ventanillas como algodón mojado.\n\n—Que nadie se mueva de su asiento —dijo el conductor, sin volverse.\n\nEra la primera vez que le oíamos hablar. Don Tomás llevaba tres años llevándonos al instituto y solo sabíamos de él que silbaba boleros y que tenía un rosario colgado del retrovisor. Ahora apretaba el volante con las dos manos y miraba fijamente algo que nosotros no podíamos ver.\n\nMe incliné hacia el pasillo. Delante del autobús, en medio de la carretera, había una figura inmóvil. Al principio pensé que era una persona; después vi el brillo de unos ojos a la altura del parachoques y unas astas enormes, ramificadas, cubiertas de escarcha.\n\nUn ciervo. Un ciervo gigantesco, quieto como una estatua, con el vapor saliéndole del hocico.\n\n—Es precioso —susurró Marta, a mi lado.\n\nNadie se rio de ella. Durante un minuto entero, treinta adolescentes que nunca estaban callados contuvieron la respiración. El animal giró la cabeza despacio, nos miró uno a uno —o eso me pareció— y dio un paso hacia nosotros. Oí cómo alguien, al fondo, dejaba caer el móvil.\n\nEntonces Don Tomás hizo algo inesperado. Bajó la ventanilla, sacó el brazo y empezó a silbar, muy bajito, uno de sus boleros. El ciervo levantó las orejas, se quedó escuchando un momento y, por fin, saltó la cuneta y desapareció entre los pinos sin hacer ruido.\n\nEl conductor subió la ventanilla, encendió el motor y nos miró por el retrovisor.\n\n—Llegaremos tarde —dijo—. Si alguien pregunta, ha sido culpa mía.\n\nDurante el resto del trayecto nadie sacó el móvil. Mirábamos la niebla por las ventanillas, por si el ciervo volvía a aparecer entre los árboles, y Don Tomás conducía más despacio que nunca, silbando todavía, como si el bolero no hubiera terminado.\n\nAquel día, al bajar del autobús, todos le dimos las gracias. Y desde entonces, cada mañana, alguien le pide un bolero.",
+      "tip": "En «Continúe la historia» no repita el enunciado: empiece en el instante siguiente y use sus detalles."
+    }
+  ]
+}

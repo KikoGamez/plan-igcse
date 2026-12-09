@@ -56,7 +56,7 @@
     {
       "lvl": 3,
       "marks": 8,
-      "q": "Lea los dos textos.\n\nTexto A — Concejala de juventud: «Vamos a instalar cámaras de vigilancia en el parque del barrio. Desde el verano ha habido pintadas y bancos rotos, y muchas familias dicen que no se sienten seguras por la noche. Las cámaras disuaden a los vándalos y ayudan a la policía.»\n\nTexto B — Asociación juvenil: «Las cámaras no solucionan nada: los gamberros se irán a otra calle. Lo que el barrio necesita es iluminación y actividades para los jóvenes, que no tienen ningún otro lugar donde reunirse. Además, nadie nos ha preguntado si queremos que nos graben.»\n\nEscriba una carta al periódico local en la que evalúe las opiniones de los dos textos y explique qué medida le parece mejor para el parque. Escriba unas 250–300 palabras (versión breve para práctica).",
+      "q": "Lea los dos textos.\n\nTexto A — Concejala de juventud: «Vamos a instalar cámaras de vigilancia en el parque del barrio. Desde el verano ha habido pintadas y bancos rotos, y muchas familias dicen que no se sienten seguras por la noche. Las cámaras disuaden a los vándalos y ayudan a la policía.»\n\nTexto B — Asociación juvenil: «Las cámaras no solucionan nada: los gamberros se irán a otra calle. Lo que el barrio necesita es iluminación y actividades para los jóvenes, que no tienen ningún otro lugar donde reunirse. Además, nadie nos ha preguntado si queremos que nos graben.»\n\nEscriba una carta al periódico local en la que evalúe las opiniones de los dos textos y explique qué medida le parece mejor para el parque. Escriba entre 250 y 350 palabras.",
       "ms": [
         "usa ideas de los dos textos, reformuladas con sus propias palabras",
         "evalúa A: el problema es real (pintadas, inseguridad), pero las cámaras quizá solo trasladan el problema / es costoso / no hay datos de su eficacia",
@@ -68,10 +68,22 @@
         "corrección lingüística: tildes, puntuación, concordancias"
       ],
       "levels": [
-        {"m": "7–8", "d": "Lectura: evalúa con agudeza las ideas de ambos textos, las compara y las desarrolla con argumentos propios convincentes; opinión clara y bien fundamentada. Escritura: registro formal mantenido, convenciones de la carta correctas, estructura muy eficaz, vocabulario preciso y variado, muy pocos errores."},
-        {"m": "5–6", "d": "Lectura: usa ideas de los dos textos con alguna evaluación y algo de desarrollo; opinión clara. Escritura: registro adecuado en general, párrafos organizados, vocabulario apropiado; algunos errores que no dificultan la comprensión."},
-        {"m": "3–4", "d": "Lectura: repite ideas de los textos (a veces copiadas) con poca evaluación; puede basarse sobre todo en un texto. Escritura: registro irregular, estructura simple, vocabulario limitado, errores frecuentes de tildes o puntuación."},
-        {"m": "1–2", "d": "Lectura: pocas ideas relevantes, sin evaluación. Escritura: registro inadecuado o falta de convenciones de carta, organización confusa, errores que dificultan la comprensión."}
+        {
+          "m": "7–8",
+          "d": "Lectura: evalúa con agudeza las ideas de ambos textos, las compara y las desarrolla con argumentos propios convincentes; opinión clara y bien fundamentada. Escritura: registro formal mantenido, convenciones de la carta correctas, estructura muy eficaz, vocabulario preciso y variado, muy pocos errores."
+        },
+        {
+          "m": "5–6",
+          "d": "Lectura: usa ideas de los dos textos con alguna evaluación y algo de desarrollo; opinión clara. Escritura: registro adecuado en general, párrafos organizados, vocabulario apropiado; algunos errores que no dificultan la comprensión."
+        },
+        {
+          "m": "3–4",
+          "d": "Lectura: repite ideas de los textos (a veces copiadas) con poca evaluación; puede basarse sobre todo en un texto. Escritura: registro irregular, estructura simple, vocabulario limitado, errores frecuentes de tildes o puntuación."
+        },
+        {
+          "m": "1–2",
+          "d": "Lectura: pocas ideas relevantes, sin evaluación. Escritura: registro inadecuado o falta de convenciones de carta, organización confusa, errores que dificultan la comprensión."
+        }
       ],
       "model": "Señor director:\n\nLe escribo como vecina del barrio, preocupada por el futuro de nuestro parque. Todos estamos de acuerdo en que existe un problema: las pintadas y los bancos rotos son evidentes, y es comprensible que muchas familias eviten pasear por allí de noche.\n\nLa concejala propone instalar cámaras, con el argumento de que disuaden a los vándalos y facilitan el trabajo policial. Es una medida rápida y visible, pero no aporta ningún dato sobre su eficacia. Además, la asociación juvenil plantea una objeción sensata: si los gamberros se sienten vigilados, probablemente se trasladarán a la calle de al lado, de modo que el problema no desaparecerá, solo cambiará de sitio.\n\nLa propuesta de la asociación me parece más completa, porque ataca las causas y no solo los síntomas. Un parque bien iluminado resulta menos atractivo para quien quiere actuar sin ser visto y, sobre todo, ofrecer actividades a los jóvenes les daría un lugar propio que tendrían motivos para cuidar. También comparto su queja sobre la privacidad: sorprende que nadie haya consultado a los vecinos antes de decidir grabarnos a todos.\n\nNo obstante, no creo que debamos descartar del todo la vigilancia. Quizá una solución equilibrada sería mejorar primero la iluminación y crear un espacio para actividades juveniles y, solo si en unos meses los daños continúan, estudiar la instalación de cámaras en puntos concretos, tras consultar al barrio.\n\nEn definitiva, el parque no necesita más ojos, sino más vida. Espero que el ayuntamiento escuche a todos los vecinos, también a los más jóvenes, antes de tomar una decisión.\n\nAtentamente,\n\nLaura Gómez",
       "tip": "Las mejores respuestas no resumen los textos: los comparan, cuestionan sus pruebas y llegan a una conclusión razonada."
@@ -79,7 +91,7 @@
     {
       "lvl": 3,
       "marks": 8,
-      "q": "Lea los dos textos.\n\nTexto A — Directora del instituto: «A partir de enero, el uniforme será obligatorio. Evita la competencia por las marcas, ahorra dinero a las familias y refuerza el sentimiento de pertenencia al centro.»\n\nTexto B — Alumno de 4.º de ESO: «Un uniforme no cambia lo que somos. Cada uno tiene derecho a expresar su personalidad, y la ropa es una forma de hacerlo. Además, las familias tendrán que comprar prendas nuevas que solo sirven para el instituto.»\n\nEscriba un artículo para la revista del instituto en el que evalúe las ideas de los dos textos y dé su opinión sobre el uniforme obligatorio. Escriba unas 250–300 palabras (versión breve para práctica).",
+      "q": "Lea los dos textos.\n\nTexto A — Directora del instituto: «A partir de enero, el uniforme será obligatorio. Evita la competencia por las marcas, ahorra dinero a las familias y refuerza el sentimiento de pertenencia al centro.»\n\nTexto B — Alumno de 4.º de ESO: «Un uniforme no cambia lo que somos. Cada uno tiene derecho a expresar su personalidad, y la ropa es una forma de hacerlo. Además, las familias tendrán que comprar prendas nuevas que solo sirven para el instituto.»\n\nEscriba un artículo para la revista del instituto en el que evalúe las ideas de los dos textos y dé su opinión sobre el uniforme obligatorio. Escriba entre 250 y 350 palabras.",
       "ms": [
         "título atractivo (y, si se quiere, subtítulo); convenciones de artículo",
         "usa ideas de ambos textos con sus propias palabras",
@@ -91,10 +103,22 @@
         "estructura clara, conectores, conclusión firme; corrección lingüística"
       ],
       "levels": [
-        {"m": "7–8", "d": "Lectura: evaluación perspicaz y equilibrada de ambos textos, detecta contradicciones (p. ej. sobre el coste) y desarrolla ideas propias; postura clara y razonada. Escritura: rasgos del artículo bien usados, registro adecuado, estructura eficaz, estilo variado y preciso, muy pocos errores."},
-        {"m": "5–6", "d": "Lectura: ideas de los dos textos con evaluación razonable y algún desarrollo. Escritura: forma de artículo reconocible, registro mayormente adecuado, organización clara, algunos errores."},
-        {"m": "3–4", "d": "Lectura: repite las ideas con poca evaluación o se apoya en un solo texto. Escritura: forma poco marcada (sin título), estructura sencilla, errores frecuentes."},
-        {"m": "1–2", "d": "Lectura: escasa relación con los textos. Escritura: organización confusa, registro inadecuado, errores graves y frecuentes."}
+        {
+          "m": "7–8",
+          "d": "Lectura: evaluación perspicaz y equilibrada de ambos textos, detecta contradicciones (p. ej. sobre el coste) y desarrolla ideas propias; postura clara y razonada. Escritura: rasgos del artículo bien usados, registro adecuado, estructura eficaz, estilo variado y preciso, muy pocos errores."
+        },
+        {
+          "m": "5–6",
+          "d": "Lectura: ideas de los dos textos con evaluación razonable y algún desarrollo. Escritura: forma de artículo reconocible, registro mayormente adecuado, organización clara, algunos errores."
+        },
+        {
+          "m": "3–4",
+          "d": "Lectura: repite las ideas con poca evaluación o se apoya en un solo texto. Escritura: forma poco marcada (sin título), estructura sencilla, errores frecuentes."
+        },
+        {
+          "m": "1–2",
+          "d": "Lectura: escasa relación con los textos. Escritura: organización confusa, registro inadecuado, errores graves y frecuentes."
+        }
       ],
       "model": "¿Uniformes iguales, alumnos iguales?\nLa decisión de imponer el uniforme divide al instituto. Analicemos los argumentos.\n\nA partir de enero, todos llevaremos la misma ropa. La directora defiende que así terminará la competencia por las marcas, las familias ahorrarán y nos sentiremos más parte del centro. El primer argumento tiene peso: cualquiera que haya visto cómo se mira a quien lleva unas zapatillas «de mercadillo» sabe que la ropa puede crear diferencias dolorosas.\n\nSin embargo, el argumento del ahorro no es tan claro. Como recuerda el alumno de 4.º, las familias tendrán que comprar prendas nuevas que solo sirven para clase, mientras seguirán necesitando ropa para el resto de la semana. ¿Ahorro real, o un gasto más? Tampoco se explica cómo un jersey con un escudo va a crear, por sí solo, sentimiento de pertenencia; eso se consigue con proyectos compartidos, no con tela.\n\nEl texto del alumno defiende la ropa como forma de expresar quiénes somos, y es una idea comprensible a nuestra edad. No obstante, nuestra personalidad no depende solo de una camiseta: se nota en lo que decimos, en lo que creamos y en cómo tratamos a los demás.\n\nPor eso propongo un término medio: un uniforme sencillo y barato, con varias prendas a elegir, y ayudas para las familias que lo necesiten. Así se reduciría la presión de las marcas sin olvidar el bolsillo de nadie.\n\nEn definitiva, el uniforme puede ser una buena idea, pero solo si se diseña escuchando a quienes lo vamos a llevar.",
       "tip": "Busque las contradicciones entre los textos (aquí, el dinero): evaluarlas demuestra lectura crítica."

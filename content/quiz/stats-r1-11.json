@@ -1,0 +1,51 @@
+{
+ "id": "stats-r1-11",
+ "questions": [
+  {
+   "type": "mcq",
+   "q": "X ~ B(10, 0.3). What is the mean of X?",
+   "options": [
+    "0.3",
+    "3",
+    "7",
+    "10.3"
+   ],
+   "answer": 1,
+   "why": "Mean = np = 10 × 0.3 = 3."
+  },
+  {
+   "type": "mcq",
+   "q": "X ~ B(4, 0.5). Find P(X = 2).",
+   "options": [
+    "0.25",
+    "0.0625",
+    "0.375",
+    "0.5"
+   ],
+   "answer": 2,
+   "why": "⁴C₂ × 0.5² × 0.5² = 6 × 0.0625 = 0.375."
+  },
+  {
+   "type": "mcq",
+   "q": "Which situation is NOT suitable for a binomial model?",
+   "options": [
+    "Number of sixes in 8 rolls of a dice",
+    "Number of heads in 5 coin tosses",
+    "Number of red cards in 5 cards dealt from a pack without replacement",
+    "Number of faulty bulbs in a random sample of 10 from a large batch where 2% are faulty"
+   ],
+   "answer": 2,
+   "why": "Without replacement the probability changes each time, so the trials are not independent."
+  },
+  {
+   "type": "short",
+   "q": "The probability that a seed germinates is 0.9. Six seeds are planted. Find the probability that at least one fails to germinate.",
+   "model": "P(all 6 germinate) = 0.9⁶ = 0.531. P(at least one fails) = 1 − 0.531 = 0.469.",
+   "points": [
+    "0.9⁶ for none failing",
+    "1 − 0.9⁶",
+    "0.469"
+   ]
+  }
+ ]
+}

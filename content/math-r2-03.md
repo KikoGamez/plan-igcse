@@ -5,7 +5,7 @@
 ## Before you start
 
 - Your completed Paper 2 (both sessions).
-- The **mark scheme** for exactly the same series and variant (e.g. 0580/22 May/June 2025 — check the code on the front matches).
+- The **mark scheme** for exactly the same series and variant (e.g. 0980/22 or 0580/22 May/June 2025 — check the code on the front matches).
 - The **examiner report** for that series (optional but useful: it says what most candidates got wrong).
 - The **grade thresholds** document for that series (it gives the raw marks needed for each grade on that paper or component; do not guess them).
 - A **red pen** (not the pen you wrote with), your error log (notebook or spreadsheet), and a calculator is fine now.

@@ -1,0 +1,82 @@
+{
+ "id": "stats-r1-12",
+ "questions": [
+  {
+   "lvl": 1,
+   "marks": 2,
+   "q": "The lengths of a type of leaf are normally distributed with mean 8 cm and standard deviation 0.5 cm.\nWrite down the interval which contains approximately 95% of the leaf lengths. [2]",
+   "ms": [
+    "M1: 8 ± 2 × 0.5",
+    "A1: 7 cm to 9 cm"
+   ],
+   "model": "8 ± 2 × 0.5 = 7 cm to 9 cm.",
+   "tip": "95% ↔ 2 standard deviations; 68% ↔ 1."
+  },
+  {
+   "lvl": 1,
+   "marks": 2,
+   "q": "State two features of a normal distribution. [2]",
+   "ms": [
+    "B1 B1: any two of: symmetrical; bell-shaped; mean = median = mode; about 95% within 2 standard deviations of the mean; continuous"
+   ],
+   "model": "It is symmetrical and bell-shaped, with mean = median = mode.",
+   "tip": "'Symmetrical' and 'mean = median = mode' are the safest two."
+  },
+  {
+   "lvl": 2,
+   "marks": 4,
+   "q": "The times taken by 600 runners to complete a fun run are modelled by N(40, 5²) minutes.\n(a) Estimate the number of runners who took more than 45 minutes. [2]\n(b) One runner's time was recorded as 58 minutes. Is this time unusual? Give a reason. [2]",
+   "ms": [
+    "(a) M1: 45 = μ + σ so 16% (oe)",
+    "A1: 96",
+    "(b) M1: μ + 3σ = 55",
+    "A1: yes, 58 > 55 so it is very unusual (outlier) — could be an error"
+   ],
+   "model": "(a) 45 = 40 + 5 = μ + σ, so about 16% took longer: 0.16 × 600 = 96 runners.\n(b) μ + 3σ = 40 + 15 = 55. 58 is more than 3 standard deviations above the mean, so it is very unusual — check whether it was recorded correctly.",
+   "tip": "Always compare with μ ± 3σ and write a conclusion."
+  },
+  {
+   "lvl": 2,
+   "marks": 4,
+   "q": "A machine fills cartons of juice. The target volume is 1000 ml. The standard deviation of the means of samples of 5 cartons is 3 ml.\n(a) Calculate the warning limits and the action limits. [2]\n(b) Explain why the standard deviation of the sample means is smaller than the standard deviation of individual cartons. [1]\n(c) State what proportion of sample means you would expect to lie outside the warning limits if the machine is working correctly. [1]",
+   "ms": [
+    "(a) B1: warning 994 and 1006 ml",
+    "B1: action 991 and 1009 ml",
+    "(b) B1: sample means are less spread out, as high and low values in a sample cancel (oe)",
+    "(c) B1: 1 in 20 (5%)"
+   ],
+   "model": "(a) Warning: 1000 ± 2 × 3 = 994 ml and 1006 ml. Action: 1000 ± 3 × 3 = 991 ml and 1009 ml.\n(b) Within a sample, large and small volumes tend to cancel out when the mean is taken, so means vary less than single cartons.\n(c) About 1 in 20 (5%).",
+   "tip": "The warning lines link to the 95% fact for the normal distribution."
+  },
+  {
+   "lvl": 3,
+   "marks": 6,
+   "q": "A factory makes bolts with a target length of 60 mm. Every hour a sample of bolts is taken and its mean length recorded. Warning lines are at 59.4 mm and 60.6 mm; action lines at 59.1 mm and 60.9 mm.\nThe sample means for the first six hours are:\n60.1, 59.8, 60.7, 60.2, 60.5, 60.95\n(a) Find the standard deviation of the sample means used. [1]\n(b) State the action that should be taken after each of the 3rd, 4th and 6th samples. [3]\n(c) Comment on the pattern of the sample means from sample 4 to sample 6. [2]",
+   "ms": [
+    "(a) B1: 0.3 mm",
+    "(b) B1: 3rd (60.7): between warning and action lines — take another sample immediately",
+    "B1: 4th (60.2): back inside the warning lines — continue",
+    "B1: 6th (60.95): above upper action line — stop and reset the machine",
+    "(c) B1: the means are increasing (60.2, 60.5, 60.95)",
+    "B1: the machine seems to be drifting upwards / producing longer bolts, so it should be checked"
+   ],
+   "model": "(a) Warning lines are 60 ± 0.6, so 2σ = 0.6 and σ = 0.3 mm.\n(b) Sample 3 (60.7) is between the upper warning and action lines: take another sample immediately. Sample 4 (60.2) is inside the warning lines: continue production. Sample 6 (60.95) is above the upper action line: stop the process and reset the machine.\n(c) The means rise steadily from 60.2 to 60.95 mm, so the machine appears to be drifting towards producing longer bolts; it should have been checked before reaching the action line.",
+   "tip": "Name the action for each sample: continue / another sample / stop and adjust."
+  },
+  {
+   "lvl": 3,
+   "marks": 6,
+   "q": "The masses of 200 newborn babies at a hospital have mean 3.4 kg, median 3.4 kg, mode 3.4 kg and standard deviation 0.5 kg. A histogram of the masses is symmetrical and bell-shaped.\n(a) Explain why a normal distribution is a suitable model. [1]\n(b) Estimate the number of babies with mass between 2.9 kg and 4.4 kg. [3]\n(c) Baby Ana has mass 2.2 kg. Calculate her standardised score and comment. [2]",
+   "ms": [
+    "(a) B1: mean = median = mode and the distribution is symmetrical/bell-shaped (continuous data)",
+    "(b) M1: 2.9 = μ − σ and 4.4 = μ + 2σ",
+    "M1: 34% + 47.5% = 81.5%",
+    "A1: 163",
+    "(c) M1: (2.2 − 3.4) ÷ 0.5 = −2.4",
+    "A1: more than 2 sd below the mean, so in the lightest 2.5% — unusually light but not beyond 3 sd (not an outlier)"
+   ],
+   "model": "(a) The data are continuous, symmetrical and bell-shaped, and mean = median = mode.\n(b) 2.9 = 3.4 − 0.5 (μ − σ) and 4.4 = 3.4 + 2 × 0.5 (μ + 2σ). Percentage = 34% + 47.5% = 81.5%. 0.815 × 200 = 163 babies.\n(c) (2.2 − 3.4) ÷ 0.5 = −2.4. Ana's mass is 2.4 standard deviations below the mean, so she is among the lightest 2.5% of babies — unusually light, but within 3 standard deviations, so not an outlier.",
+   "tip": "Split the interval at the mean and add the two halves."
+  }
+ ]
+}

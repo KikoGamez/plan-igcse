@@ -1,0 +1,51 @@
+{
+  "id": "math-r1-21",
+  "questions": [
+    {
+      "type": "mcq",
+      "q": "What is the exact value of cos 30°?",
+      "options": [
+        "1/2",
+        "√3/2",
+        "√2/2",
+        "√3"
+      ],
+      "answer": 1,
+      "why": "In half an equilateral triangle of side 2, the side adjacent to 30° is √3 and the hypotenuse is 2, so cos 30° = √3/2."
+    },
+    {
+      "type": "mcq",
+      "q": "sin⁻¹(0.5) = 30°. Which is the other solution of sin x = 0.5 for 0° ≤ x ≤ 360°?",
+      "options": [
+        "210°",
+        "330°",
+        "150°",
+        "60°"
+      ],
+      "answer": 2,
+      "why": "For sin, the second solution is 180° − 30° = 150°."
+    },
+    {
+      "type": "mcq",
+      "q": "Where does y = tan x have asymptotes for 0° ≤ x ≤ 360°?",
+      "options": [
+        "x = 0° and x = 180°",
+        "x = 90° and x = 270°",
+        "x = 45° and x = 225°",
+        "It has none"
+      ],
+      "answer": 1,
+      "why": "tan x is not defined at 90° and 270°: the graph approaches these vertical lines but never meets them."
+    },
+    {
+      "type": "short",
+      "q": "Solve 2 cos x + 1 = 0 for 0° ≤ x ≤ 360°.",
+      "model": "cos x = −1/2, so x = cos⁻¹(−1/2) = 120°, and the second solution is 360° − 120° = 240°.",
+      "points": [
+        "cos x = −1/2",
+        "120°",
+        "240°"
+      ]
+    }
+  ]
+}

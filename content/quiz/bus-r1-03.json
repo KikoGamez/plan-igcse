@@ -17,25 +17,25 @@
       "type": "mcq",
       "q": "A worker is given tasks that need more skill and responsibility. This is called:",
       "options": [
-        "job enlargement",
+        "praise",
         "job rotation",
         "piece rate",
         "job enrichment"
       ],
       "answer": 3,
-      "why": "Enrichment adds challenge/responsibility; enlargement adds tasks at the same level."
+      "why": "Enrichment adds challenge and responsibility; rotation swaps tasks at the same level."
     },
     {
       "type": "mcq",
-      "q": "Which of these is a non-financial reward?",
+      "q": "In the Cambridge syllabus, which of these is a NON-financial method of motivation?",
       "options": [
         "Commission",
-        "A company car",
-        "A bonus",
+        "Job rotation",
+        "A company car (fringe benefit)",
         "Profit sharing"
       ],
       "answer": 1,
-      "why": "A company car is a fringe benefit (non-financial); the others are paid as money."
+      "why": "Job rotation is non-financial. Commission, profit sharing and fringe benefits such as a company car are listed as financial methods."
     },
     {
       "type": "short",

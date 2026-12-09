@@ -1,6 +1,6 @@
 # The mole: limiting reactants and problems
 
-> **In the exam:** Important for 0654: **empirical formula, percentage yield, percentage purity and percentage composition are not in the Co-ordinated Sciences 0654 syllabus** (they belong to separate Chemistry 0620). This session therefore covers the 0654 calculations that remain: **limiting reactants** and multi-step reacting-mass and gas-volume problems, plus hydrated and anhydrous substances. On **Paper 4** (Theory, 2 h, 120 marks across the three sciences) a limiting-reactant or multi-step calculation is typically 2–4 marks inside a chemistry question. **Paper 2** (Multiple Choice, 45 min, 40 questions) may have one such question. **Paper 6** (Alternative to Practical, 1 h 30 min, 60 marks) may ask you to process mass or gas-volume readings, explain heating to constant mass and suggest sources of error.
+> **In the exam:** Important for 0973: **empirical formula, percentage yield, percentage purity and percentage composition are not in the Co-ordinated Sciences 0973 syllabus** (they belong to separate Chemistry 0620). This session therefore covers the 0973 calculations that remain: **limiting reactants** and multi-step reacting-mass and gas-volume problems, plus hydrated and anhydrous substances. On **Paper 4** (Theory, 2 h, 120 marks across the three sciences) a limiting-reactant or multi-step calculation is typically 2–4 marks inside a chemistry question. **Paper 2** (Multiple Choice, 45 min, 40 questions) may have one such question. **Paper 6** (Alternative to Practical, 1 h 30 min, 60 marks) may ask you to process mass or gas-volume readings, explain heating to constant mass and suggest sources of error.
 
 ## What you need to know
 
@@ -9,7 +9,7 @@
 - Define a hydrated substance as a substance that is chemically combined with water and an anhydrous substance as a substance containing no water.
 - Calculate reacting masses in simple proportions (Core; no mole concept).
 
-*Not in 0654:* empirical and molecular formula calculations, percentage yield, percentage purity, percentage composition by mass, calculating x in a hydrated salt such as CuSO₄·xH₂O. If your revision guide is for Chemistry 0620, skip those sections.
+*Not in 0973:* empirical and molecular formula calculations, percentage yield, percentage purity, percentage composition by mass, calculating x in a hydrated salt such as CuSO₄·xH₂O. If your revision guide is for Chemistry 0620, skip those sections.
 
 ## Notes
 
@@ -91,7 +91,7 @@ If 12 g of magnesium gives 20 g of magnesium oxide, then 3 g gives 5 g (divide b
 - Forgetting the ratio when it is not 1 : 1 (e.g. Zn + **2**HCl).
 - Confusing cm³ and dm³ (24 dm³ = 24 000 cm³).
 - Not explaining why heating to constant mass matters (to ensure all the water has been removed / the reaction is complete).
-- Wasting revision time on empirical formula or percentage yield questions from 0620 books — they are not in 0654.
+- Wasting revision time on empirical formula or percentage yield questions from 0620 books — they are not in 0973.
 
 ## Practice questions
 

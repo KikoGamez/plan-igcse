@@ -1,6 +1,6 @@
 # Electrochemistry
 
-> **In the exam:** Electrolysis is a favourite chemistry context in 0654. **Paper 4** (Theory, 2 h, 120 marks across biology, chemistry and physics) often has an electrolysis part (typically 4–8 marks): naming products, observations, a cathode half-equation, the transfer of charge, or fuel cells. **Paper 2** (Multiple Choice, 45 min, 40 questions) usually has about one question (products at electrodes, identifying anode/cathode). **Paper 6** (Alternative to Practical, 1 h 30 min, 60 marks) may show an electrolysis apparatus and ask for observations, tests for the gases formed, or improvements.
+> **In the exam:** Electrolysis is a favourite chemistry context in 0973. **Paper 4** (Theory, 2 h, 120 marks across biology, chemistry and physics) often has an electrolysis part (typically 4–8 marks): naming products, observations, a cathode half-equation, the transfer of charge, or fuel cells. **Paper 2** (Multiple Choice, 45 min, 40 questions) usually has about one question (products at electrodes, identifying anode/cathode). **Paper 6** (Alternative to Practical, 1 h 30 min, 60 marks) may show an electrolysis apparatus and ask for observations, tests for the gases formed, or improvements.
 
 ## What you need to know
 
@@ -15,7 +15,7 @@
 - State that a hydrogen–oxygen fuel cell uses hydrogen and oxygen to produce electricity with water as the only chemical product.
 - *Supplement:* describe the advantages and disadvantages of using hydrogen–oxygen fuel cells in comparison with gasoline/petrol engines in vehicles.
 
-*Not in 0654 (separate Chemistry 0620 only):* electroplating; predicting products for dilute versus concentrated halide solutions in general; anode half-equations. Anode half-equations are shown below only to help you understand — the syllabus asks you to write **cathode** half-equations.
+*Not in 0973 (separate Chemistry 0620 only):* electroplating; predicting products for dilute versus concentrated halide solutions in general; anode half-equations. Anode half-equations are shown below only to help you understand — the syllabus asks you to write **cathode** half-equations.
 
 ## Notes
 
@@ -26,6 +26,10 @@
 - Memory aid: **PANiC** — Positive Anode, Negative is Cathode. **OIL RIG**.
 - Inert electrodes: carbon (graphite) or platinum — they do not react.
 - Solid ionic compounds do not conduct: ions must be **free to move** (molten or aqueous).
+
+<svg viewBox="0 0 600 320" role="img" aria-label="Electrolysis cell with anode, cathode, electrolyte and power supply" style="max-width:100%;height:auto" font-family="sans-serif" font-size="14"><path d="M150 120 L150 290 L450 290 L450 120" stroke="currentColor" stroke-width="2" fill="none" stroke-linejoin="round"/><line x1="150" y1="160" x2="450" y2="160" stroke="currentColor" stroke-width="1.5" stroke-dasharray="6 4"/><rect x="215" y="90" width="22" height="170" rx="0" stroke="currentColor" stroke-width="2" fill="none"/><rect x="363" y="90" width="22" height="170" rx="0" stroke="currentColor" stroke-width="2" fill="none"/><path d="M226 90 L226 50 L285 50" stroke="currentColor" stroke-width="2" fill="none" stroke-linejoin="round"/><path d="M315 50 L374 50 L374 90" stroke="currentColor" stroke-width="2" fill="none" stroke-linejoin="round"/><line x1="292" y1="32" x2="292" y2="68" stroke="currentColor" stroke-width="2"/><line x1="308" y1="40" x2="308" y2="60" stroke="currentColor" stroke-width="4"/><text x="292" y="24" text-anchor="middle" font-size="16" fill="currentColor" stroke="none" font-weight="bold">+</text><text x="310" y="24" text-anchor="middle" font-size="16" fill="currentColor" stroke="none" font-weight="bold">−</text><text x="300" y="90" text-anchor="middle" font-size="13" fill="currentColor" stroke="none">d.c. power supply</text><text x="140" y="180" text-anchor="end" fill="currentColor" stroke="none" font-weight="bold">anode (+)</text><line x1="145" y1="176" x2="214" y2="176" stroke="currentColor" stroke-width="1"/><text x="460" y="180" text-anchor="start" fill="currentColor" stroke="none" font-weight="bold">cathode (−)</text><line x1="455" y1="176" x2="386" y2="176" stroke="currentColor" stroke-width="1"/><text x="300" y="310" text-anchor="middle" font-size="13" fill="currentColor" stroke="none">electrolyte (molten or aqueous ionic compound)</text><line x1="345" y1="205" x2="252" y2="205" stroke="#2a7ab0" stroke-width="2"/><polygon points="252,205 260.2,201.3 260.2,208.7" fill="#2a7ab0" stroke="none"/><text x="298" y="198" text-anchor="middle" font-size="13" fill="#2a7ab0" stroke="none">anions (−)</text><line x1="255" y1="240" x2="348" y2="240" stroke="#d1495b" stroke-width="2"/><polygon points="348,240 339.8,243.7 339.8,236.3" fill="#d1495b" stroke="none"/><text x="302" y="262" text-anchor="middle" font-size="13" fill="#d1495b" stroke="none">cations (+)</text><line x1="226" y1="72" x2="226" y2="58" stroke="currentColor" stroke-width="1.5"/><polygon points="226,58 228.9,64.4 223.1,64.4" fill="currentColor" stroke="none"/><line x1="340" y1="44" x2="365" y2="44" stroke="currentColor" stroke-width="1.5"/><polygon points="365,44 358.6,46.9 358.6,41.1" fill="currentColor" stroke="none"/><text x="470" y="48" text-anchor="middle" font-size="13" fill="currentColor" stroke="none">electrons flow from</text><text x="470" y="64" text-anchor="middle" font-size="13" fill="currentColor" stroke="none">anode to cathode</text><text x="470" y="80" text-anchor="middle" font-size="13" fill="currentColor" stroke="none">in the wires</text><text x="72" y="205" text-anchor="middle" font-size="13" fill="currentColor" stroke="none">oxidation:</text><text x="72" y="221" text-anchor="middle" font-size="13" fill="currentColor" stroke="none">loss of electrons</text><text x="528" y="205" text-anchor="middle" font-size="13" fill="currentColor" stroke="none">reduction:</text><text x="528" y="221" text-anchor="middle" font-size="13" fill="currentColor" stroke="none">gain of electrons</text></svg>
+
+*An electrolysis cell: the anode is connected to the positive terminal and the cathode to the negative terminal; ions move through the electrolyte and electrons move through the wires.*
 
 ### Transfer of charge (Supplement)
 
@@ -74,7 +78,7 @@ Cathode half-equations to learn (Supplement) — reduction, gain of electrons:
 | Molten NaCl | Na⁺ + e⁻ → Na |
 | Molten Al₂O₃ | Al³⁺ + 3e⁻ → Al |
 
-For understanding only (not required in 0654): at the anode, ions **lose** electrons, e.g. 2Br⁻ → Br₂ + 2e⁻, and a copper anode dissolves, Cu → Cu²⁺ + 2e⁻.
+For understanding only (not required in 0973): at the anode, ions **lose** electrons, e.g. 2Br⁻ → Br₂ + 2e⁻, and a copper anode dissolves, Cu → Cu²⁺ + 2e⁻.
 
 Balance half-equations for **charge** with electrons: total charge on the left must equal total charge on the right.
 

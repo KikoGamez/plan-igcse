@@ -4,13 +4,13 @@
     {
       "lvl": 1,
       "marks": 2,
-      "q": "CASE: Lumen Bikes Ltd makes electric bikes in Porto. It has 60 employees. Last year its revenue was $4.5 million and its profit was $360 000.\n\nCalculate Lumen Bikes’ profit margin last year. [2]",
+      "q": "CASE: Lumen Bikes Ltd makes electric bikes in Porto. Last year its 60 employees produced 6 000 bikes.\n\nCalculate the labour productivity of Lumen Bikes last year. Show your working. [2]",
       "ms": [
-        "M1: 360 000 ÷ 4 500 000 × 100",
-        "A1: 8% (award 2 marks for correct answer)"
+        "M1: output ÷ number of employees = 6 000 ÷ 60",
+        "A1: 100 bikes per employee per year (award 2 marks for the correct answer; 1 mark only if given as a $ value)"
       ],
-      "model": "Profit margin = 360 000 ÷ 4 500 000 × 100 = 8%.",
-      "tip": "Write your working — and use the answer later as evidence in longer questions."
+      "model": "Labour productivity = 6 000 ÷ 60 = 100 bikes per employee per year.",
+      "tip": "Write your working — and use the answer later as evidence in longer questions (e.g. option A raises output without new workers, so productivity rises)."
     },
     {
       "lvl": 1,
@@ -49,9 +49,9 @@
         "K (1): correct understanding — automation increases output per worker / labour productivity",
         "App (1): uses case data, e.g. output rises by 30% / 1 800 extra bikes with the same 60 workers; waiting time of 8 weeks",
         "An (1): consequence — shorter waiting times, fewer cancelled orders, so more sales/revenue",
-        "An (1): further development — lower labour cost per bike / higher profit margin above 8% / greater market share"
+        "An (1): further development — lower labour cost per bike / higher profit / greater market share"
       ],
-      "model": "Option A would increase labour productivity, because the automated line allows the same 60 workers to make 30% more bikes — 1 800 extra each year. With higher output, Lumen could cut the 8-week waiting time, so fewer customers would cancel their orders and revenue would rise. Because no extra workers are needed, the labour cost of each bike would fall, which could increase Lumen’s profit margin.",
+      "model": "Option A would increase labour productivity, because the automated line allows the same 60 workers to make 30% more bikes — 1 800 extra each year. With higher output, Lumen could cut the 8-week waiting time, so fewer customers would cancel their orders and revenue would rise. Because no extra workers are needed, the labour cost of each bike would fall, which could increase Lumen’s profit.",
       "tip": "Use the chain: point → case evidence → “this means…” → effect on sales, costs or profit."
     },
     {
@@ -79,10 +79,10 @@
     {
       "lvl": 3,
       "marks": 12,
-      "q": "CASE: Lumen Bikes Ltd makes 6 000 electric bikes a year in Porto. It has 60 employees, $250 000 in cash and made a profit of $360 000 last year. Demand is greater than output, and customers wait 8 weeks. The directors want to increase output and are considering two options:\n• Option A: new automated assembly line. Cost $400 000 (one-off). Output +30% (1 800 bikes a year). 4 months to install, with reduced production during installation. No new workers; five existing workers retrained.\n• Option B: second evening shift. 20 new workers; extra wage costs $480 000 every year. Output +1 500 bikes a year. Could start within 1 month.\n\nConsider the advantages and disadvantages of each option. Recommend which option Lumen Bikes should choose. Justify your answer. [12]",
+      "q": "CASE: Lumen Bikes Ltd makes 6 000 electric bikes a year in Porto. It has 60 employees, $250 000 in cash and made a profit of $360 000 last year. Demand is greater than output, and customers wait 8 weeks. The directors want to increase output and are considering two options:\n• Option A: new automated assembly line. Cost $400 000 (one-off). Output +30% (1 800 bikes a year). 4 months to install, with reduced production during installation. No new workers; five existing workers retrained.\n• Option B: second evening shift. 20 new workers; extra wage costs $480 000 every year. Output +1 500 bikes a year. Could start within 1 month.\n\nConsider the advantages and disadvantages of each option. Which option should Lumen Bikes choose? Justify your answer. [12]",
       "ms": [
         "Indicative content:",
-        "A — advantages: more extra output (1 800 v 1 500); one-off cost, lower cost per extra bike in year 1 ($222 v $320) and much lower in later years (no extra annual cost); higher productivity, lower unit cost, profit margin may rise above 8%; consistent quality",
+        "A — advantages: more extra output (1 800 v 1 500); one-off cost, lower cost per extra bike in year 1 ($222 v $320) and much lower in later years (no extra annual cost); higher productivity, lower unit cost, labour productivity rises above 100 bikes per employee; consistent quality",
         "A — disadvantages: $400 000 > $250 000 cash, so needs a loan/interest; 4 months of disruption increases waiting times; worker fears/resistance; retraining; breakdown risk",
         "B — advantages: quick to start (1 month), reduces 8-week waiting time quickly; affordable from cash flow (paid monthly, no large initial outlay); flexible — shift can be stopped if demand falls; creates local jobs/good publicity",
         "B — disadvantages: $480 000 every year (more than last year’s total profit of $360 000); recruitment and training of 20 workers; evening work may be less productive; supervision/communication harder; noise for local residents",
@@ -90,24 +90,20 @@
       ],
       "levels": [
         {
-          "m": "10–12",
-          "d": "Well-developed analysis of advantages and disadvantages of both options, using case data and calculations effectively; a clear recommendation justified by explaining why the chosen option is better than the other, with a condition or short-/long-term consideration."
+          "m": "9–12",
+          "d": "Level 3 — excellent knowledge and understanding of relevant business concepts in context, correct terminology; detailed discussion of both options; well-justified recommendation. Top of band: both options in detail, in context, and the recommendation explains why the other option was rejected."
         },
         {
-          "m": "7–9",
-          "d": "Developed analysis of both options with good use of the case; a recommendation is made with some justification, but comparison with the other option is limited."
+          "m": "5–8",
+          "d": "Level 2 — good knowledge in context; detailed discussion of at least one option; judgement with some justification / some evaluation. Top of band: both options discussed in detail and in context."
         },
         {
-          "m": "4–6",
-          "d": "Some analysis of at least one option applied to the case; a decision may be stated but is largely unsupported."
-        },
-        {
-          "m": "1–3",
-          "d": "Knowledge of relevant advantages/disadvantages with little or no application; no meaningful judgement."
+          "m": "1–4",
+          "d": "Level 1 — limited knowledge in context; options outlined with little or no explanation; simple judgement with limited justification. Top of band: both options outlined in context."
         }
       ],
-      "model": "Option A would add 1 800 bikes a year, 300 more than option B, and the $400 000 is a one-off cost. In the first year the cost per extra bike is $222 compared with $320 for option B, and in later years A has no extra annual cost, so Lumen’s cost per bike would fall and its 8% profit margin should rise. However, Lumen only has $250 000 in cash, so it must borrow at least $150 000 and pay interest. Installation would reduce production for 4 months, making the 8-week waiting time even worse, and workers who fear automation may become demotivated.\nOption B could start within a month, so it would cut waiting times quickly and win back customers who are cancelling orders. Lumen does not need a large sum at the start, and if demand falls it could close the evening shift. However, it costs $480 000 every year — more than last year’s total profit of $360 000 — so unless the extra 1 500 bikes earn a high contribution, profit could fall. Recruiting and training 20 workers also takes time, and an evening shift may be harder to supervise.\nI recommend option A. Over two years option B would cost $960 000 in wages, more than twice the cost of the automated line, while giving 300 fewer bikes each year. Demand is already greater than supply, so the long-term saving and higher output are worth the short-term disruption. Lumen should take a loan for the $150 000 shortfall, schedule installation during its quietest months, and reassure workers that no jobs will be lost by retraining them to run the new line. If the bank will not lend, or if the directors expect demand to fall, option B would be the safer short-term choice because it can be reversed.",
-      "tip": "Top marks need a decision AND a reason why the other option is worse, plus what the decision depends on."
+      "model": "Option A would add 1 800 bikes a year, 300 more than option B, and the $400 000 is a one-off cost. In the first year the cost per extra bike is $222 compared with $320 for option B, and in later years A has no extra annual cost, so Lumen’s cost per bike would fall and its labour productivity would rise from 100 to 130 bikes per employee, so profit per bike should rise. However, Lumen only has $250 000 in cash, so it must borrow at least $150 000 and pay interest. Installation would reduce production for 4 months, making the 8-week waiting time even worse, and workers who fear automation may become demotivated.\nOption B could start within a month, so it would cut waiting times quickly and win back customers who are cancelling orders. Lumen does not need a large sum at the start, and if demand falls it could close the evening shift. However, it costs $480 000 every year — more than last year’s total profit of $360 000 — so unless the extra 1 500 bikes earn a high contribution, profit could fall. Recruiting and training 20 workers also takes time, and an evening shift may be harder to supervise.\nI recommend option A. Over two years option B would cost $960 000 in wages, more than twice the cost of the automated line, while giving 300 fewer bikes each year. Demand is already greater than supply, so the long-term saving and higher output are worth the short-term disruption. Lumen should take a loan for the $150 000 shortfall, schedule installation during its quietest months, and reassure workers that no jobs will be lost by retraining them to run the new line. If the bank will not lend, or if the directors expect demand to fall, option B would be the safer short-term choice because it can be reversed.",
+      "tip": "2027 Paper 2 (b) levels: 1–4 / 5–8 / 9–12. Top marks need detailed discussion of both options in context AND a recommendation that says why the other option was rejected."
     }
   ]
 }

@@ -1,6 +1,6 @@
 # Case study technique
 
-> **In the exam:** Paper 2 (1 h 30, 80 marks, 50% of the qualification) is based on a case study of one business given in an insert, usually with several appendices (data tables, charts, financial extracts, options). There are four questions worth 20 marks each, typically split into an (a) part of about 8 marks and a (b) part of about 12 marks. Questions can come from any part of the syllabus. Most marks are for **application, analysis and evaluation**, not for knowledge — the same skills also earn the top marks on the 6-mark "justify" questions in Paper 1.
+> **In the exam:** Paper 2 (1 h 30, 80 marks, 50% of the qualification) is based on a case study of one business given in an insert, with appendices (tables, graphs, newspaper extracts, advertisements). From 2027 there are **four questions of 20 marks**, each with an **(a) part worth 8 marks** (always applied to the case) and a **(b) part worth 12 marks** (marked in three levels). Questions can come from any part of the syllabus. Paper 2 weights application, analysis and evaluation at 70% (AO2 30%, AO3 25%, AO4 15%) — the same skills earn the evaluation marks on the 8-mark part (d) "justify" questions in Paper 1.
 
 ## What you need to know
 
@@ -9,39 +9,55 @@
   - **AO2 Application** — using the case: names, facts, figures, the type of business, its situation.
   - **AO3 Analysis** — explaining causes and consequences: a logical chain showing *why* or *how* something affects the business (its costs, sales, profit, cash, workers, objectives).
   - **AO4 Evaluation** — making a reasoned judgement and justifying it: weighing up options, deciding, and saying why the chosen option is better than the others and what it depends on.
-- Command words: identify, state, define, outline, explain, analyse, calculate, consider, discuss, recommend, justify, evaluate.
+- The official command words for this syllabus: **calculate, consider, define, explain, identify, justify, outline, state**.
 - How to read a case study and appendices quickly and accurately.
+- How the 2027 papers are built and marked: Paper 1 parts (a) 2, (b) 4, (c) 6, (d) 8; Paper 2 parts (a) 8, (b) 12.
 - How to plan and structure 8-mark and 12-mark answers.
 - How to use calculations from the appendices as evidence.
 
 ## Notes
 
-### How marks are awarded (levels of response)
+### How the 2027 papers are marked
 
-Longer Paper 2 answers are marked by **levels**. A typical progression:
+**Paper 1** (four questions × 20 marks, each based on a short stimulus):
 
-| Level (low → high) | What the examiner sees |
-|---|---|
-| Knowledge only | Correct points but generic — could be about any business |
-| Application | Points linked to the case business (uses its facts/figures) |
-| Analysis | Developed chains of reasoning: point → because → which means → effect on the business |
-| Evaluation | A clear decision/judgement, justified with reasons from the case, comparing alternatives |
+| Part | Typical wording | Marks | How it is marked |
+|---|---|---|---|
+| (a) | Define… / Calculate… / Identify… | 2 | 2 for clear understanding, 1 for partial; calculation: 1 method + 1 answer |
+| (b) | Outline two… | 4 | For each point: 1 K + 1 App |
+| (c) | Explain two… / Explain one advantage and one disadvantage… | 6 | For each point: 1 K + 1 App + 1 An |
+| (d) | Do you think…? / Which…? / Explain two factors… Which is most important? **Justify your answer.** | 8 | Up to **2 K + 2 App + 2 An + 2 Ev** — the justification must not just repeat earlier points |
 
-You cannot reach the top level without a **justified** judgement. You cannot get high analysis marks with lists.
+**Paper 2** (four questions × 20 marks, all on the case study):
+
+| Part | Typical wording | Marks | How it is marked |
+|---|---|---|---|
+| (a) | Explain two advantages and two disadvantages of… / Explain two benefits of… | 8 | Point-marked: e.g. 1 per advantage/disadvantage + 1 applied explanation each; or 1 per benefit + up to 3 for its explanation, one of which must be applied |
+| (b) | Consider [two or three options]. Which should [the business] use? Justify your answer. | 12 | **Levels** (below) |
+
+**Paper 2 (b) levels — 2027 specimen mark scheme:**
+
+| Level | Marks | What the examiner sees |
+|---|---|---|
+| 3 | 9–12 | **Excellent** knowledge and understanding in context, correct terminology; **detailed discussion of two or more options**; **well-justified recommendation**. Top of the band: all options discussed in detail, in context, and the recommendation explains **why the alternatives were rejected** |
+| 2 | 5–8 | **Good** knowledge in context; detailed discussion of **at least one** option; judgement with some justification. Top of the band: two or more options in detail and in context |
+| 1 | 1–4 | **Limited** knowledge in context; options listed with little or no explanation; simple judgement with limited justification. Top of the band: all options outlined in context |
+| 0 | 0 | No creditable response |
+
+You cannot reach Level 3 without a **justified** recommendation that compares the options. You cannot get beyond Level 1 with lists.
 
 ### Command words
 
-| Command word | What to do |
-|---|---|
-| Identify / State | Give a short answer, no explanation |
-| Define | Give the precise meaning of a term |
-| Outline | Set out the main points briefly (point + brief development) |
-| Calculate | Work out from given data; show working; give units |
-| Explain | Set out purposes or reasons; make relationships clear; say why/how, with supporting detail |
-| Analyse | Examine in detail to show meaning, identify elements and the relationship between them |
-| Consider | Review and respond to information — weigh up advantages and disadvantages |
-| Discuss | Write about issues in depth, giving different points of view |
-| Recommend / Justify / Evaluate | Make a judgement; support it with evidence and explain why it is better than the alternatives |
+| Command word (syllabus) | Meaning (syllabus) | What to do |
+|---|---|---|
+| Calculate | Work out from given facts, figures or information | Show working; give units (units per employee, $, %) |
+| Consider | Review and respond to given information | Weigh up advantages and disadvantages of each option in the case |
+| Define | Give precise meaning | Exact definition — examples alone do not earn the marks |
+| Explain | Set out purposes or reasons / make the relationships between things clear / say why and/or how and support with relevant evidence | Point → apply to the business → consequence |
+| Identify | Name/select/recognise | Short answer; only the first answers asked for are marked |
+| Justify | Support a case with evidence/argument | Decide, give reasons from the case, say why the alternatives are worse |
+| Outline | Set out the main points | Point + brief application |
+| State | Express in clear terms | Short, clear answer |
 
 ### Reading the case (about 10–12 minutes)
 
@@ -51,9 +67,9 @@ You cannot reach the top level without a **justified** judgement. You cannot get
 4. In the margin, write which question each paragraph/appendix is useful for.
 5. Do any calculations you will need on the insert and copy them into your answer.
 
-### Planning an "Explain" answer (e.g. 8 marks)
+### Planning a Paper 2 (a) answer (8 marks)
 
-Typical wording: "Explain **four** ways X could…" or "Explain the advantages and disadvantages to X of…". Use a short paragraph for each point:
+Typical 2027 wording: "Explain **two advantages and two disadvantages** of TT being a private limited company" or "Explain **two benefits** of TT providing employment contracts". Use a short paragraph for each point:
 
 **Point (K) → Apply (App) → Develop the consequence (An)**
 
@@ -61,9 +77,9 @@ Typical wording: "Explain **four** ways X could…" or "Explain the advantages a
 
 Use the exact number of points asked for — extra points rarely earn marks, and missing ones cost marks.
 
-### Planning a "Recommend / Justify" answer (e.g. 12 marks)
+### Planning a Paper 2 (b) answer (12 marks)
 
-Typical wording: "Consider the advantages and disadvantages of these three options. Recommend which option X should choose. Justify your answer."
+Typical 2027 wording: "Consider the following three methods TT could use… Which method should TT use? Justify your answer." or "Use Appendix 2 and other information to consider…"
 
 Structure (about 15–17 minutes):
 1. **Each option in turn** — one advantage and one disadvantage, each applied to the case and analysed (consequence for costs, sales, profit, cash, objectives). Use figures from the appendix.
@@ -76,14 +92,15 @@ A judgement that just repeats earlier points ("Option B is best because it has m
 
 ### Using the data well
 
-- Quote figures and do calculations: percentage change, break-even, ratios, cost differences, payback of savings, market share.
+- Quote figures and do calculations: percentage change, break-even and margin of safety, average cost, labour productivity, cost differences, market share.
 - Compare: "Option A's cost (€30,000) is more than the business's retained profit last year (€22,000)".
 - Combine two pieces of information: e.g. "Sales fell 15% *and* the main competitor cut prices, so…".
 - Be specific about the business: use its name, products, location, workers, customers.
 
 ### Timing
 
-- About 1 mark per minute after reading: 8-mark part ≈ 8–9 min, 12-mark part ≈ 14–15 min.
+- About 1 mark per minute after reading: 8-mark part ≈ 8 min, 12-mark part ≈ 12–14 min.
+- Paper 1: about 22 minutes per question (2 + 4 + 6 + 8 marks): ≈ 2 / 4 / 7 / 9 minutes.
 - Plan: 10 min reading + 4 × 20 min = 90 min. Do not spend 30 minutes on Question 1.
 - If time is short, always write the decision paragraph — it carries the evaluation marks.
 
@@ -118,12 +135,12 @@ A judgement that just repeats earlier points ("Option B is best because it has m
 
 Verdecasa has €110,000 in cash.
 
-**Q1. Explain two disadvantages to Verdecasa of option A. [8]** *(a typical 8-mark: two developed points, each with knowledge, application and analysis)*
+**Q1. Explain two disadvantages to Verdecasa of option A. [8]** *(Paper 2 (a): 1 mark for each disadvantage + up to 3 marks for each explanation, at least one applied to Verdecasa)*
 
 - **Lower profit margin per unit.** The supermarket wants a price 15% lower than the price shops pay (App). Each bottle sold earns less contribution, so although €700,000 of extra revenue is expected, the extra profit could be small, and Verdecasa will need to cut costs to keep its margin (An). If the supermarket later demands further price cuts, Verdecasa may have little choice because it would depend on one powerful customer (An).
 - **Conflict with existing retailers.** Its 120 independent shops may see the supermarket as competition selling the same products more cheaply (App). They may stop stocking Verdecasa or ask for lower prices, so part of the extra €700,000 could just be sales moved from the shops, not new revenue (An).
 
-**Q2. Consider the advantages and disadvantages of each option. Recommend which option Verdecasa should choose. Justify your answer. [12]**
+**Q2. Consider the advantages and disadvantages of each option. Which option should Verdecasa choose? Justify your answer. [12]** *(Level 3 needs all options in detail, in context, and why the rejected options are worse)*
 
 *Calculations used as evidence:* target extra revenue = 20% × €2.4 m = €480,000. A: €700,000 (exceeds target). B: €350,000 (below target). C: €500,000 (just exceeds target).
 
@@ -145,17 +162,17 @@ Verdecasa has €110,000 in cash.
 
 Use the Verdecasa case above.
 
-1. Calculate Verdecasa's profit margin last year. [2]
+1. Calculate the percentage increase in revenue Verdecasa would achieve with option A. [2]
 2. Identify two stakeholders who might be affected by option C. [2]
 3. Explain two advantages to Verdecasa of option B. [8]
-4. Verdecasa wants to motivate its 45 employees during the expansion. Consider these methods: (i) a profit-sharing scheme; (ii) more training; (iii) teamworking. Recommend which one Verdecasa should use. Justify your answer. [12]
+4. Verdecasa wants to motivate its 45 employees during the expansion. Consider these methods: (i) a profit-sharing scheme; (ii) more training; (iii) employee of the month. Which method should Verdecasa use? Justify your answer. [12]
 
 <details><summary>Answers</summary>
 
-1. €180,000 ÷ €2,400,000 × 100 (1) = 7.5% (1).
+1. €700,000 ÷ €2,400,000 × 100 (1) = 29.2% (1). (Allow 29%.)
 2. Any two: employees (new skills, more work), shareholders/owners (risk and return), banks (loan needed), hotels (customers), suppliers of the new machine.
 3. e.g. Higher profit per unit (K) — no retailer takes a share, so Verdecasa receives the full price from eco-conscious consumers (App), raising its margin compared with selling through shops (An). Customer data and relationships (K) — online sales show who buys which products (App), so Verdecasa can target promotions and new products better, increasing repeat sales (An). Also: reach customers all over Spain, not just southern shops.
-4. (i) Profit sharing: links pay to the success of the expansion, all 45 staff feel part of the business — but profit is only €180,000 so payments may be small, and not linked to individual effort. (ii) Training: new skills needed for a new channel (packaging, online orders, hotel products), meets esteem/self-actualisation needs — but costly and staff may leave. (iii) Teamworking: social needs, sharing ideas during change, cheap — but some workers prefer working alone; teams need good leaders. Justified recommendation, e.g. "Training, because the expansion requires new skills whichever option is chosen, and it motivates through Herzberg's motivators (growth, responsibility); profit sharing is less suitable because profits may fall in the short term while the new option is set up, so payouts would be small and could demotivate."
+4. (i) Profit sharing (financial): links pay to the success of the expansion, all 45 staff feel part of the business — but profit is only €180,000 so payments may be small, and not linked to individual effort. (ii) Training (non-financial): new skills needed for a new channel (packaging, online orders, hotel products), meets esteem/self-actualisation needs — but costly and trained staff may leave. (iii) Employee of the month (non-financial): very cheap, staff work hard to be noticed — but one winner a month among 45 staff; others may feel jealous or ignored. Justified recommendation, e.g. "Training, because the expansion requires new skills whichever option is chosen, and it motivates through Herzberg's motivators (growth, responsibility); profit sharing is less suitable because profits may fall while the new option is set up, so payouts would be small; employee of the month is too small a reward to matter during a major change."
 
 </details>
 
@@ -163,5 +180,5 @@ Use the Verdecasa case above.
 
 - 10 min — read Notes; learn the K → App → An chain and the three-part decision paragraph.
 - 10 min — re-read the Verdecasa case and annotate it as you would in the exam.
-- 30 min — practice questions 3 and 4 in timed conditions (9 + 15 min), then 1–2; mark against the answers and the levels table.
+- 30 min — practice questions 3 and 4 in timed conditions (8 + 13 min), then 1–2; mark against the answers and the levels table.
 - 10 min — rewrite your weakest decision paragraph; note in your error log which AO you are losing marks on.

@@ -1,10 +1,10 @@
 # Co-ordinated Sciences · Paper 2 (multiple choice) — 45 min + marking
 
-> **Goal:** Sit one complete 0654 Paper 2 in 45 minutes under exam conditions, mark it, and log every wrong answer by science and topic.
+> **Goal:** Sit one complete 0973 Paper 2 in 45 minutes under exam conditions, mark it, and log every wrong answer by science and topic.
 
 ## Before you start
 
-- **Paper:** a Cambridge IGCSE **Co-ordinated Sciences (Double Award) 0654 Paper 2 (Multiple Choice, Extended)** — variant 21, 22 or 23 — from the most recent series you have **not** done (e.g. May/June 2025, Oct/Nov 2025 or May/June 2026; the 2025 syllabus papers onwards match your syllabus exactly). Different variants of the same series contain different questions, so another variant counts as a new paper. Do **not** use a Chemistry 0620 paper: it tests content (equilibrium, esters, empirical formulae…) that is not in 0654 and has no biology or physics.
+- **Paper:** a Cambridge IGCSE (9–1) **Co-ordinated Sciences (Double Award) 0973 Paper 2 (Multiple Choice, Extended)** — variant 21 or 22 — from the most recent series you have **not** done (e.g. May/June 2025, Oct/Nov 2025 or May/June 2026). Use **0973** papers from the 2025 syllabus onwards; a **0973** paper from 2025 onwards is an equally good substitute, because 0973 and 0973 have exactly the same content (only the grading differs). Different variants of the same series contain different questions, so another variant counts as a new paper. Do **not** use a Chemistry 0620 paper: it tests content (equilibrium, esters, empirical formulae…) that is not in 0973 and has no biology or physics.
 - **Mark scheme** (just the answer key). Keep it face down until you finish.
 - **Timer** set to 45 minutes.
 - **Calculator** allowed. The Periodic Table is printed in the paper — use it for Ar values. The cover tells you to take the weight of 1.0 kg as 9.8 N.
@@ -57,5 +57,5 @@ Grade thresholds change every series — compare your score with the published t
 - Group I reactivity increases down; Group VII reactivity decreases down. Cl₂ pale yellow-green gas, Br₂ red-brown liquid, I₂ grey-black solid.
 - Rusting needs oxygen **and** water; galvanising = zinc coating (barrier + sacrificial).
 - Blast furnace: Fe₂O₃ + 3CO → 2Fe + 3CO₂; slag CaO + SiO₂ → CaSiO₃.
-- Alkenes turn aqueous bromine orange → colourless; cracking = high temperature + catalyst.
+- Organic (mock: C11.1–C11.3 only): -ane alkane, -ene alkene, -ol alcohol; saturated = all C–C single; fractions top → bottom: refinery gas, gasoline, naphtha, diesel oil, bitumen. If a past-paper question is on cracking, bromine water, ethanol reactions or polymers, skip it — not in the mock.
 - Rf = distance travelled by substance ÷ distance travelled by solvent; impurities lower the melting point and make it melt over a range.

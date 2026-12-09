@@ -1,0 +1,162 @@
+{
+  "id": "fr-r1-11",
+  "cards": [
+    {
+      "f": "Typical masculine noun endings",
+      "b": "-age, -ment, -eau, -isme, -er/-ier, -o (le fromage, le bâtiment, le gâteau)."
+    },
+    {
+      "f": "Typical feminine noun endings",
+      "b": "-tion/-sion, -té, -ette, -ure, -ence/-ance, -ée (la natation, la santé, la voiture)."
+    },
+    {
+      "f": "Exceptions: la plage, le musée…",
+      "b": "la plage, la page, l'image (f), l'eau (f), la peau; le musée, le lycée, le silence."
+    },
+    {
+      "f": "Plural of -al and -eau nouns",
+      "b": "-al → -aux (animal → animaux); -eau → -eaux (gâteau → gâteaux)."
+    },
+    {
+      "f": "Plural of un œil",
+      "b": "des yeux."
+    },
+    {
+      "f": "Feminine of heureux, sportif, cher, bon",
+      "b": "heureuse, sportive, chère, bonne."
+    },
+    {
+      "f": "Feminine of blanc, long, doux, faux, sec",
+      "b": "blanche, longue, douce, fausse, sèche."
+    },
+    {
+      "f": "beau / nouveau / vieux before a masculine vowel",
+      "b": "bel, nouvel, vieil: un bel appartement, un nouvel ami, un vieil homme."
+    },
+    {
+      "f": "BAGS",
+      "b": "Adjectives before the noun: Beauty, Age, Goodness, Size (beau, joli, jeune, vieux, nouveau, bon, mauvais, petit, grand, gros)."
+    },
+    {
+      "f": "ce / cet / cette / ces",
+      "b": "ce livre, cet hôtel (masc. + vowel), cette robe, ces chaussures; add -ci / -là to contrast."
+    },
+    {
+      "f": "son / sa / ses",
+      "b": "His OR her: agrees with the thing owned (sa sœur = his/her sister)."
+    },
+    {
+      "f": "bon → ? → ?   bien → ? → ?",
+      "b": "bon, meilleur, le meilleur (adjective); bien, mieux, le mieux (adverb)."
+    },
+    {
+      "f": "Superlative with an adjective after the noun",
+      "b": "Repeat the article: le film le plus intéressant; 'in' = de (de la classe)."
+    },
+    {
+      "f": "une demi-heure vs une heure et demie",
+      "b": "demi before the noun: no agreement + hyphen; after the noun it agrees (et demie)."
+    },
+    {
+      "f": "Ordinals: 1st, 5th, 9th, 21st",
+      "b": "premier/première, cinquième, neuvième, vingt et unième. Dates: le premier mai, but le deux mai."
+    }
+  ],
+  "gaps": [
+    {
+      "s": "Nous avons beaucoup ___ devoirs.",
+      "a": [
+        "de"
+      ]
+    },
+    {
+      "s": "C'est ___ hôtel très moderne. (this)",
+      "a": [
+        "cet"
+      ]
+    },
+    {
+      "s": "Elle a les yeux ___ . (bleu)",
+      "a": [
+        "bleus"
+      ]
+    },
+    {
+      "s": "Ma grand-mère est très ___ . (gentil)",
+      "a": [
+        "gentille"
+      ]
+    },
+    {
+      "s": "Ce restaurant est ___ que l'autre. (better)",
+      "a": [
+        "meilleur"
+      ]
+    },
+    {
+      "s": "Il parle ___ (slowly) quand il est fatigué.",
+      "a": [
+        "lentement"
+      ]
+    },
+    {
+      "s": "___ matières préfères-tu ? (which)",
+      "a": [
+        "Quelles",
+        "quelles"
+      ]
+    },
+    {
+      "s": "Le film commence à vingt heures et ___ . (half past)",
+      "a": [
+        "demie"
+      ]
+    }
+  ],
+  "short": [
+    {
+      "q": "Give the plural: (a) un animal (b) un prix (c) un bateau. [3]",
+      "model": "(a) des animaux (b) des prix (c) des bateaux",
+      "points": [
+        "animaux (1)",
+        "prix unchanged (1)",
+        "bateaux (1)"
+      ]
+    },
+    {
+      "q": "Correct the errors: (a) une idée bonne (b) un vieux homme (c) beaucoup des amis. [3]",
+      "model": "(a) une bonne idée (b) un vieil homme (c) beaucoup d'amis",
+      "points": [
+        "BAGS adjective before the noun (1)",
+        "vieil before a vowel (1)",
+        "de/d' after a quantity (1)"
+      ]
+    },
+    {
+      "q": "Write two sentences comparing two towns, one with plus… que and one with moins… que. [2]",
+      "model": "Madrid est plus grand que Tolède. Tolède est moins bruyant que Madrid.",
+      "points": [
+        "correct plus … que with agreement (1)",
+        "correct moins … que (1)"
+      ]
+    },
+    {
+      "q": "Explain the difference between meilleur and mieux with an example of each. [3]",
+      "model": "Meilleur is an adjective (better + noun): C'est un meilleur film. Mieux is an adverb (better + verb): Il joue mieux.",
+      "points": [
+        "meilleur = adjective / describes a noun (1)",
+        "mieux = adverb / describes a verb (1)",
+        "correct example of each (1)"
+      ]
+    },
+    {
+      "q": "Write in French: (a) on the first of May (b) at 14:45 (24-hour clock) (c) half of the pupils. [3]",
+      "model": "(a) le premier mai (b) à quatorze heures quarante-cinq (c) la moitié des élèves",
+      "points": [
+        "le premier mai (1)",
+        "quatorze heures quarante-cinq (1)",
+        "la moitié des élèves (1)"
+      ]
+    }
+  ]
+}

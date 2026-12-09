@@ -1,49 +1,41 @@
 # Business activity
 
-> **In the exam:** Appears in both papers. Paper 1 often opens a question with "Define…" [2] or "Identify two…" [2] on terms such as opportunity cost, added value or limited liability, then builds to "Explain two…" [6] and a "justify your answer" question [6] about which type of business organisation suits a business in the data. In Paper 2 the case-study business's legal form, sector and the entrepreneur's decisions are used as context. Comes up in almost every exam series.
+> **In the exam:** Appears in both papers. Every Paper 1 question has four parts: (a) "Define…" [2] (e.g. factors of production, opportunity cost, added value, limited liability), (b) "Outline two…" [4], (c) "Explain two…" [6] and (d) a "justify your answer" question [8], such as which type of business organisation suits the business in the data. Paper 2 often opens with "Explain two advantages and two disadvantages of [the case business] being a private limited company" [8]. The legal form, sector and the entrepreneur's decisions are used as context in almost every series.
 
 ## What you need to know
 
-- The concepts of needs, wants, scarcity and opportunity cost.
-- The importance of specialisation (and division of labour).
-- The purpose of business activity and the concept of adding value; how added value can be increased.
-- Primary, secondary and tertiary sectors; reasons for changes in the importance of each sector (e.g. in developed and developing economies).
-- Private sector and public sector in a mixed economy.
-- Enterprise and entrepreneurship: the characteristics of successful entrepreneurs.
-- The contents of a business plan and how it helps entrepreneurs.
-- Why and how governments support business start-ups.
-- Types of business organisation: sole traders, partnerships, private limited companies, public limited companies, franchises and joint ventures — their main features, advantages and disadvantages.
-- Limited and unlimited liability; the concept of risk.
-- Public sector corporations (state-owned businesses).
-- Recommending and justifying a suitable form of business organisation for a given situation.
+- Factors of production: land, labour, capital and enterprise (1.1.1).
+- The concept of adding value and how added value can be increased; the concept of opportunity cost (1.1.1).
+- Primary, secondary and tertiary sectors; private and public sectors (1.2.1).
+- Enterprise and entrepreneurship: the characteristics of successful entrepreneurs (1.3.1).
+- The purpose and key elements of a business plan, and why it is important (1.3.1).
+- Why and how governments support business start-ups (1.3.1).
+- Types of business organisation: sole traders, partnerships, private limited companies and public limited companies — advantages and disadvantages; limited and unlimited liability (1.4.1).
+- Other forms of business organisation: franchises (for the franchisor and the franchisee), joint ventures and social enterprises (1.4.1).
+- Recommending and justifying a suitable type of business organisation for a given situation (1.4.1).
 
 ## Notes
 
-### Needs, wants, scarcity and opportunity cost
+### Factors of production
 
-| Concept | Meaning | Example |
+**Factors of production** are the resources a business needs to produce goods or services:
+
+| Factor | Meaning | Example (a bakery) |
 |---|---|---|
-| Need | A good or service essential for living | Food, water, shelter, clothing |
-| Want | A good or service people would like to have but is not essential for living | Smartphone, holiday |
-| Scarcity | Unlimited wants but limited resources (factors of production) to produce goods and services | Not enough land for every housing project |
-| Opportunity cost | The next best alternative given up when making a choice | A business spends €20,000 on a new oven, so it cannot spend it on advertising |
+| Land | Natural resources: the site, water, raw materials from nature | The plot the bakery stands on; wheat |
+| Labour | The people who work in the business | Bakers, shop assistants |
+| Capital | Man-made goods used to produce other goods (and the finance to buy them) | Ovens, mixers, delivery van |
+| Enterprise | The skill and risk-taking of the person who combines the other three factors | The owner who starts and organises the bakery |
 
-Factors of production: **land** (natural resources), **labour** (workers), **capital** (man-made goods used in production, e.g. machines) and **enterprise** (the risk-taking and organising skill of the entrepreneur).
+Resources are limited, so every business (and every person) has to choose how to use them.
 
-### Specialisation and division of labour
+### Opportunity cost
 
-- **Specialisation:** people and businesses concentrate on what they are best at.
-- **Division of labour:** production is split into separate tasks, each done by a different worker.
+**Opportunity cost** is the next best alternative given up when making a choice. Example: a business spends €20,000 on a new oven, so it cannot spend that €20,000 on advertising — the advertising campaign is the opportunity cost. In "justify" answers, opportunity cost is a useful disadvantage: money or time spent on one option cannot be used for another.
 
-| Advantages | Disadvantages |
-|---|---|
-| Workers become skilled at one task → higher efficiency/productivity | Repetitive work → boredom, lower motivation |
-| Saves time moving between tasks | If one worker is absent, the whole process can stop |
-| Easier, cheaper training | Workers have fewer skills, so less flexible |
+### Added value
 
-### Purpose of business activity and added value
-
-Businesses combine factors of production to make goods and services that satisfy needs and wants.
+Businesses combine the factors of production to turn inputs into products that customers will pay more for.
 
 **Added value = selling price − cost of bought-in materials (and components)**
 
@@ -59,14 +51,11 @@ Ways to increase added value: raise the price (e.g. through branding, better pac
 | Secondary | Manufacturing and construction — turning raw materials into products | Car factory, bakery, builder |
 | Tertiary | Providing services | Banks, shops, hotels, transport |
 
-- **Industrialisation:** in many developing economies the secondary sector grows as employment moves from farming into manufacturing.
-- **De-industrialisation:** in developed economies (e.g. Spain, UK) the secondary sector declines and the tertiary sector grows, because of rising incomes (more spending on services), competition from lower-cost manufacturers abroad and depletion of natural resources.
+### Private and public sector
 
-### Private and public sector — the mixed economy
-
-- **Private sector:** businesses owned by individuals or shareholders, usually aiming for profit.
-- **Public sector:** organisations owned and controlled by the government (state), e.g. health care, education, public transport. Aims include providing an essential service, keeping jobs, and serving the public.
-- **Mixed economy:** has both sectors.
+- **Private sector:** businesses owned by individuals or shareholders, usually aiming for profit (sole traders, partnerships, Ltd and plc, franchises).
+- **Public sector:** organisations owned and controlled by the government (state), e.g. state hospitals, schools, public transport. They aim to provide a service to the public rather than to make a profit.
+- A country with both sectors is a **mixed economy**.
 
 ### Entrepreneurs
 
@@ -74,12 +63,25 @@ An **entrepreneur** is a person who organises, operates and takes the risk for a
 
 Characteristics of successful entrepreneurs: hard-working, risk-taker, creative, optimistic, self-confident, innovative, independent, effective communicator.
 
-**Business plan:** a document containing the business objectives and important details about its operations, finance and owners. Typical contents: the business idea and objectives, market research and target market, marketing plan, production/operations, finance (forecasts, sources of finance, cash-flow forecast), the owner's details.
-- Helps the entrepreneur think through risks and plan; needed to obtain a bank loan or investment; sets targets to measure progress.
-- But it does not guarantee success, forecasts may be wrong, and it takes time to write.
+**Business plan:** a document containing the business objectives and important details about its operations, finance and owners.
 
-**Why governments support start-ups:** they create jobs, increase competition and choice, increase output (economic growth), may grow into large businesses that export.
-**How:** advice and training, grants and low-interest loans, low-cost premises (e.g. business parks/incubators), lower taxes for new firms.
+Key elements named in the syllabus:
+
+| Element | What it contains |
+|---|---|
+| Overview / summary | The business idea in a few lines; legal form; location |
+| Objectives | What the business wants to achieve (e.g. survive the first year, 5% market share) |
+| Resources | Premises, equipment and other resources needed |
+| Market research | Evidence of demand; the target market; competitors |
+| Marketing | The planned marketing mix (product, price, place, promotion) |
+| Finance | How much finance is needed and where it will come from; forecasts of sales, costs and profit |
+| People | The owner(s) and the employees needed, with their skills |
+| Operations | How the product will be made or the service provided |
+
+**Why it is important:** forces the entrepreneur to think through every part of the business and spot risks before money is spent; needed to persuade a bank or investor to provide finance; sets targets so progress can be measured. Limitations: it does not guarantee success, forecasts may be wrong, and it takes time to write.
+
+**Why governments support start-ups:** they create jobs (lower unemployment), increase competition and choice, increase output (economic growth) and tax revenue, and some grow into large businesses that export.
+**How (syllabus examples):** **grants** (money that does not have to be repaid), **advice** (e.g. help writing a business plan), **low-cost loans** (lower interest than a bank) and **training schemes** for new entrepreneurs. Some governments also offer low-cost premises in business parks.
 
 ### Types of business organisation
 
@@ -95,17 +97,23 @@ A business with limited liability is an **incorporated** business: it has a **se
 | Public limited company (plc) | Shareholders; shares sold to the public on the stock exchange | Limited | Can raise very large amounts of capital; limited liability; continuity | Expensive to set up; must publish accounts; risk of takeover; separation of ownership and control (directors may pursue different aims from shareholders) |
 | Franchise | Franchisee buys the right to use the franchisor's name, logo and business model | Depends on franchisee's own legal form | Franchisee: well-known brand, lower risk, training and support. Franchisor: fast expansion with less own capital | Franchisee: pays fee and royalties, little freedom. Franchisor: risk to brand image from a bad franchisee |
 | Joint venture | Two or more businesses agree to work together on a project, sharing capital, risks and profits | — | Shared costs and risks; combined expertise; access to new markets | Profits shared; disagreements; different cultures/methods |
+| Social enterprise | A business with social or environmental objectives that reinvests most of its profit to achieve them (e.g. a café that trains young unemployed people) | Usually Ltd (limited) | Attracts customers and staff who support the cause; may get grants and donations | Must still make a profit to survive; harder to raise finance from profit-seeking investors |
 
-**Public sector corporation:** a business owned by the government that provides a service (e.g. a state-owned railway or postal service). Aims: provide a service to the public, protect jobs, sometimes cover costs rather than maximise profit. May be less efficient (no profit motive) and depend on government funding.
+**Franchise — both sides in more detail:**
+
+| | Advantages | Disadvantages |
+|---|---|---|
+| Franchisor (owner of the brand) | Fast expansion using the franchisees' capital; receives fees and royalties; franchisees are motivated because they own their outlet | Loses some control; one bad franchisee can damage the whole brand; shares profit |
+| Franchisee (buys the right) | Known brand → customers from day one; lower risk of failure; training, supplies and advertising from the franchisor | Pays an initial fee and a % of revenue (royalty); must follow the franchisor's rules (little freedom); contract may not be renewed |
+
+**Choosing a type of organisation — what to consider:** how much finance is needed, how much risk there is (limited liability?), whether the owners want to keep control, how many owners there are, and how much paperwork they can handle.
 
 ## Key terms and definitions
 
 | Term | Definition |
 |---|---|
+| Factors of production | The resources needed to produce goods or services: land, labour, capital and enterprise |
 | Opportunity cost | The next best alternative given up by choosing another item |
-| Scarcity | The lack of sufficient products to fulfil the total wants of the population (unlimited wants, limited resources) |
-| Specialisation | When people and businesses concentrate on what they are best at |
-| Division of labour | When the production process is split up into different tasks and each worker performs one of these tasks |
 | Added value | The difference between the selling price of a product and the cost of bought-in materials and components |
 | Entrepreneur | A person who organises, operates and takes the risk for a new business venture |
 | Business plan | A document containing the business objectives and important details about the operations, finance and owners of the new business |
@@ -113,7 +121,8 @@ A business with limited liability is an **incorporated** business: it has a **se
 | Limited liability | The liability of shareholders for the company's debts is limited to the amount they invested |
 | Franchise | A business based on the use of the brand names, promotional logos and trading methods of an existing successful business |
 | Joint venture | Two or more businesses agree to work closely together on a particular project and create a separate business division to do so |
-| Mixed economy | An economy with both a private sector and a public sector |
+| Social enterprise | A business with social objectives that reinvests its profits to achieve them |
+| Public sector | Organisations owned and controlled by the government |
 
 ## Worked examples
 
@@ -131,9 +140,9 @@ Model answer:
 - **Limited capital** (K). Inés has only €15,000 of savings but needs €80,000 for the second shop (App). This means she cannot finance the expansion herself and may lose the chance to grow while demand is rising 30% a year (An).
 - **Unlimited liability** (K). If the second shop of plant-based meals fails, debts would fall on Inés personally (App), so she could lose her personal assets, which increases the risk of expanding (An).
 
-**Q3. Should Inés form a partnership with Pablo or a private limited company? Justify your answer. [6]**
+**Q3. Should Inés form a partnership with Pablo or a private limited company? Justify your answer. [8]**
 
-How the marks work (typical): knowledge of both options, application to Raíz, analysis of each option, and a justified decision (evaluation).
+How the marks work (Paper 1 part (d), 2027 format): up to 2 marks each for knowledge (K), application to Raíz (App), analysis (An) and a justified decision (Ev).
 
 Model answer:
 - **Partnership:** quick and cheap to set up, and Pablo brings €40,000 plus chef skills that suit a ready-meal business (K + App). However, liability stays unlimited, so both partners risk personal assets on an €80,000 expansion, and disagreements over menus could slow decisions (An).
@@ -158,16 +167,16 @@ Model answer:
 1. Define "opportunity cost". [2]
 2. Identify two characteristics of a successful entrepreneur. [2]
 3. A furniture maker buys wood for €140 per table and sells each table for €390. Calculate the added value per table. [2]
-4. Outline two reasons why the tertiary sector has grown in many developed countries. [4]
+4. Outline two reasons why governments support business start-ups. [4]
 5. Explain two benefits to a franchisee of opening a franchise of a well-known coffee brand. [6]
-6. *Hogar Ltd* makes kitchen furniture and wants to raise €2 million to build a new factory. Do you think it should become a public limited company? Justify your answer. [6]
+6. *Hogar Ltd* makes kitchen furniture and wants to raise €2 million to build a new factory. Do you think it should become a public limited company? Justify your answer. [8]
 
 <details><summary>Answers</summary>
 
 1. The next best alternative (1) given up when a choice is made (1).
 2. Any two: risk-taker, hard-working, creative/innovative, self-confident, optimistic, independent, good communicator. (1 each)
 3. €390 − €140 (1) = €250 (1).
-4. Rising incomes mean people spend more on services such as tourism and entertainment (2); competition from lower-cost manufacturers abroad has reduced secondary-sector jobs, so workers move into services (2). Also accept depletion of natural resources reducing primary activity.
+4. To create jobs / reduce unemployment (2); to increase competition and choice for consumers (2). Also accept: increase output and economic growth; more tax revenue; start-ups may grow into large exporting businesses.
 5. For each benefit: K + App + An. e.g. Established brand (K) — customers already know and trust the coffee brand (App), so the franchisee gains sales quickly and the risk of failure is lower than for a new independent café (An). Training and support (K) — the franchisor provides recipes and staff training (App), so quality is consistent and the franchisee avoids costly mistakes (An).
 6. For: can sell shares to the public and raise the large sum of €2 million (K/App); limited liability continues; no interest to pay as with a loan (An). Against: costly to set up and must publish accounts; existing owners may lose control and risk takeover (An). Justified decision, e.g. "Yes, because €2 million is too much to raise from existing shareholders and a loan would add high interest costs — but only if the owners accept losing some control. If keeping control is their priority, a long-term bank loan secured on the new factory is better." (Ev)
 
@@ -176,6 +185,6 @@ Model answer:
 ## Plan for this hour
 
 - 10 min — read the Notes; cover the business-organisation table and test yourself on each row.
-- 15 min — make flashcards for the 12 key terms (exact definitions).
+- 15 min — make flashcards for the key terms (exact definitions) and the eight business-plan elements.
 - 25 min — do practice questions 1–6 in timed conditions (about 1 mark per minute), then mark them.
 - 10 min — rewrite Q6 with a stronger justified decision; log errors in your error log.

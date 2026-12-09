@@ -1,26 +1,40 @@
 # Exam format and comprehension
 
-> **In the exam:** Cambridge IGCSE First Language Spanish (0502) has two papers: **Paper 1 Reading** and **Paper 2 Writing**. Both are typically 2-hour written papers, but confirm the exact duration, marks and question numbers on the front page of your paper (or ask your teacher). Comprehension questions (explicit and implicit meaning) open Paper 1 and appear in every series.
+> **In the exam:** your mock is the **writing paper** of Cambridge IGCSE First Language Spanish 0502 (Paper 2 *Directed Writing and Composition*: 2 hours, 80 marks, 50 % of the IGCSE; the school calls it "Paper 1" for the mock). **Section A** gives you **two texts on a common theme**, printed in the insert, and you write a speech, letter or article of **250–350 words** that uses and evaluates them (40 marks: 15 reading + 25 writing). **Section B**: you choose **1 of 4 titles** (2 descriptive, 2 narrative) and write **350–450 words** (40 marks). No dictionary. Comprehension is not a separate question in this paper, but the 15 reading marks of Section A reward exactly the skills in this session: understanding explicit and implicit meanings and selecting what is relevant.
 
 ## What you need to know
 
+- Know the format of the writing paper exactly (sections, word counts, marks, timing) — see the table and timeline below.
 - Show understanding of **explicit meanings** (what the text says directly).
 - Show understanding of **implicit meanings and attitudes** (what the writer suggests, feelings, opinions behind the words).
 - **Select and use information** for specific purposes (only what the question asks for).
 - **Analyse, evaluate and develop facts, ideas and opinions** from the texts.
 - Answer in **your own words** when the question says *con sus propias palabras*; quote briefly only when asked to *identifique* or *copie*.
-- Understand how writers achieve effects (covered in spa-r1-03).
+- In the mock, these skills are used **inside** the directed writing: you must read the two texts accurately before you can evaluate them (spa-r1-04).
 
 ## Notes
 
-### The two papers at a glance
+### The writing paper (your mock) at a glance
 
-| Paper | What it tests | Typical tasks |
+Cambridge 0502 syllabus for 2025–2027 (valid for the 2027 exams). Candidates answer **two questions, one from each section**.
+
+| | Section A — Directed writing (*Redacción dirigida*) | Section B — Composition (*Redacción*) |
 |---|---|---|
-| **Paper 1 Reading** | Reading skills on several unseen texts (non-fiction and/or fiction) | Short comprehension questions; a **summary** in your own words; analysis of the **writer's language** and its effect; an **extended response to reading** (e.g. a letter, diary, speech or article written from the point of view of someone in a text) |
-| **Paper 2 Writing** | Writing skills | **Directed writing** based on one or two short texts (letter, article, speech; argue, discuss or persuade); a **composition** (descriptive *or* narrative, chosen from a list) |
+| Material | **One or two texts** (in your mock: two texts on a common theme), **650–750 words in total**, printed in the insert | **Four titles**: 2 descriptive + 2 narrative; you choose **one** |
+| Task | Use, develop and **evaluate** the information in the texts to write a **discursive, argumentative or persuasive speech, letter or article** | Develop the title into a descriptive or narrative composition |
+| Length | about **250–350 words** | about **350–450 words** |
+| Marks | **40** = **15 reading** (content taken from the texts: L1, L2, L3, L5) + **25 writing** (E1–E5) | **40** = **16 content and structure** + **24 style and accuracy** (E1, E2, E3, E5) |
+| Suggested time | ≈ 60 min | ≈ 60 min |
 
-Exact question numbers, word guidance and marks can change between syllabus versions, so read the rubric on the front page carefully. What does not change: reading marks reward **understanding and selection**; writing marks reward **content, structure, style and accuracy**.
+The other paper of the IGCSE (0502 Paper 1 Reading: comprehension, 120-word summary, language task, extended response) is **not** in this mock. Speaking and Listening (Component 3) is optional and separately endorsed.
+
+**The 2 hours, minute by minute** (equal marks → equal time):
+
+<svg viewBox="0 0 640 190" role="img" aria-label="Timeline of the 2-hour writing paper: Section A from 0 to 60 minutes and Section B from 60 to 120 minutes, each with 10 minutes to plan, 40 to write and 10 to check" style="max-width:100%;height:auto"><text x="170" y="28" text-anchor="middle" font-size="14" fill="currentColor" font-weight="bold">Sección A · Redacción dirigida · 40</text><text x="470" y="28" text-anchor="middle" font-size="14" fill="currentColor" font-weight="bold">Sección B · Composición · 40</text><rect x="20" y="42" width="600" height="52" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="320" y1="36" x2="320" y2="100" stroke="#2a7ab0" stroke-width="3"/><line x1="70" y1="42" x2="70" y2="94" stroke="currentColor"/><line x1="270" y1="42" x2="270" y2="94" stroke="currentColor"/><line x1="370" y1="42" x2="370" y2="94" stroke="currentColor"/><line x1="570" y1="42" x2="570" y2="94" stroke="currentColor"/><text x="45" y="73" text-anchor="middle" font-size="13" fill="currentColor">10</text><text x="170" y="66" text-anchor="middle" font-size="13" fill="currentColor">Escribir · 40 min</text><text x="170" y="84" text-anchor="middle" font-size="13" fill="currentColor">250–350 palabras</text><text x="295" y="73" text-anchor="middle" font-size="13" fill="currentColor">10</text><text x="345" y="73" text-anchor="middle" font-size="13" fill="currentColor">10</text><text x="470" y="66" text-anchor="middle" font-size="13" fill="currentColor">Escribir · 40 min</text><text x="470" y="84" text-anchor="middle" font-size="13" fill="currentColor">350–450 palabras</text><text x="595" y="73" text-anchor="middle" font-size="13" fill="currentColor">10</text><line x1="20" y1="100" x2="20" y2="108" stroke="currentColor"/><line x1="320" y1="100" x2="320" y2="108" stroke="currentColor"/><line x1="620" y1="100" x2="620" y2="108" stroke="currentColor"/><text x="20" y="124" text-anchor="start" font-size="12" fill="currentColor">0 min</text><text x="320" y="124" text-anchor="middle" font-size="12" fill="currentColor">60 min</text><text x="620" y="124" text-anchor="end" font-size="12" fill="currentColor">120 min</text><text x="320" y="152" text-anchor="middle" font-size="12" fill="currentColor">Primer bloque de 10 min: leer (los textos / los 4 títulos) y planificar</text><text x="320" y="172" text-anchor="middle" font-size="12" fill="currentColor">Último bloque de 10 min: revisar tildes, puntuación, concordancias y registro</text></svg>
+
+*Timeline of the writing paper: two 60-minute halves, each with planning, writing and proofreading time.*
+
+What the marks reward, in one line each: **reading** marks = how well you understand, select and **evaluate** the ideas of the texts; **writing** marks = ideas, structure, vocabulary, sentence variety, register and accuracy. Full band descriptors are in spa-r1-04 (Section A) and spa-r1-05 (Section B).
 
 ### Explicit vs implicit questions
 
@@ -48,6 +62,18 @@ Exact question numbers, word guidance and marks can change between syllabus vers
 | *no daba crédito* | no podía creerlo |
 
 Tip: change the **word class** (verb → noun) or explain the idea with a simple everyday phrase.
+
+### From comprehension to the directed writing texts
+
+In the mock nobody asks you comprehension questions — you ask them yourself while reading the two texts of Section A (5–10 minutes):
+
+| Ask yourself | Type | Why it matters in Section A |
+|---|---|---|
+| *¿Qué afirma exactamente cada autor? ¿Qué datos da?* | explicit (L1) | ideas you will select and paraphrase (L5) |
+| *¿Qué actitud tiene? ¿Exagera, generaliza, tiene intereses?* | implicit (L2) | the basis for evaluating the idea (L3) |
+| *¿Qué no dice? ¿En qué se contradicen A y B?* | inference | where the highest reading marks come from |
+
+Use the own-words techniques below: in Section A, copied phrases count against you in both the reading and the writing marks.
 
 ## Key terms and definitions
 
@@ -88,7 +114,8 @@ Model: estaba nerviosa o avergonzada (1) porque temía la reacción de su jefa /
 - Giving one idea for a 2-mark question, or repeating the same idea in different words.
 - Using a word from the question to explain the same word (circular answers).
 - Writing your own opinion or background knowledge instead of what the text says.
-- Spending too long on low-mark questions and running out of time for the summary and extended response.
+- Reading the two texts of Section A too fast: misreading what a writer actually claims (explicit) or the attitude behind it (implicit) makes your evaluation wrong from the start.
+- Spending more than 60 minutes on Section A and rushing the composition: both sections are worth 40 marks.
 
 ## Practice questions
 

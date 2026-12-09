@@ -29,15 +29,15 @@
     },
     {
       "lvl": 2,
-      "marks": 3,
-      "q": "A cinema raises its ticket price from $8 to $10. The number of tickets sold per week falls from 5 000 to 4 500.\n\nCalculate the change in weekly revenue and state whether demand is price-elastic or price-inelastic. [3]",
+      "marks": 4,
+      "q": "A cinema raises its ticket price from $8 to $10. The number of tickets sold per week falls from 5 000 to 4 500.\n\n(a) Calculate the change in weekly revenue. [2]\n(b) Identify two other pricing methods the cinema could use. [2]",
       "ms": [
-        "M1: revenue before = 5 000 × 8 = $40 000 and revenue after = 4 500 × 10 = $45 000",
-        "A1: revenue rises by $5 000",
-        "B1: demand is price-inelastic (percentage fall in quantity (10%) is smaller than percentage rise in price (25%)/revenue rose when price rose) — allow ecf from wrong revenue figures"
+        "(a) M1: revenue before = 5 000 × 8 = $40 000 and revenue after = 4 500 × 10 = $45 000",
+        "(a) A1: revenue rises by $5 000",
+        "(b) any two (1 each): dynamic pricing (e.g. cheaper tickets on quiet weekday afternoons); competitive pricing; penetration pricing; cost-plus pricing; skimming (for a special premiere)"
       ],
-      "model": "Revenue before = 5 000 × $8 = $40 000.\nRevenue after = 4 500 × $10 = $45 000.\nRevenue rises by $5 000. Demand is price-inelastic, because quantity fell by only 10% while price rose by 25%, so revenue increased.",
-      "tip": "If revenue rises when price rises, demand is price-inelastic."
+      "model": "(a) Revenue before = 5 000 × $8 = $40 000. Revenue after = 4 500 × $10 = $45 000. Revenue rises by $5 000.\n(b) Dynamic pricing and competitive pricing.",
+      "tip": "Revenue = selling price × number of units sold. Dynamic pricing suits a cinema: high prices at busy times, low prices at quiet times."
     },
     {
       "lvl": 2,
@@ -80,31 +80,17 @@
     },
     {
       "lvl": 3,
-      "marks": 6,
-      "q": "StarForge is a games developer launching a new game for a popular console. The game has had huge publicity, and many fans have pre-ordered it. Similar games are sold at $60. Development cost $3 million.\n\nShould StarForge use price skimming or penetration pricing for its new game? Justify your answer. [6]",
+      "marks": 8,
+      "q": "StarForge is a games developer launching a new game for a popular console. The game has had huge publicity, and many fans have pre-ordered it. Similar games are sold at $60. Development cost $3 million.\n\nShould StarForge use price skimming or penetration pricing for its new game? Justify your answer. [8]",
       "ms": [
-        "Indicative content — K/App (up to 2), An (up to 2), Ev (up to 2):",
-        "Skimming: high launch price, e.g. above $60 → high revenue per unit, recovers $3 m development cost quickly; publicity and pre-orders show strong demand from loyal fans who will pay more (price-inelastic); creates premium image",
+        "Award up to 2 marks for each of: K — relevant points identified (2); App — points applied to StarForge (2); An — developed consequences for the business (2); Ev — a justified decision that does not just repeat earlier points (2). [Cambridge 2027 Paper 1 part (d) format]",
+        "Skimming: high launch price, e.g. above $60 → high revenue per unit, recovers $3 m development cost quickly; publicity and pre-orders show strong demand from loyal fans who will pay more; creates premium image",
         "Skimming drawbacks: some price-sensitive buyers wait or buy rival games; may encourage competitors; negative reviews if seen as too expensive",
         "Penetration: low price below $60 → many sales quickly, large player base and market share (useful for online multiplayer/add-on sales); but lower revenue per unit, slower recovery of $3 m; harder to raise price later; may suggest lower quality",
-        "Ev: justified decision, e.g. skimming because demand is high and inelastic, then lower price later to reach other buyers; or penetration if the game relies on many players buying in-game items"
+        "Ev: justified decision, e.g. skimming because demand is high and fans are not sensitive to price, then lower price later to reach other buyers; or penetration if the game relies on many players buying in-game items"
       ],
-      "levels": [
-        {
-          "m": "5–6",
-          "d": "Developed analysis of both methods applied to StarForge, with a justified decision explaining why it is better or what it depends on."
-        },
-        {
-          "m": "3–4",
-          "d": "Developed analysis of at least one method applied to StarForge; decision weakly justified or one-sided."
-        },
-        {
-          "m": "1–2",
-          "d": "Knowledge of pricing methods with little application."
-        }
-      ],
-      "model": "Price skimming means launching at a high price, for example $70 instead of the usual $60. Because the game has had huge publicity and many fans have already pre-ordered, demand is likely to be price-inelastic: keen fans will pay more to play it first. Each sale would earn more revenue, helping StarForge recover the $3 million development cost quickly, and a high price supports a premium image. The risk is that price-sensitive gamers may wait or buy a rival game.\nPenetration pricing, for example $45, would attract more buyers quickly and build a large number of players. However, StarForge would earn less per copy and take longer to cover its costs, and fans who would happily pay $60 or more would be paying less than they are willing to.\nI recommend skimming, because the pre-orders show strong demand from loyal fans, so a high price is unlikely to reduce sales much. StarForge can then lower the price after a few months to attract more price-sensitive customers. Penetration would only be better if most of StarForge’s profit came from in-game purchases, where having as many players as possible matters more than the price of the game.",
-      "tip": "Use the clues in the case: publicity, pre-orders and the $3 million cost all point to strong demand."
+      "model": "Price skimming means launching at a high price, for example $70 instead of the usual $60. Because the game has had huge publicity and many fans have already pre-ordered, keen fans are not very sensitive to price: will pay more to play it first. Each sale would earn more revenue, helping StarForge recover the $3 million development cost quickly, and a high price supports a premium image. The risk is that price-sensitive gamers may wait or buy a rival game.\nPenetration pricing, for example $45, would attract more buyers quickly and build a large number of players. However, StarForge would earn less per copy and take longer to cover its costs, and fans who would happily pay $60 or more would be paying less than they are willing to.\nI recommend skimming, because the pre-orders show strong demand from loyal fans, so a high price is unlikely to reduce sales much. StarForge can then lower the price after a few months to attract more price-sensitive customers. Penetration would only be better if most of StarForge’s profit came from in-game purchases, where having as many players as possible matters more than the price of the game.",
+      "tip": "Use the clues in the case: publicity, pre-orders and the $3 million cost all point to strong demand. 2027 format: this 8-mark question is point-marked — 2 K + 2 App + 2 An + 2 Ev — so you need at least two developed points AND a justified decision."
     }
   ]
 }

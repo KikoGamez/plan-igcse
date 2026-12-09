@@ -1,166 +1,164 @@
 {
- "id": "fr-r1-06",
- "cards": [
-  {
-   "f": "le réchauffement climatique",
-   "b": "global warming."
-  },
-  {
-   "f": "trier les déchets / recycler",
-   "b": "to sort waste / to recycle."
-  },
-  {
-   "f": "gaspiller / économiser l'énergie",
-   "b": "to waste / to save energy."
-  },
-  {
-   "f": "les énergies renouvelables",
-   "b": "renewable energy."
-  },
-  {
-   "f": "les espèces menacées",
-   "b": "endangered species."
-  },
-  {
-   "f": "un petit boulot / le stage",
-   "b": "part-time job / work experience."
-  },
-  {
-   "f": "poser sa candidature / la lettre de motivation",
-   "b": "to apply / cover letter."
-  },
-  {
-   "f": "le chômage / au chômage",
-   "b": "unemployment / unemployed."
-  },
-  {
-   "f": "Ma mère est infirmière",
-   "b": "No article after être with a job (not une infirmière)."
-  },
-  {
-   "f": "C'est de la part de qui ?",
-   "b": "Who is calling? (on the phone)."
-  },
-  {
-   "f": "Je vous écris pour… / Veuillez trouver ci-joint…",
-   "b": "I am writing to… / Please find attached…"
-  },
-  {
-   "f": "une chambre double / individuelle",
-   "b": "double room / single room."
-  },
-  {
-   "f": "Countries: en, au, aux, à",
-   "b": "en France (feminine), au Canada (masculine), aux États-Unis (plural), à Paris (city)."
-  },
-  {
-   "f": "Le car / la journée / les affaires",
-   "b": "coach / the day (duration) / belongings or business (false friends)."
-  },
-  {
-   "f": "D'un côté… de l'autre côté…",
-   "b": "On one hand… on the other hand…"
-  }
- ],
- "gaps": [
-  {
-   "s": "Le ___ climatique is global warming.",
-   "a": [
-    "réchauffement",
-    "rechauffement"
-   ]
-  },
-  {
-   "s": "On ___ les déchets pour protéger la planète. (sort)",
-   "a": [
-    "trie",
-    "trions",
-    "trier",
-    "trient",
-    "tri"
-   ]
-  },
-  {
-   "s": "Il fait un petit ___ pendant l'été. (part-time job)",
-   "a": [
-    "boulot"
-   ]
-  },
-  {
-   "s": "Je voudrais une chambre ___ pour une personne. (single)",
-   "a": [
-    "individuelle",
-    "simple"
-   ]
-  },
-  {
-   "s": "Je vais ___ Canada. (masculine country: to)",
-   "a": [
-    "au"
-   ]
-  },
-  {
-   "s": "Le ___ en entreprise is work experience.",
-   "a": [
-    "stage"
-   ]
-  },
-  {
-   "s": "Ma mère est ___ . (nurse, no article)",
-   "a": [
-    "infirmière",
-    "infirmiere"
-   ]
-  },
-  {
-   "s": "Allô ? C'est de la ___ de qui ?",
-   "a": [
-    "part"
-   ]
-  }
- ],
- "short": [
-  {
-   "q": "Explain the false friends: (a) le stage (b) le car. [2]",
-   "model": "(a) work experience or placement, not a stage. (b) a coach, not a car (voiture).",
-   "points": [
-    "(a) work placement (1)",
-    "(b) coach (1)"
-   ]
-  },
-  {
-   "q": "Reading: « Il y a trop de circulation. La mairie a créé des pistes cyclables. » What is the problem and what did the town hall do? [2]",
-   "model": "The problem is too much traffic. The town hall created cycle lanes.",
-   "points": [
-    "Trop de circulation (1)",
-    "Créé des pistes cyclables (1)"
-   ]
-  },
-  {
-   "q": "Give three things you do to protect the environment, in French. [3]",
-   "model": "Je trie les déchets, j'éteins la lumière et je vais au collège à pied.",
-   "points": [
-    "Any valid action, e.g. trier les déchets (1)",
-    "Second valid action, e.g. éteindre la lumière (1)",
-    "Third valid action, e.g. aller à pied (1)"
-   ]
-  },
-  {
-   "q": "Say in French: 'I am writing to apply for the job.' Which formal phrase would you use at the end of an email? [3]",
-   "model": "Je vous écris pour poser ma candidature. End with Cordialement or Veuillez agréer mes salutations distinguées.",
-   "points": [
-    "Je vous écris pour (1)",
-    "Poser ma candidature (1)",
-    "Formal closing (1)"
-   ]
-  },
-  {
-   "q": "Complete with en/au/aux/à: (a) Je vais ___ Espagne. (b) Il habite ___ Maroc. [2]",
-   "model": "(a) en (b) au",
-   "points": [
-    "en Espagne (1)",
-    "au Maroc (1)"
-   ]
-  }
- ]
+  "id": "fr-r1-06",
+  "cards": [
+    {
+      "f": "un aller simple / un aller-retour / le quai",
+      "b": "single ticket / return ticket / platform."
+    },
+    {
+      "f": "se garer / se perdre / monter / descendre",
+      "b": "park / get lost / get on / get off."
+    },
+    {
+      "f": "The four compass points",
+      "b": "le nord, le sud, l'est, l'ouest (lower case, masculine)."
+    },
+    {
+      "f": "dans le nord de vs au nord de",
+      "b": "in the north of (inside) vs to the north of (outside)."
+    },
+    {
+      "f": "le fleuve vs la rivière",
+      "b": "fleuve flows into the sea; rivière flows into another river."
+    },
+    {
+      "f": "la grêle / le verglas / le tonnerre / l'éclair",
+      "b": "hail / black ice / thunder / lightning."
+    },
+    {
+      "f": "Il gèle / il fait frais / il y a du brouillard",
+      "b": "It's freezing / it's cool / it's foggy."
+    },
+    {
+      "f": "le clavier / l'écran tactile / le logiciel / le fichier",
+      "b": "keyboard / touch screen / software / file."
+    },
+    {
+      "f": "télécharger / sauvegarder / effacer / mettre en ligne",
+      "b": "download / save / delete / upload."
+    },
+    {
+      "f": "le rond-point / les feux / le passage pour piétons",
+      "b": "roundabout / traffic lights / pedestrian crossing."
+    },
+    {
+      "f": "réussir / rater (échouer à) / passer un examen",
+      "b": "pass / fail / sit an exam."
+    },
+    {
+      "f": "poser sa candidature / faire un stage / prendre sa retraite",
+      "b": "apply for a job / do a work placement / retire."
+    },
+    {
+      "f": "en / au / aux / à with places",
+      "b": "en + feminine country, au + masculine, aux + plural, à + city: en France, au Maroc, aux États-Unis, à Paris."
+    },
+    {
+      "f": "Nationalities and languages: capital letter?",
+      "b": "No: elle est espagnole, le français. Only people as nouns: les Français."
+    },
+    {
+      "f": "la mosquée / l'église / la synagogue / le pèlerinage",
+      "b": "mosque / church / synagogue / pilgrimage."
+    }
+  ],
+  "gaps": [
+    {
+      "s": "Je voudrais un ___ pour Lyon. (return ticket)",
+      "a": [
+        "aller-retour",
+        "aller retour"
+      ]
+    },
+    {
+      "s": "J'habite ___ le nord de l'Espagne.",
+      "a": [
+        "dans"
+      ]
+    },
+    {
+      "s": "Ma cousine habite ___ États-Unis.",
+      "a": [
+        "aux"
+      ]
+    },
+    {
+      "s": "Hier, il y avait du ___ sur la route : c'était dangereux. (black ice)",
+      "a": [
+        "verglas"
+      ]
+    },
+    {
+      "s": "N'oublie pas de ___ ton document avant d'éteindre l'ordinateur. (save)",
+      "a": [
+        "sauvegarder"
+      ]
+    },
+    {
+      "s": "Ma mère est ___ (nurse, f) à l'hôpital.",
+      "a": [
+        "infirmière",
+        "infirmiere"
+      ]
+    },
+    {
+      "s": "Mon frère a ___ son examen : il doit le repasser. (failed)",
+      "a": [
+        "raté",
+        "rate"
+      ]
+    },
+    {
+      "s": "Le 14 juillet, il y a un ___ d'artifice.",
+      "a": [
+        "feu"
+      ]
+    }
+  ],
+  "short": [
+    {
+      "q": "Fill in en, au, aux or à: (a) ___ Italie (b) ___ Japon (c) ___ Londres (d) ___ Pays-Bas. [2]",
+      "model": "(a) en (b) au (c) à (d) aux",
+      "points": [
+        "Two correct (1)",
+        "Four correct (1)"
+      ]
+    },
+    {
+      "q": "Describe today's weather in two sentences and tomorrow's in one (futur). [3]",
+      "model": "Aujourd'hui, il fait froid et il y a du brouillard. Ce matin, il a gelé. Demain, il pleuvra et il y aura du vent.",
+      "points": [
+        "Present weather expression (1)",
+        "Second correct expression (1)",
+        "Future weather (il pleuvra / il fera / il y aura) (1)"
+      ]
+    },
+    {
+      "q": "Give the nationality (f) and the language for: Allemagne, Chine, Maroc. [3]",
+      "model": "allemande – l'allemand; chinoise – le chinois; marocaine – l'arabe (et le français).",
+      "points": [
+        "allemande / allemand (1)",
+        "chinoise / chinois (1)",
+        "marocaine / arabe (1)"
+      ]
+    },
+    {
+      "q": "Explain the difference between passer un examen and réussir un examen, and give a sentence with each. [2]",
+      "model": "passer = sit; réussir = pass. Je passe mes examens en juin. J'espère réussir mon examen de maths.",
+      "points": [
+        "Correct meanings (1)",
+        "Two correct sentences (1)"
+      ]
+    },
+    {
+      "q": "Speaking (topic conversation 2): Comment utilises-tu la technologie au quotidien ? Answer in 3–4 sentences with an opinion. [4]",
+      "model": "J'utilise mon portable tous les jours pour envoyer des textos et regarder des vidéos. Au collège, on se sert de tablettes et d'un tableau interactif. Hier, j'ai téléchargé une appli pour apprendre le vocabulaire. À mon avis, c'est pratique, mais il faut faire attention à la sécurité en ligne et ne jamais partager son mot de passe.",
+      "points": [
+        "Two technology words in context (1)",
+        "Present tense habit (1)",
+        "Past example (1)",
+        "Opinion with reason (1)"
+      ]
+    }
+  ]
 }

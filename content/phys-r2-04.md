@@ -1,12 +1,12 @@
 # Physics: weak topics and equations
 
-> **Goal:** Be able to write every Physics equation in the 0654 syllabus from memory with its symbols and units (there is no equation sheet), and fix the three weakest Physics topics from your error log.
+> **Goal:** Be able to write every Physics equation your mock needs (0973 syllabus, sections P1–P4) from memory with its symbols and units (there is no equation sheet), and fix the three weakest Physics topics from your error log.
 
 ## Before you start
 
 - Your error log from all past-paper sessions, with the **three Physics topics** where you lost most marks across both Paper 4 attempts (and Papers 2 and 6 if you did them).
-- The Round 1 Physics pages for those topics (phys-r1-01 to phys-r1-12).
-- Blank paper, a timer, a scientific calculator. Optional: an unused 0654 Paper 2 or Paper 4 (current syllabus, 2025 onwards) to pull extra questions on your weak topics.
+- The Round 1 Physics pages for those topics (phys-r1-01 to phys-r1-11) and the **Physics formula sheet**.
+- Blank paper, a timer, a scientific calculator. Optional: an unused 0973 (or 0654) Paper 2 or Paper 4 from 2025 onwards to pull extra questions on your weak topics — skip nuclear and space physics questions, which are not in your mock.
 
 ## Exam format reminder
 
@@ -28,14 +28,14 @@
 - Rearrange before substituting; use the triangle method only if you are sure.
 - Convert to base units first: m, kg, s, A, m² for area, m³ for volume (kW h is the exception: kW × hours).
 - Check the answer is sensible (a car at 300 m/s? a person of mass 7 kg?) and has a unit.
-- Do not use equations that are not in 0654 (e.g. p = mv, c = ΔE ÷ mΔθ, pV = constant, n = 1 ÷ sin c, H₀ = v ÷ d): 0654 questions are written so you never need them.
+- Do not use equations that are not in 0973 (e.g. p = mv, c = ΔE ÷ mΔθ, pV = constant, n = 1 ÷ sin c): 0973 questions are written so you never need them.
 
 ## Checklist while marking
 
 - For every equation you missed: is it a **recall** problem (did not remember it) or a **use** problem (remembered it but rearranged or converted wrongly)? Recall → flashcards every day until the mock. Use → three quick calculations with it.
 - For each weak topic: after the practice questions, give yourself a confidence score 1–5 and record it. Revisit anything below 4 before 11 January.
 
-## Quick-fire revision — equation and units sheet (full 0654 Physics list)
+## Quick-fire revision — equation and units sheet (0973 Physics P1–P4: everything in your mock)
 
 *(S) = Supplement (Extended only). Everything else is Core and is also needed for the Extended papers.*
 
@@ -63,7 +63,7 @@
 
 ### P2 Thermal physics
 
-No equations in 0654 — only particle and energy-transfer explanations. Water melts at 0 °C and boils at 100 °C (standard atmospheric pressure).
+No equations in 0973 — only particle and energy-transfer explanations. Water melts at 0 °C and boils at 100 °C (standard atmospheric pressure).
 
 ### P3 Waves
 
@@ -93,23 +93,9 @@ No equations in 0654 — only particle and energy-transfer explanations. Water m
 | IpVp = IsVs (100% efficient transformer) (S) | Ip, Is currents (A) |
 | P = I²R (power loss in cables) (S) | W |
 
-### P5 Nuclear physics
-
-| Equation / rule | Notes |
-|---|---|
-| number of neutrons = A − Z | A nucleon number, Z proton number |
-| after n half-lives: remaining = original × (½)ⁿ | no background correction in 0654 calculations |
-| α-decay: A − 4, Z − 2; β-decay: A unchanged, Z + 1; γ: no change (S: decay equations) | top and bottom numbers balance |
-
-### P6 Space physics
-
-| Equation | Symbols and units |
-|---|---|
-| light travel time t = d ÷ c, with c = 3.0 × 10⁸ m/s | t (s), d (m) |
-| v = 2πr ÷ T (S) | v orbital speed (m/s), r orbital radius (m), T orbital period (s) |
-| 1 light-year = distance light travels in one year ≈ 9.5 × 10¹⁵ m | a distance, not a time |
+*Nuclear physics (P5) and space physics (P6) are in the full syllabus but not in your mock, so their equations are left out here.*
 
 ### Prefixes and conversions
 
 - All candidates: M (10⁶), k (10³), c (10⁻²), m (10⁻³). Extended also: G (10⁹), μ (10⁻⁶), n (10⁻⁹).
-- 1 m² = 10 000 cm²; 1 m³ = 1 000 000 cm³; 1 g/cm³ = 1000 kg/m³; 1 km/h = 1 ÷ 3.6 m/s; 1 year ≈ 3.15 × 10⁷ s.
+- 1 m² = 10 000 cm²; 1 m³ = 1 000 000 cm³; 1 g/cm³ = 1000 kg/m³; 1 km/h = 1 ÷ 3.6 m/s; 1 kW h = 3.6 × 10⁶ J.

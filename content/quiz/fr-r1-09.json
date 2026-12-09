@@ -1,50 +1,51 @@
 {
-  "id": "fr-r1-09",
-  "questions": [
-    {
-      "type": "mcq",
-      "q": "A bullet point says « Décrivez ce que vous avez fait le week-end dernier ». Which tense is needed?",
-      "options": [
-        "the present",
-        "the future",
-        "a past tense (passé composé / imparfait)",
-        "the conditional"
-      ],
-      "answer": 2,
-      "why": "Avez fait / le week-end dernier signal the past; wrong tense weakens communication."
-    },
-    {
-      "type": "mcq",
-      "q": "Which is the correct opening for a formal email to a hotel?",
-      "options": [
-        "Madame, Monsieur,",
-        "Salut Paul !",
-        "Coucou !",
-        "Grosses bises,"
-      ],
-      "answer": 0,
-      "why": "Formal emails open with Madame, Monsieur, and use vous."
-    },
-    {
-      "type": "mcq",
-      "q": "Which mistake costs the most marks in a 0520 writing task?",
-      "options": [
-        "Writing ten words over the guide",
-        "Missing out one of the bullet points",
-        "Using only simple connectives",
-        "Not using the subjunctive"
-      ],
-      "answer": 1,
-      "why": "Every bullet must be covered; missing one caps the communication mark."
-    },
-    {
-      "type": "short",
-      "q": "Correct the error: « Samedi, j'ai allé au cinéma avec ma sœur. »",
-      "model": "Samedi, je suis allé(e) au cinéma avec ma sœur.",
-      "points": [
-        "je suis (aller takes être)",
-        "allé(e) agreeing with the writer"
-      ]
-    }
-  ]
+ "id": "fr-r1-09",
+ "questions": [
+  {
+   "type": "mcq",
+   "q": "How many words should you write for Question 3 of Paper 4?",
+   "options": [
+    "About 60–80",
+    "About 80–90",
+    "About 130–140",
+    "About 150–180"
+   ],
+   "answer": 2,
+   "why": "Q2 is about 80–90 words; Q3 (email/letter or article/blog) is about 130–140 words."
+  },
+  {
+   "type": "mcq",
+   "q": "Question 3 is marked out of 28. How are the marks split?",
+   "options": [
+    "Communication 14 + Language 14",
+    "Task completion 10 + Range 10 + Accuracy 8",
+    "One overall grid out of 28",
+    "Content 20 + Accuracy 8"
+   ],
+   "answer": 1,
+   "why": "Three grids added together: task completion /10, range /10, accuracy /8."
+  },
+  {
+   "type": "mcq",
+   "q": "Q1 form: the gap is « Vêtement à apporter pour la pluie ». Which answer scores?",
+   "options": [
+    "un maillot de bain",
+    "un imperméable",
+    "Je vais apporter un imperméable parce qu'il pleut souvent beaucoup.",
+    "umbrella"
+   ],
+   "answer": 1,
+   "why": "One word or short phrase in French that fits the gap. A swimsuit does not fit; English never scores; a long sentence adds risk for no extra mark."
+  },
+  {
+   "type": "short",
+   "q": "Correct the three errors: « Samedi dernier, j'ai allé au marché avec ma sœur. Nous avons acheté des pommes vert. C'était très bon marché. Je ne mange jamais des bonbons. »",
+   "model": "je suis allé(e) · des pommes vertes · je ne mange jamais de bonbons",
+   "points": [
+    "aller takes être: je suis allé(e)",
+    "adjective agreement: vertes",
+    "de after a negative: jamais de bonbons"
+   ]
+  }
+ ]
 }

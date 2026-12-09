@@ -1,14 +1,16 @@
 # The marketing mix
 
-> **In the exam:** One of the most tested topics. Paper 1: "Define brand loyalty" [2], "Identify two extension strategies" [2], a price calculation such as cost-plus [2], "Explain two pricing methods the business could use" [6], "Which method of promotion should the business use? Justify your answer" [6]. Paper 2 nearly always has at least one marketing question, often 12 marks: "Consider these two promotion/distribution methods. Recommend which one…" or "Explain the most important element of the marketing mix for…".
+> **In the exam:** One of the most tested topics. Paper 1: "Define dynamic pricing" [2] (2027 specimen), "Outline two extension strategies" [4], "Explain one advantage and one disadvantage of using leaflets to advertise" [6] (2027 specimen), "Which pricing method should the business use? Justify your answer" [8]. Paper 2 nearly always has a 12-mark marketing question: "Consider these methods of advertising / sales promotion / distribution channels. Which should [the business] use? Justify your answer."
 
 ## What you need to know
 
-- **Product:** costs and benefits of developing new products; brand name, brand image and brand loyalty; role of packaging; the product life cycle (stages, and how stages affect marketing decisions); extension strategies.
-- **Price:** pricing methods — cost-plus, competitive, penetration, skimming, promotional (and dynamic pricing); benefits and limitations; the significance of price elasticity (price-elastic and price-inelastic demand) for pricing decisions.
-- **Place:** distribution channels (direct; via retailer; via wholesaler and retailer; via agent); choosing a channel; e-commerce and its benefits and limitations to businesses and consumers.
-- **Promotion:** aims of promotion; types — advertising (media), sales promotion; choosing a method; the marketing budget; use of technology (social media, websites, targeted online advertising).
-- Recommending and justifying a marketing strategy; the four Ps working together for a target market.
+- **Product (3.3.1):** importance of brand image; role of packaging; advantages and disadvantages of developing new products; the product life cycle — **introduction, growth, maturity, decline** — and interpreting a PLC diagram; extension strategies (new markets, new uses, adapting the product or packaging, increased advertising/sales promotion), their advantages and disadvantages, and recommending one.
+- **Price (3.3.2):** cost-plus, competitive, penetration, skimming and dynamic pricing — advantages, disadvantages and recommending one.
+- **Place (3.3.3):** distribution channels — direct to customers, through retailers, wholesalers, agents — advantages, disadvantages and recommending one.
+- **Promotion (3.3.4):** reasons for promotion; sales promotion methods (vouchers, reward schemes, competitions, special offers/discounts); advertising methods (social media, direct/targeted emails, leaflets, billboards); recommending a method of each.
+- **Ecommerce (3.3.5):** examples; advantages and disadvantages for businesses and for customers.
+- **Marketing strategy (3.3.6):** importance of each element of the mix; recommending a marketing mix. **Entering new markets in other countries (3.3.7).**
+- **Legal controls related to marketing (3.4.1):** protecting customers from misleading promotion and faulty goods; effects on marketing.
 
 ## Notes
 
@@ -27,21 +29,54 @@ The **marketing mix** is the four elements of **product, price, place and promot
 | Keeps up with competitors and technology | Production may need new machinery and training |
 | Can charge higher prices for innovative products | Takes time; competitors may copy |
 
-**Branding:** a **brand** is a name, symbol or design that distinguishes a product from competitors. **Brand image** is the image or identity given to a product, giving it a personality different from its competitors' brands. **Brand loyalty** is when consumers keep buying the same brand again and again instead of choosing a competitor's. A strong brand allows higher prices and makes new products easier to launch.
+**Branding:** a **brand** is a name, symbol or design that distinguishes a product from competitors. **Brand image** is the image or identity given to a product, giving it a personality different from its competitors' brands. **Brand loyalty** is when consumers keep buying the same brand again and again instead of choosing a competitor's.
+
+**Why brand image is important:** customers recognise and trust the product; the business can charge higher prices; it creates brand loyalty (repeat sales); new products launched under the brand sell more easily.
 
 **Packaging:** protects the product, provides information (ingredients, instructions, legal information), makes it easy to use and transport, and helps promotion/brand image (eye-catching design). Downside: cost and environmental concerns (waste).
 
-**Product life cycle** — stages a product goes through from introduction to withdrawal:
+**Product life cycle** — the stages a product goes through. The Cambridge syllabus uses **four stages: introduction, growth, maturity, decline**.
+
+<svg viewBox="0 0 600 305" role="img" aria-label="Product life cycle graph. Sales are on the vertical axis and time on the horizontal axis. The sales curve rises slowly in the introduction stage, quickly in growth, levels off at its highest in maturity, then falls in decline. A dashed line after maturity shows how an extension strategy can raise sales again." style="max-width:100%;height:auto">
+<line x1="60" y1="270" x2="570" y2="270" stroke="currentColor" stroke-width="2"/>
+<line x1="60" y1="270" x2="60" y2="20" stroke="currentColor" stroke-width="2"/>
+<polygon points="578,270 564,264 564,276" fill="currentColor"/>
+<polygon points="60,12 54,26 66,26" fill="currentColor"/>
+<text x="560" y="295" text-anchor="end" font-size="13" fill="currentColor">Time</text>
+<text x="26" y="150" text-anchor="middle" font-size="13" fill="currentColor" transform="rotate(-90 26 150)">Sales</text>
+<path d="M60 266 C110 262 130 250 150 235 C190 200 220 120 270 90 C310 70 350 66 380 72 C420 82 450 130 480 180 C500 210 520 235 545 250" fill="none" stroke="currentColor" stroke-width="2.5"/>
+<path d="M380 72 C410 66 430 52 470 48 C500 46 520 50 545 60" fill="none" stroke="#2a7ab0" stroke-width="2" stroke-dasharray="6 4"/>
+<line x1="150" y1="270" x2="150" y2="40" stroke="currentColor" stroke-width="1" stroke-dasharray="3 4"/>
+<line x1="270" y1="270" x2="270" y2="40" stroke="currentColor" stroke-width="1" stroke-dasharray="3 4"/>
+<line x1="400" y1="270" x2="400" y2="40" stroke="currentColor" stroke-width="1" stroke-dasharray="3 4"/>
+<text x="105" y="290" text-anchor="middle" font-size="12" fill="currentColor">Introduction</text>
+<text x="210" y="290" text-anchor="middle" font-size="12" fill="currentColor">Growth</text>
+<text x="335" y="290" text-anchor="middle" font-size="12" fill="currentColor">Maturity</text>
+<text x="485" y="290" text-anchor="middle" font-size="12" fill="currentColor">Decline</text>
+<text x="420" y="36" font-size="12" fill="#2a7ab0">extension strategy</text>
+</svg>
+
+*The four syllabus stages of the product life cycle. An extension strategy used near the end of maturity (dashed line) can stop sales falling into decline.*
 
 | Stage | Sales | Profit | Typical marketing decisions |
 |---|---|---|---|
 | Introduction | Low, growing slowly | Usually a loss (high development and promotion costs) | Informative advertising; skimming or penetration price; limited distribution |
 | Growth | Rising quickly | Profit starts | Increase distribution; persuasive advertising to build brand loyalty |
-| Maturity | Highest, growing slowly | Highest | Competitive pricing; promotion to defend market share |
-| Saturation | Stop growing — many competitors | Falling | Price cuts; consider extension strategies |
-| Decline | Falling | Falling | Reduce promotion, cut price, withdraw product, or extend life |
+| Maturity | Highest, then stop growing as competitors enter the market | Highest, then starts to fall as prices are cut | Competitive pricing; promotion to defend market share; plan an extension strategy |
+| Decline | Falling | Falling | Reduce promotion, cut price, withdraw the product — or extend its life |
 
-**Extension strategies** (used at saturation/maturity): find new markets (e.g. export), find new uses, redesign or improve the product, new packaging, target a different segment, increase advertising / sales promotions.
+**Interpreting a PLC diagram:** read the stage from the shape of the sales line (slow rise / steep rise / flat at the top / falling); a product whose sales have stopped rising is in maturity and needs an extension strategy *before* it moves into decline.
+
+**Extension strategies** (syllabus list) — used in late maturity:
+
+| Strategy | Example | Advantage | Disadvantage |
+|---|---|---|---|
+| New markets | Sell in another country or to a new segment (e.g. older customers) | Sales rise without developing a new product | Research and distribution costs; the new market may have different tastes |
+| New uses for the product | Baking soda sold as a cleaning product | Cheap; same product | Not possible for every product |
+| Adapting the product or packaging | New flavour, new colours, smaller pack, eco-packaging | Gives a reason to buy again; refreshes the brand | Redesign costs; customers may prefer the original |
+| Increased advertising / sales promotion | Advertising campaign, special offers | Quick to do; reminds customers | Costly; effect may be short-term; discounts reduce profit per unit |
+
+**Recommending an extension strategy:** match it to the reason sales have stopped growing (e.g. home market full → new markets; product looks old-fashioned → adapt the product/packaging) and to the money the business has.
 
 ### Price
 
@@ -51,28 +86,24 @@ The **marketing mix** is the four elements of **product, price, place and promot
 | Competitive | Price at or near competitors' prices | Similar products, many competitors | Must keep costs low to make profit |
 | Penetration | Low price at launch to gain market share, then raise | Mass market, new entrant, price-sensitive buyers | Low profit at first; customers may leave when price rises |
 | Price skimming | High price at launch for a new or unique product, lowered later | Innovative, high-tech products; strong brand | Attracts competitors; some customers wait for lower price |
-| Promotional | Low price for a short time (e.g. "buy one get one free") | Clear old stock; boost sales of a declining product | Lower revenue per unit; may damage brand image |
-| Dynamic | Price changes with demand, often online (e.g. flights, hotels) | Perishable capacity, online sales | Customers may feel unfairly treated |
+| Dynamic | Flexible prices that change with current market demand, often online (e.g. flights, hotels, taxi apps) | Online sales; services with limited capacity; busy and quiet times | Customers may feel unfairly treated; needs software and constant monitoring |
 
 **Cost-plus example:** unit cost €8, mark-up 25%. Price = €8 + (25% × €8) = €8 + €2 = €10.
 
-**Price elasticity of demand (PED)** — how responsive the quantity demanded is to a change in price.
-- **Price-elastic demand:** quantity demanded changes by a greater percentage than the price. Many substitutes, non-essential. A price **cut** increases revenue; a price rise reduces revenue.
-- **Price-inelastic demand:** quantity demanded changes by a smaller percentage than the price. Few substitutes, necessity, strong brand loyalty. A price **rise** increases revenue.
-- Use: deciding whether to raise or cut price. Branding aims to make demand more price-inelastic.
+**Recommending a pricing method:** a new, unique product with a strong brand → skimming; entering a market with many competitors and price-sensitive customers → penetration; similar products → competitive; demand that changes by time or day → dynamic. Always check the price covers the cost per unit in the long run.
 
 ### Place (distribution)
 
-| Channel | Route | Suits |
-|---|---|---|
-| Direct | Producer → consumer | Online sellers, farm shops, services; producer keeps full profit and control |
-| One intermediary | Producer → retailer → consumer | Large retailers buying in bulk (supermarkets, car dealers) |
-| Two intermediaries | Producer → wholesaler → retailer → consumer | Many small shops spread out (e.g. snacks, newspapers) |
-| Agent | Producer → agent → (retailer) → consumer | Selling in foreign markets the producer does not know |
+| Channel | Route | Advantages | Disadvantages |
+|---|---|---|---|
+| Direct to customers | Producer → customer (online, own shop, farm shop) | Producer keeps all the profit; full control of price and image; direct contact with customers | Producer pays for delivery, shops or website; reaches fewer customers |
+| Through retailers | Producer → retailer → customer | Retailer displays and promotes the product; reaches many customers; large retailers buy in bulk | Retailer takes part of the profit; less control over price and display |
+| Through wholesalers | Producer → wholesaler → retailer → customer | Wholesaler buys in bulk and stores goods; reaches many small shops spread over a wide area | Two intermediaries take a profit → higher price or lower margin; slower; less control |
+| Agents | Producer → agent → (retailer) → customer | Agent knows a market the producer does not (e.g. abroad); paid by commission only on sales | Agent's commission; producer depends on the agent's effort and honesty |
 
 Choosing a channel depends on: type of product (perishable, technical, expensive?), how often bought, where customers are, cost, the image wanted, and how much control the producer wants.
 
-**E-commerce (selling online):**
+**Ecommerce** — buying and selling online. Examples: **online shopping**, **mobile phone / internet banking**, **online ticketing** (flights, concerts).
 - Business benefits: reach global market, lower costs (no shop), open 24/7, data on customers.
 - Business limitations: delivery costs and returns; strong online competition; website and security costs; customers cannot touch products.
 - Consumer benefits: convenience, easy price comparison, wider choice. Limitations: cannot try before buying, delivery delays, security/fraud risk, need internet access.
@@ -81,31 +112,50 @@ Choosing a channel depends on: type of product (perishable, technical, expensive
 
 **Aims:** inform customers about a new product; persuade them to buy; create or develop brand image; remind customers; increase sales and market share.
 
-**Advertising** — paid-for communication using media:
+**Methods of advertising** (syllabus examples):
 
-| Media | Advantages | Disadvantages |
+| Method | Advantages | Disadvantages |
 |---|---|---|
-| Television | Huge audience; sound and movement | Very expensive; message short |
-| Radio | Cheaper; local targeting | No visuals |
-| Newspapers / magazines | Can target readers (specialist magazines); detail | Black-and-white / static; short life (newspapers) |
-| Posters / billboards | Seen repeatedly by many | Quick glance only; can be damaged |
-| Cinema | Targets age groups; strong impact | Limited audience |
-| Social media / internet | Cheap per viewer; targeted by age, interests; measurable; interactive | Easy to ignore/skip; negative comments spread quickly |
+| Social media | Cheap per viewer; targeted by age, location, interests; measurable; two-way (comments, shares) | Easy to scroll past; negative comments spread quickly; must be updated often |
+| Direct / targeted emails | Very cheap; personalised to each customer using their data; links straight to the website | Often treated as spam and deleted; needs customers' permission and data |
+| Leaflets | Detailed information; delivered to every home in the local area; can use colour and images; can be kept | Often thrown away (litter); design and printing take time; may not reach the target market |
+| Billboards | Seen repeatedly by many people in a busy place; strong visual impact | Quick glance only — little information; expensive in good locations; not targeted |
 
 - **Informative advertising:** gives information (e.g. new product details).
 - **Persuasive advertising:** tries to convince consumers to buy (brand image).
 
-**Sales promotion:** incentives to encourage short-term sales — price reductions, gifts, buy-one-get-one-free, coupons, competitions, point-of-sale displays, free samples, loyalty schemes, after-sales service.
+**Methods of sales promotion** — short-term incentives to buy:
 
-**Marketing budget:** the amount of money a business plans to spend on marketing over a period. Choose the promotion method that reaches the **target market** within the budget: e.g. a small café → social media and leaflets, not TV.
+| Method | Example | Advantage | Disadvantage |
+|---|---|---|---|
+| Vouchers | "€5 off your next visit" | Encourage a first purchase or a return visit | Reduce revenue per sale |
+| Reward (loyalty) schemes | Points card, tenth coffee free | Build loyalty and repeat purchases; give customer data | Cost of rewards; customers may join many schemes |
+| Competitions | Win a holiday with every pack | Create excitement and publicity | Prize cost; only short-term effect |
+| Special offers / discounts | Buy one get one free; 20% off | Quick increase in sales; clear old stock | Lower profit margin; may cheapen the brand image |
 
-**Technology in marketing:** websites, social media (targeted adverts, influencers, viral marketing), online sales, email marketing. Benefits: low cost, targeted, measurable, two-way. Limitations: negative reviews spread fast, need to keep content up to date, information overload.
+**Recommending a method:** who is the target market, where do they look, how much can the business afford, and does the method fit the brand image (e.g. a small local café → leaflets and social media; a luxury brand → avoid heavy discounts).
 
 ### Marketing strategy
 
-A **marketing strategy** is a plan to combine the four Ps to achieve a marketing objective for a target market. To justify a strategy: identify the objective (e.g. increase market share by 10%), the target market, then choose consistent Ps. Legal controls protect consumers (no misleading adverts, products must be safe and as described).
+A **marketing strategy** is a plan to combine the four Ps to achieve a marketing objective for a target market. To justify a strategy: identify the objective (e.g. increase market share by 10%), the target market, then choose consistent Ps. **Importance of each element:** for a luxury product, product quality and brand image matter most; for a standard product in a competitive market, price matters most; for a new business, promotion (making people aware) matters most; for convenience goods, place (being available everywhere) matters most.
 
-Entering foreign markets: growth opportunities when the home market is saturated; problems include lack of knowledge of the market, cultural and language differences, import tariffs and quotas, exchange-rate changes. Solutions include joint ventures, licensing, using local agents, franchising.
+### Entering new markets in other countries
+
+| Advantages | Disadvantages |
+|---|---|
+| Increase sales when the home market is full (late maturity) | **Cultural differences** — tastes, language, customs; products and adverts may need changing |
+| **Spread risk** — a fall in demand at home is balanced by sales abroad | **Lack of knowledge** of local customers, competitors and distribution |
+| Economies of scale from larger output | **Legal requirements** — different product, labelling and advertising laws |
+
+Ways to reduce the problems: use local agents, form a joint venture with a local business, franchise.
+
+### Legal controls related to marketing
+
+The purpose of marketing laws is to **protect customers** from:
+- **Misleading promotion** — false claims in adverts or on packaging (e.g. "100% natural" when it is not; a "sale" price that was never really higher).
+- **Faulty goods** — products must be safe, of satisfactory quality and as described; customers have the right to a repair, replacement or refund.
+
+**Effects on marketing:** adverts and packaging must be checked (extra time and legal costs); products may need testing and redesign to meet safety standards; faulty products must be replaced or recalled (costs, damage to brand image); fines and bad publicity if the law is broken. But honest marketing builds customer trust.
 
 ## Key terms and definitions
 
@@ -120,10 +170,9 @@ Entering foreign markets: growth opportunities when the home market is saturated
 | Penetration pricing | Setting a price lower than competitors' prices in order to enter a new market |
 | Price skimming | Setting a high price for a new product when it is first launched |
 | Competitive pricing | Setting a price similar to that of competitors' products |
-| Price-elastic demand | When consumers are sensitive to price changes, so the % change in quantity demanded is greater than the % change in price |
-| Price-inelastic demand | When consumers are not very sensitive to price changes, so the % change in quantity demanded is less than the % change in price |
+| Dynamic pricing | Setting flexible prices for products based on current market demand |
 | Channel of distribution | The means by which a product passes from the place of production to the customer |
-| Marketing budget | A financial plan for the marketing of a product for a specified period of time |
+| Ecommerce | Buying and selling goods and services online |
 | Sales promotion | Incentives such as special offers or special deals directed at consumers to encourage short-term sales |
 
 ## Worked examples
@@ -139,19 +188,18 @@ Entering foreign markets: growth opportunities when the home market is saturated
 - Redesign / new features (K): add new colours or a stronger bass mode to the Ondina 2 (App), giving existing customers a reason to buy again and moving sales back into growth (An).
 - New market (K): sell the Ondina 2 in export markets or to a new segment such as schools or gyms (App), so sales rise without the high cost of developing a completely new product (An).
 
-**Q3. Should Ondina use price skimming or penetration pricing for the Ondina X? Justify your answer. [6]**
+**Q3. Should Ondina use price skimming or penetration pricing for the Ondina X? Justify your answer. [8]** *(2 K + 2 App + 2 An + 2 Ev)*
 
-- Skimming: high launch price (K). The new long-life battery is unique (App), so early adopters who want the latest technology will pay more; demand is likely price-inelastic; it recovers development costs quickly and supports a premium brand image (An). Risk: high profits attract competitors who will copy the battery.
+- Skimming: high launch price (K). The new long-life battery is unique (App), so early adopters who want the latest technology will pay more even at a high price; it recovers development costs quickly and supports a premium brand image (An). Risk: high profits attract competitors who will copy the battery.
 - Penetration: low launch price (K) to gain market share fast and build brand loyalty (An), but it would earn a low profit margin and could damage Ondina's premium image (App/An).
 - **Decision (Ev):** Price skimming, because the product has a unique feature and Ondina is a premium brand, so customers are less sensitive to price at launch. Ondina should plan to lower the price once competitors launch similar batteries, to keep sales in the growth stage.
 
 ## Common mistakes
 
-- Confusing **promotional pricing** (a pricing method) with **promotion** (the P) or sales promotion.
+- Adding a "saturation" stage: the Cambridge syllabus uses **four** stages — introduction, growth, maturity, decline.
 - Describing the product life cycle stages without linking them to a **decision** (price, promotion, extension).
 - Wrong cost-plus calculation: the mark-up is a percentage **of cost**, then added to cost.
-- Saying "price-inelastic means demand doesn't change" — it changes, but by a smaller percentage.
-- Recommending TV advertising for a small business with a tiny marketing budget.
+- Recommending expensive advertising (billboards in a capital city) for a small business with little money — choose methods that fit the target market and budget.
 - Treating the four Ps separately; strong answers show how they **fit together** for the target market.
 
 ## Practice questions
@@ -161,8 +209,8 @@ Entering foreign markets: growth opportunities when the home market is saturated
 3. A bakery's cost per cake is €2.40 and it adds a mark-up of 75%. Calculate the selling price. [2]
 4. Outline two benefits of e-commerce to consumers. [4]
 5. Explain two reasons why a business might use a wholesaler rather than sell directly to retailers. [6]
-6. A new independent gym in a small town has a marketing budget of €2,000. Should it use social media advertising or sales promotion (e.g. a free first month)? Justify your answer. [6]
-7. A business raises the price of a product with price-elastic demand. State what will happen to its sales revenue and explain why. [3]
+6. A new independent gym in a small town has €2,000 to spend on promotion. Should it use social media advertising or sales promotion (e.g. a free first month)? Justify your answer. [8]
+7. Identify two ways legal controls protect customers in marketing. [2]
 
 <details><summary>Answers</summary>
 
@@ -172,13 +220,13 @@ Entering foreign markets: growth opportunities when the home market is saturated
 4. Convenience — shop at any time from home (2); easy to compare prices and wider choice (2). Accept delivery to the door.
 5. e.g. Wholesaler buys in bulk (K), so a producer of crisps has fewer, larger deliveries (App), cutting transport and administration costs (An). Wholesaler reaches many small shops spread over a wide area (K), so the product is available in many places (App), increasing sales (An). Also: wholesaler stores the goods, reducing storage costs.
 6. Social media: cheap, targeted to local people by age/interests, measurable; but easy to ignore and must be kept up to date. Free first month: strong incentive to try, people experience the gym, can turn into loyal paying members; but lost revenue and some leave after the free month. Justified decision, e.g. "Use both but with most of the budget on a short free trial promoted through social media, because a new gym's main problem is getting people through the door; social media is the cheapest way to tell local people about the offer."
-7. Revenue falls (1); the % fall in quantity demanded is greater than the % rise in price (1), because customers switch to substitutes / are price-sensitive (1).
+7. Protect customers from misleading promotion / false claims in adverts (1); protect customers from faulty or unsafe goods — right to repair, replacement or refund (1).
 
 </details>
 
 ## Plan for this hour
 
 - 10 min — read Notes; sketch the product life cycle with stages and a decision for each.
-- 15 min — flashcards: six pricing methods (when suitable + limitation); key terms.
+- 15 min — flashcards: five pricing methods (when suitable + limitation); four advertising and four sales-promotion methods; key terms.
 - 25 min — practice questions 1–7 timed, then mark.
 - 10 min — for one product you know, write a consistent 4P mix for a stated target market; update error log.

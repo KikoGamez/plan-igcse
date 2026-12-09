@@ -1,10 +1,10 @@
 # Directed writing: timed practice
 
-> **In the exam:** Paper 2, Section A: one compulsory directed writing task worth 40 marks (15 Reading + 25 Writing), 250–350 words, about 1 hour including reading. Today you write one full answer under exam conditions.
+> **In the exam:** Paper 2, Section A. In the past papers used for the mock it is one compulsory directed writing task worth 40 marks (15 Reading + 25 Writing), about 250–350 words, about 1 hour including reading. Today you write one full answer under exam conditions and mark it with the level bands. (From June 2027 the task becomes Question 1(b) [35 = 10 + 25], after a 5-mark Question 1(a): allow 10 minutes for 1(a) and take them from reading time.)
 
 ## What you need to know
 
-- R2, R3, R5: identify, evaluate and use ideas and opinions from both texts, including implicit attitudes
+- R1, R2, R3, R5: identify, evaluate and use ideas and opinions from the text(s), including implicit attitudes
 - W1–W5: clear viewpoint, deliberate structure, varied language, appropriate register, accuracy
 - Address **both** bullet points: evaluate the texts **and** give your own view
 
@@ -21,7 +21,7 @@
 
 ### Task to use
 
-- **Best:** Section A of a Cambridge 0500 Paper 2 you have not done (recent May/June or Oct/Nov series), with its mark scheme.
+- **Best:** Section A of a Cambridge 0500 Paper 2 you have not done – papers 0500/21, 22 or 23 from a recent May/June or Oct/Nov series (0990 uses the same papers), with its mark scheme.
 - **Otherwise:** the original task below.
 
 ### Self-check before you finish
@@ -31,6 +31,23 @@
 - Did I use ideas from **both** texts, in my own words?
 - Does my conclusion make a clear judgement or recommendation?
 - Is the tone right for the audience all the way through?
+
+### Mark yourself with the level bands
+
+**Writing /25** (in plain words)
+
+| Level | Marks | Style (W1) | Structure (W2) | Vocabulary (W3) | Register (W4) | Accuracy (W5) |
+|---|---|---|---|---|---|---|
+| 6 | 22–25 | highly effective, conveys subtle meaning | carefully structured for the reader | precise, well-chosen | highly effective for audience and purpose | almost always accurate |
+| 5 | 18–21 | effective | secure, helps the reader | wide, some precision | effective | mostly accurate, occasional slips |
+| 4 | 14–17 | sometimes effective | generally well sequenced | adequate range | sometimes effective | generally accurate, some errors |
+| 3 | 10–13 | inconsistent, sometimes awkward | follows the order of the original text | simple or borrowed from the text | some awareness | frequent errors |
+| 2 | 6–9 | limited | not well sequenced | limited or copied | limited awareness | persistent errors |
+| 1 | 1–5 | unclear | poor sequencing | very limited or copying | very limited | errors block meaning |
+
+**Reading /15:** 13–15 successful evaluation of explicit and implicit ideas, blended into a developed argument · 10–12 some successful evaluation, thorough · 7–9 begins to evaluate mostly explicit ideas · 5–6 picks out and comments on explicit ideas · 3–4 identifies some ideas · 1–2 minimal link to the texts.
+
+Choose the level that fits **best overall**, then go up or down inside it. Note that structure which only follows the order of the texts sits at level 3 for writing – one more reason to organise by theme.
 
 ## Worked examples
 
@@ -80,7 +97,7 @@
 > Nobody asked us. Many of us use our phones for timetables, homework apps and dictionaries. Some students have parents who work abroad and message during the day. Yes, some people overuse their phones – but punishing everyone for a few people's habits is lazy. Teach us to manage technology, because the adult world won't lock it away for us.
 
 1. Write a letter to your Head of Year giving your views on the phone ban. Evaluate the ideas in both texts and give your own views. Write 250–350 words. [40]
-2. After writing, mark yourself: reading /15, writing /25, using the self-check list. [—]
+2. After writing, mark yourself: reading /15, writing /25, using the self-check list and the level bands. [—]
 
 <details><summary>Answers</summary>
 

@@ -1,0 +1,168 @@
+{
+ "id": "stats-r1-11",
+ "cards": [
+  {
+   "f": "Four conditions for a binomial distribution",
+   "b": "Fixed number of trials n; two outcomes (success/failure); constant probability p; independent trials."
+  },
+  {
+   "f": "Notation B(n, p)",
+   "b": "X ~ B(n, p): X = number of successes in n trials with probability of success p."
+  },
+  {
+   "f": "Binomial probability formula",
+   "b": "P(X = r) = ⁿCᵣ × pʳ × (1 − p)ⁿ⁻ʳ. Not on the formulae sheet."
+  },
+  {
+   "f": "What does ⁿCᵣ count?",
+   "b": "The number of different orders in which r successes can occur in n trials. Use the nCr key or Pascal's triangle."
+  },
+  {
+   "f": "Pascal's triangle row for n = 4",
+   "b": "1 4 6 4 1"
+  },
+  {
+   "f": "Pascal's triangle row for n = 5",
+   "b": "1 5 10 10 5 1"
+  },
+  {
+   "f": "P(at least one success)",
+   "b": "1 − P(X = 0) = 1 − (1 − p)ⁿ"
+  },
+  {
+   "f": "Mean of a binomial distribution",
+   "b": "np, e.g. B(20, 0.25) has mean 5."
+  },
+  {
+   "f": "'At most 2' and 'more than 2'",
+   "b": "At most 2: X ≤ 2 = P(0) + P(1) + P(2). More than 2: X ≥ 3."
+  },
+  {
+   "f": "Shape of B(n, p)",
+   "b": "p = 0.5 symmetrical; p < 0.5 positive skew; p > 0.5 negative skew."
+  },
+  {
+   "f": "Expected frequency from a binomial model",
+   "b": "Number of repetitions × P(X = r)."
+  },
+  {
+   "f": "Observed very different from expected",
+   "b": "The model may not fit, or there is bias (e.g. coin not fair, trials not independent). Say which values differ."
+  },
+  {
+   "f": "Why is 'cards without replacement' not binomial?",
+   "b": "The probability changes after each card, so the trials are not independent."
+  },
+  {
+   "f": "Why is 'throws until the first six' not binomial?",
+   "b": "The number of trials is not fixed."
+  },
+  {
+   "f": "Largest n used in exam binomial questions",
+   "b": "n is never larger than 10."
+  }
+ ],
+ "gaps": [
+  {
+   "s": "The mean of B(n, p) is ___ .",
+   "a": [
+    "np",
+    "n×p",
+    "n x p"
+   ]
+  },
+  {
+   "s": "In a binomial distribution the trials must be ___ of each other.",
+   "a": [
+    "independent"
+   ]
+  },
+  {
+   "s": "X ~ B(5, 0.2). P(X = 0) = 0.8 to the power ___ .",
+   "a": [
+    "5",
+    "five"
+   ]
+  },
+  {
+   "s": "⁴C₂ = ___ .",
+   "a": [
+    "6",
+    "six"
+   ]
+  },
+  {
+   "s": "X ~ B(8, 0.25). The mean of X is ___ .",
+   "a": [
+    "2",
+    "two"
+   ]
+  },
+  {
+   "s": "P(X ≥ 1) = 1 − P(X = ___ ).",
+   "a": [
+    "0",
+    "zero"
+   ]
+  },
+  {
+   "s": "If p = 0.5, the binomial distribution is ___ .",
+   "a": [
+    "symmetrical",
+    "symmetric"
+   ]
+  },
+  {
+   "s": "Expected frequency = number of repetitions × ___ .",
+   "a": [
+    "probability",
+    "P(X = r)",
+    "the probability"
+   ]
+  }
+ ],
+ "short": [
+  {
+   "q": "X ~ B(5, 0.4). Find P(X = 3). [2]",
+   "model": "⁵C₃ × 0.4³ × 0.6² = 10 × 0.064 × 0.36 = 0.2304",
+   "points": [
+    "10 × 0.4³ × 0.6²",
+    "0.230"
+   ]
+  },
+  {
+   "q": "A fair coin is thrown 6 times. Find the probability of exactly 4 heads. [2]",
+   "model": "⁶C₄ × 0.5⁴ × 0.5² = 15 × 0.015625 = 0.234",
+   "points": [
+    "15 × 0.5⁶",
+    "0.234"
+   ]
+  },
+  {
+   "q": "5% of eggs in a large batch are cracked. A box of 6 eggs is chosen at random. Find the probability that it contains no more than one cracked egg. [3]",
+   "model": "P(0) = 0.95⁶ = 0.7351; P(1) = 6 × 0.05 × 0.95⁵ = 0.2321; total = 0.967",
+   "points": [
+    "0.95⁶",
+    "6 × 0.05 × 0.95⁵",
+    "0.967"
+   ]
+  },
+  {
+   "q": "State two reasons why the number of students who are absent from a class of 30 on one day might not follow a binomial distribution. [2]",
+   "model": "Absences are not independent (e.g. illness spreads, friends miss school together), and the probability of being absent is not the same for every student.",
+   "points": [
+    "not independent",
+    "probability not constant"
+   ]
+  },
+  {
+   "q": "A dice is rolled 3 times, 216 sets. Observed numbers of sixes 0, 1, 2, 3: 100, 80, 30, 6. Find the expected frequencies for a fair dice and comment. [4]",
+   "model": "P = 125/216, 75/216, 15/216, 1/216, so expected 125, 75, 15, 1. Far fewer 0s and more 2s and 3s than expected, so the dice seems biased towards six.",
+   "points": [
+    "probabilities from B(3, 1/6)",
+    "expected 125, 75, 15, 1",
+    "comment: more sixes than expected → biased"
+   ]
+  }
+ ]
+}

@@ -60,6 +60,10 @@
   {
    "f": "'Melted and recast' questions",
    "b": "The volume stays the same: set volume 1 = volume 2 and solve."
+  },
+  {
+   "f": "Mensuration formulae given on the formula list",
+   "b": "Triangle ½bh, circle πr² and 2πr, curved SA of cylinder 2πrh and cone πrl, sphere 4πr², volumes of prism, pyramid, cylinder, cone and sphere. NOT given: arc, sector, trapezium, parallelogram."
   }
  ],
  "gaps": [

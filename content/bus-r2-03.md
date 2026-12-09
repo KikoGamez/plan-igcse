@@ -1,64 +1,49 @@
-# Past paper · Paper 2 case study (1/2)
+# Specimen paper · Paper 2 case study (1/2)
 
-> **Goal:** Sit a full Paper 2 case study in 1 h 30 under exam conditions, practising fast reading of the insert and full-length, justified 12-mark answers.
+> **Goal:** Sit the new-format Paper 2 case study in exam conditions, practising fast reading of the insert and full-length, justified 12-mark answers. Only Units 1–4 and sources of finance are on the mock.
 
 ## Before you start
 
-- **Paper:** a Cambridge IGCSE Business Studies 0450 **Paper 2** (variant 21, 22 or 23) **and its insert** (the case study booklet), from the most recent series available — e.g. May/June or October/November 2024 or 2025 — that you have **not** done. Papers from 2023 onwards follow the current syllabus format.
-- **Mark scheme** for the same variant — keep it closed until session 2/2.
-- Timer set for 1 h 30; calculator (allowed); highlighters or two pen colours for annotating the insert; ruler; black pen.
-- No notes, no phone.
+- **Paper:** the **2027 Specimen Paper 2 (0264/02 or 0774/02)** and its **insert** (the case study about TT, a business selling luxury ice cream and desserts in cafés).
+- **Skip the parts outside the mock list:** Question 3(b) (financial position from a statement of financial position — Unit 5.4/5.5) and Question 4(b) (changes in taxes — Unit 6). That is 24 marks, so answer **56 marks in about 65 minutes**.
+- **Replace them** (recommended): use the 25 spare minutes for one 12-mark question written by you on the same case, e.g. *"Consider three methods of advertising TT could use for its new cafe: social media, leaflets, billboards. Which method should TT use? Justify your answer. [12]"*
+- Mark scheme closed until session 2/2. Timer, calculator, pen, highlighter.
 
 ## Exam format reminder
 
-- **Duration:** 1 hour 30 minutes. **Marks:** 80. **Weighting:** 50% of the IGCSE.
-- **One case study** about a single business, given in a separate insert with several **appendices** (e.g. financial data, survey results, options, an organisation chart, a cash-flow forecast, a location map).
-- **Four compulsory questions, 20 marks each**, each usually split into:
-  - (a) about **8 marks** — typically "Explain…" (several applied and developed points);
-  - (b) about **12 marks** — typically "Consider… Recommend / Do you think… Justify your answer", requiring evaluation.
-- Always follow the marks in brackets on your paper.
-- **Timing:** ~10 min reading + ~20 min per question (≈ 8 min for the 8-mark part, ≈ 12–14 min for the 12-mark part).
+- **Duration:** 1 h 30. **Marks:** 80. **Weighting:** 50%.
+- **Four compulsory questions of 20 marks**, all based on the case study, which has appendices (tables, graphs, newspaper extracts, adverts).
+- Each question: **(a) 8 marks** — always applied to the case (e.g. "Explain two advantages and two disadvantages of TT being a private limited company", "Explain two benefits of TT providing employment contracts"); **(b) 12 marks** — "Consider… Which should TT use? Justify your answer", marked in levels 1–4 / 5–8 / 9–12.
+- Calculations can appear inside a question (e.g. 3(a): average cost and variable cost per dessert).
 
 ## How to do it
 
 | Time | What to do |
 |---|---|
-| 0:00–0:03 | Read all the questions first and underline the command words and which appendix each refers to. |
-| 0:03–0:12 | Read the insert. Annotate: business name, legal form, size, objectives, products, target market, problems, changes. For each appendix write one key fact/trend in the margin. Do needed calculations. |
-| 0:12–0:31 | Question 1 (a) then (b). |
-| 0:31–0:50 | Question 2. |
-| 0:50–1:09 | Question 3. |
-| 1:09–1:28 | Question 4. |
-| 1:28–1:30 | Check every (b) part ends with a clear recommendation. |
-
-Stop at 1 h 30 exactly. If unfinished, mark where you stopped; finish in session 2/2 in a different colour. Use any time left in the hour to list what slowed you down (reading? calculations? long (a) answers?).
+| 0:00–0:10 | Read the questions first, then the case. Annotate: legal form, size, objectives, problems, figures. Note what each appendix shows. |
+| 0:10–0:30 | Question 1: (a) 8 min, (b) 12–13 min. |
+| 0:30–0:50 | Question 2. |
+| 0:50–1:00 | Question 3(a) calculations and "State four ways…" (skip 3(b)). |
+| 1:00–1:08 | Question 4(a) (skip 4(b)). |
+| 1:08–1:30 | Your extra 12-mark question. |
 
 ## Exam technique for this paper
 
-- **Application is everything.** The whole paper is about one business — every paragraph should name it or use one of its facts or figures. Generic textbook answers stay in the lowest level.
-- **(a) "Explain" parts:** write the number of points asked for, one paragraph each: **point (K) → link to the case (App) → consequence (An)**. Aim for each point to reach an outcome for the business (sales, costs, profit, cash flow, motivation, objectives).
-- **(b) "Consider… Recommend… Justify" parts:**
-  1. For each option/factor: one advantage and one disadvantage, applied and analysed, using appendix data.
-  2. A final paragraph: "I recommend… because [decisive reason from the case]. This is better than [other option] because [comparison]. However, it depends on / the business should also… [condition]."
-- **Use the appendices:** calculate where it helps (percentage change, break-even, ratios, cost difference vs cash available) — calculated evidence makes analysis and evaluation more convincing.
-- **Don't repeat the case.** Copying out sentences earns nothing; use them to support a point.
-- **Balance time:** a 12-mark part deserves almost twice as long as an 8-mark part. Examiners' reports regularly note candidates who write too much in (a) and run short in (b).
-- **Answer the question set** — "to the business" vs "to its employees"; "advantages and disadvantages" means both.
+- **(a) 8 marks — two advantages + two disadvantages:** 1 mark per point + 1 for an applied explanation each. Short, applied paragraphs — e.g. "Limited liability — only the owners' capital invested in the cafés can be lost, not their personal possessions."
+- **(a) 8 marks — explain two benefits:** 1 for each benefit + up to 3 for each explanation, at least one applied. So develop each benefit in a 3-step chain.
+- **(b) 12 marks:** for each option, one advantage and one disadvantage, applied and analysed → recommendation → **why the other options were rejected** → what it depends on. The specimen mark scheme gives the top of Level 3 only when "all methods are discussed in detail, in context, with a well-justified recommendation including why the alternative methods were rejected".
+- Quote figures from the case: number of cafés, costs, employees.
 
 ## Checklist while marking
 
-(Detailed marking happens in session 2/2.) Note now:
-- Which questions you did not finish or rushed.
-- Whether each (b) part has a decision paragraph with comparison and a condition.
-- Which appendix data you used — and which you ignored.
-
-Error log line format: **Paper/Q · topic · marks lost · error type · fix** (error types: no application · weak analysis · no/weak judgement · ignored data · calculation · misread question · timing).
+- For each (b): how many options did you discuss *in detail and in context*? Did you reject the others with a reason?
+- For each (a): did each point have its own applied explanation?
+- Did you use at least one figure from the case in every answer?
 
 ## Quick-fire revision
 
-Last check before starting:
-- K → App → An chain for every point.
-- Decision paragraph = **decision + why best + why others worse + depends on**.
-- Calculations you may need from appendices: percentage change; break-even; profit = revenue − total costs; gross profit margin, profit margin, ROCE; current ratio, acid test; cash-flow closing balance; market share; labour productivity.
-- Typical case topics: choosing a source of finance; a location; a marketing mix for a new product; motivation/recruitment/training; growth (merger vs internal growth); responding to external change (recession, exchange rate, new law); improving cash flow; environmental and ethical issues.
-- Short term vs long term and stakeholders' views are good ways to develop a judgement.
+- Ltd: limited liability, separate legal identity, continuity, shares only sold privately, accounts must be filed.
+- Market research methods: competitors' websites, focus groups, observation — one advantage and one disadvantage each.
+- Employee of the month v job enrichment (the specimen 2(b)).
+- Average cost = total cost ÷ units; variable cost per unit = total variable cost ÷ units; four uses of cost data.
+- Environmentally friendly packaging: brand image v higher cost (the specimen 4(a)).

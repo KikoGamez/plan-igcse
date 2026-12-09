@@ -60,6 +60,22 @@
   {
    "f": "Comparing box plots",
    "b": "At least two comparisons in context with values: location (median), spread (IQR), and skew if asked."
+  },
+  {
+   "f": "Skew formula (given)",
+   "b": "Skew = 3(mean − median) ÷ standard deviation. Positive → positive skew."
+  },
+  {
+   "f": "Outlier rule using the mean",
+   "b": "Outlier if outside mean ± 3 × standard deviation."
+  },
+  {
+   "f": "Error or genuine outlier?",
+   "b": "Errors (impossible values, recording slips) are corrected or removed; genuine unusual values are kept."
+  },
+  {
+   "f": "Cumulative frequency for discrete data",
+   "b": "Drawn as a step polygon: horizontal steps jumping up at each value."
   }
  ],
  "gaps": [
@@ -115,6 +131,12 @@
    "s": "For 200 values, the 30th percentile is read at cumulative frequency ___ .",
    "a": [
     "60"
+   ]
+  },
+  {
+   "s": "Mean 30, median 27, sd 6. Skew = ___ .",
+   "a": [
+    "1.5"
    ]
   }
  ],

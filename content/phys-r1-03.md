@@ -1,8 +1,8 @@
 # Moments, centre of gravity and pressure
 
-> **Important for 0654:** **Momentum, impulse and pressure in liquids (Δp = ρgΔh) are NOT in the Co-ordinated Sciences 0654 syllabus** — they are only in Physics 0625, so they will not be examined. 0654 also limits the principle of moments to **one force on each side of the pivot**. Use this hour for moments, centre of gravity, stability and p = F ÷ A, which are examined.
+> **Important for 0973:** **Momentum, impulse and pressure in liquids (Δp = ρgΔh) are NOT in the Co-ordinated Sciences 0973 syllabus** — they are only in Physics 0625, so they will not be examined. 0973 also limits the principle of moments to **one force on each side of the pivot**. Use this hour for moments, centre of gravity, stability and p = F ÷ A, which are examined.
 
-> **In the exam:** In 0654 (Extended) Physics questions appear alongside Biology and Chemistry. Paper 2 (Multiple Choice, 45 min, 40 questions across all three sciences): often 1–2 items here (balancing a beam, stability, pressure and area). Paper 4 (Theory, 2 h, 120 marks): moments or pressure typically appear as a 3–6 mark part of a Physics question (moment = F × d, balancing calculation, equilibrium conditions, p = F ÷ A with unit conversion). Paper 6 (Alternative to Practical, 1 h 30 min, 60 marks): balancing a metre rule on a pivot and finding the centre of gravity of a lamina with a plumb line are classic contexts.
+> **In the exam:** In 0973 (Extended) Physics questions appear alongside Biology and Chemistry. Paper 2 (Multiple Choice, 45 min, 40 questions across all three sciences): often 1–2 items here (balancing a beam, stability, pressure and area). Paper 4 (Theory, 2 h, 120 marks): moments or pressure typically appear as a 3–6 mark part of a Physics question (moment = F × d, balancing calculation, equilibrium conditions, p = F ÷ A with unit conversion). Paper 6 (Alternative to Practical, 1 h 30 min, 60 marks): balancing a metre rule on a pivot and finding the centre of gravity of a lamina with a plumb line are classic contexts.
 
 ## What you need to know
 
@@ -37,10 +37,36 @@ Syllabus sections P1.5.2, P1.5.3 and P1.7 (Core, then *Supplement* for Extended)
 - A uniform beam's weight acts at its centre. If the pivot is not at the centre, the beam's own weight can be the force on one side.
 - The pivot pushes up with a force equal to the total downward force (so the resultant force is zero). Taking moments about the pivot removes this unknown force.
 
+<svg viewBox="0 0 600 232" role="img" aria-label="Beam balanced on a central pivot: 4.0 N at 0.30 m to the left, 3.0 N at 0.40 m to the right" style="max-width:100%;height:auto">
+<defs><marker id="p3a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="currentColor"/></marker></defs>
+<rect x="60" y="100" width="480" height="10" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<polygon points="300,110 285,140 315,140" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<g stroke="currentColor" stroke-width="2" marker-end="url(#p3a)"><line x1="180" y1="110" x2="180" y2="170"/><line x1="460" y1="110" x2="460" y2="170"/></g>
+<g stroke="currentColor" stroke-dasharray="3 3"><line x1="180" y1="62" x2="180" y2="98"/><line x1="300" y1="62" x2="300" y2="98"/><line x1="460" y1="62" x2="460" y2="98"/></g>
+<g stroke="currentColor" marker-start="url(#p3a)" marker-end="url(#p3a)"><line x1="182" y1="74" x2="298" y2="74"/><line x1="302" y1="74" x2="458" y2="74"/></g>
+<g fill="currentColor" font-family="sans-serif" font-size="13" text-anchor="middle"><text x="240" y="66">0.30 m</text><text x="380" y="66">0.40 m</text><text x="180" y="188">4.0 N</text><text x="460" y="188">3.0 N</text><text x="300" y="158">pivot</text><text x="300" y="220" fill="#2a7ab0">anticlockwise: 4.0 × 0.30 = 1.2 N m  =  clockwise: 3.0 × 0.40 = 1.2 N m</text></g>
+</svg>
+
+*Principle of moments: the beam balances because the anticlockwise moment equals the clockwise moment about the pivot. Distances are measured from the pivot.*
+
 ### Centre of gravity and stability
 
 - **Centre of gravity:** the point through which the weight of an object acts. For a uniform rectangular block, sphere or cylinder it is at the geometric centre.
 - **Experiment (irregular lamina):** make three small holes near the edge; hang the lamina from a pin through one hole so it swings freely; hang a plumb line from the same pin; when still, mark the line on the lamina; repeat for the other holes; the centre of gravity is where the lines cross. (The third line checks the first two.)
+
+<svg viewBox="0 0 600 270" role="img" aria-label="Irregular lamina hanging from a pin with a plumb line; the line from a second hole crosses it at the centre of gravity" style="max-width:100%;height:auto">
+<path d="M200 40 L330 30 L420 90 L390 200 L260 220 L180 150 Z" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<circle cx="300" cy="44" r="4" fill="currentColor"/>
+<circle cx="395" cy="180" r="4" fill="none" stroke="currentColor"/>
+<line x1="300" y1="44" x2="300" y2="246" stroke="currentColor" stroke-width="1.5"/>
+<circle cx="300" cy="252" r="6" fill="currentColor"/>
+<line x1="395" y1="180" x2="215" y2="76" stroke="currentColor" stroke-dasharray="5 4"/>
+<circle cx="300" cy="125" r="5" fill="#2a7ab0"/>
+<line x1="176" y1="125" x2="292" y2="125" stroke="currentColor" stroke-width="0.8"/>
+<g fill="currentColor" font-family="sans-serif" font-size="13"><text x="320" y="20">pin through hole</text><text x="312" y="250">plumb line (bob)</text><text x="405" y="185">second hole</text><text x="170" y="129" text-anchor="end">centre of gravity</text><text x="440" y="60">lamina</text></g>
+</svg>
+
+*Hang the lamina and the plumb line from the same pin and mark the vertical line; repeat from another hole. The lines cross at the centre of gravity.*
 - **Stability:** an object topples when the vertical line through its centre of gravity falls outside its base. More stable: **low centre of gravity and wide base** (racing cars, Bunsen burner base, wide-based glasses).
 
 ### Pressure

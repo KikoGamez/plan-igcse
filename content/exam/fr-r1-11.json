@@ -1,0 +1,108 @@
+{
+  "id": "fr-r1-11",
+  "questions": [
+    {
+      "lvl": 1,
+      "marks": 3,
+      "q": "Complétez avec la bonne forme de l'adjectif entre parenthèses.\n« Ma ville est très (a) ______ (beau) en été. Il y a une (b) ______ (vieux) église et des rues (c) ______ (étroit). »",
+      "ms": [
+        "(a) belle",
+        "(b) vieille",
+        "(c) étroites",
+        "spelling must be correct"
+      ],
+      "model": "(a) belle (b) vieille (c) étroites",
+      "tip": "Check the gender and number of the noun first: ville (f. sing.), église (f. sing.), rues (f. pl.)."
+    },
+    {
+      "lvl": 1,
+      "marks": 3,
+      "q": "Compréhension orale (transcription). Vous entendez une annonce dans un magasin.\n« Aujourd'hui seulement, les vestes coûtent la moitié du prix normal : vingt-cinq euros au lieu de cinquante. Le magasin ferme à dix-neuf heures trente. Le rayon chaussures se trouve au deuxième étage. »\nCochez la bonne case.\n(a) Une veste coûte aujourd'hui : A 15 € B 25 € C 50 € D 75 € [1]\n(b) Le magasin ferme à : A 17h30 B 18h30 C 19h30 D 21h30 [1]\n(c) Les chaussures sont : A au rez-de-chaussée B au premier étage C au deuxième étage D au troisième étage [1]",
+      "ms": [
+        "(a) B",
+        "(b) C",
+        "(c) C"
+      ],
+      "model": "(a) B (b) C (c) C",
+      "tip": "In Listening the options differ by one number: write the digits as soon as you hear them (dix-neuf heures trente = 19h30)."
+    },
+    {
+      "lvl": 2,
+      "marks": 4,
+      "q": "Choisissez le bon mot et écrivez-le.\n(a) Mon frère est ______ que moi en maths. (meilleur / mieux) [1]\n(b) Je dors ______ quand il ne fait pas trop chaud. (meilleur / mieux) [1]\n(c) C'est ______ restaurant de la ville. (le meilleur / le mieux) [1]\n(d) J'ai lu ______ livres pendant les vacances. (plusieurs / chaque) [1]",
+      "ms": [
+        "(a) meilleur",
+        "(b) mieux",
+        "(c) le meilleur",
+        "(d) plusieurs"
+      ],
+      "model": "(a) meilleur (b) mieux (c) le meilleur (d) plusieurs",
+      "tip": "Ask: does the word describe a noun (meilleur) or a verb (mieux)? Chaque is always singular."
+    },
+    {
+      "lvl": 2,
+      "marks": 5,
+      "q": "Traduisez en français.\n(a) This jacket is too big. [1]\n(b) My sister is more patient than my brother. [1]\n(c) Which films do you prefer? (use tu) [1]\n(d) We left at half past eight. [1]\n(e) It is the most expensive hotel in the town. [1]",
+      "ms": [
+        "(a) Cette veste est trop grande.",
+        "(b) Ma sœur est plus patiente que mon frère.",
+        "(c) Quels films préfères-tu ? / Tu préfères quels films ?",
+        "(d) Nous sommes partis / On est partis à huit heures et demie.",
+        "(e) C'est l'hôtel le plus cher de la ville.",
+        "1 mark per sentence if the key structure (agreement, comparative, quel, demie, superlative + de) is correct; tolerate a minor error elsewhere"
+      ],
+      "model": "(a) Cette veste est trop grande.\n(b) Ma sœur est plus patiente que mon frère.\n(c) Quels films préfères-tu ?\n(d) Nous sommes partis à huit heures et demie.\n(e) C'est l'hôtel le plus cher de la ville.",
+      "tip": "Cher goes after the noun, so repeat the article: l'hôtel le plus cher."
+    },
+    {
+      "lvl": 3,
+      "marks": 7,
+      "q": "Ce texte contient sept erreurs (genres, accords, comparatifs). Trouvez-les et corrigez-les.\n« J'habite dans une maison grande avec mon famille. Ma chambre est plus petit que la chambre de mon frère, mais elle est plus bonne parce qu'il y a un beau vue sur la mer. Ma mère a acheté des rideaux blanc. J'ai beaucoup des posters sur les murs. »",
+      "ms": [
+        "une maison grande → une grande maison",
+        "mon famille → ma famille",
+        "plus petit → plus petite",
+        "plus bonne → meilleure",
+        "un beau vue → une belle vue",
+        "des rideaux blanc → blancs",
+        "beaucoup des posters → beaucoup de posters",
+        "1 mark per error found AND correctly corrected"
+      ],
+      "model": "J'habite dans une grande maison avec ma famille. Ma chambre est plus petite que la chambre de mon frère, mais elle est meilleure parce qu'il y a une belle vue sur la mer. Ma mère a acheté des rideaux blancs. J'ai beaucoup de posters sur les murs.",
+      "tip": "La vue is feminine (-ue): une belle vue. Plus bon does not exist: use meilleur(e)."
+    },
+    {
+      "lvl": 3,
+      "marks": 12,
+      "q": "Écriture (comme la Question 2 du Paper 4). Ma maison idéale. Écrivez 80–90 mots en français.\n• Décrivez où se trouve votre maison idéale.\n• Comment est-elle ? (taille, couleurs, pièces)\n• Comparez-la avec votre maison actuelle.\n• Quelle est la pièce la plus importante pour vous ? Pourquoi ?\n• Avec qui aimeriez-vous y habiter ?",
+      "ms": [
+        "all five bullets covered with relevant detail",
+        "adjectives agree and are correctly placed (BAGS before the noun)",
+        "at least one comparative (plus/moins/aussi … que, meilleur) and one superlative (la plus…, le meilleur)",
+        "colours with correct agreement (marron/orange invariable)",
+        "simple connectors: et, mais, parce que, car",
+        "conditional for the last bullet (j'aimerais / je voudrais)"
+      ],
+      "levels": [
+        {
+          "m": "10–12",
+          "d": "Completes all tasks in the required detail with relevant information and opinions. Meaning clear despite some inaccuracies. Straightforward vocabulary and structures, linked with a range of simple connectors."
+        },
+        {
+          "m": "7–9",
+          "d": "Completes most tasks. Mostly relevant information and opinions; meaning mostly clear. Limited vocabulary with some repetition; some linking."
+        },
+        {
+          "m": "4–6",
+          "d": "Completes some tasks with some detail. Meaning sometimes clear. Basic vocabulary, frequent repetition, limited connectors."
+        },
+        {
+          "m": "1–3",
+          "d": "Attempts the task with little detail; meaning rarely clear; isolated words or phrases."
+        }
+      ],
+      "model": "Ma maison idéale se trouve au bord de la mer, près d'un petit village. C'est une grande maison blanche avec un beau jardin et une piscine bleue. Il y a quatre chambres. Elle est beaucoup plus grande et plus moderne que ma maison actuelle, qui est un vieil appartement en ville. Pour moi, la pièce la plus importante, c'est la cuisine, parce que j'adore cuisiner avec ma famille. J'aimerais y habiter avec mes deux meilleures amies, car nous nous entendons très bien et ce serait vraiment amusant.",
+      "tip": "Q2 is marked out of 12 for completing the five tasks with clear meaning: five short paragraphs of 15–20 words each is the right length."
+    }
+  ]
+}

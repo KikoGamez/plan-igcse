@@ -60,6 +60,26 @@
   {
    "f": "Misleading features of diagrams",
    "b": "Vertical axis not starting at zero, uneven scales, 3D effects, different-sized pictogram symbols, missing labels or key."
+  },
+  {
+   "f": "Choropleth map",
+   "b": "Areas shaded according to the value of a variable (usually a density or rate), with a key; darker = higher."
+  },
+  {
+   "f": "Limitation of a choropleth map",
+   "b": "Each area has one shade, so variation within an area is hidden and exact values cannot be read."
+  },
+  {
+   "f": "Percentage composite bar chart",
+   "b": "All bars 100% high, split into percentages; compares proportions when group totals differ."
+  },
+  {
+   "f": "Bar line (vertical line) chart",
+   "b": "Thin vertical lines instead of bars; used for discrete numerical data."
+  },
+  {
+   "f": "Why 3D charts mislead",
+   "b": "Perspective makes front sections look bigger; sizes of 3D pictures grow with volume, exaggerating differences."
   }
  ],
  "gaps": [
@@ -115,6 +135,12 @@
     "composite",
     "stacked",
     "component"
+   ]
+  },
+  {
+   "s": "A map shaded according to population density is a ___ map.",
+   "a": [
+    "choropleth"
    ]
   }
  ],

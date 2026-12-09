@@ -7,7 +7,7 @@
 - Your **error log** from marking Paper 2 and Paper 4, with your three weakest topics chosen.
 - The topic study pages for those topics (the Round 1 maths pages) and your summary cards.
 - A blank sheet for a formula sheet, plus flashcards.
-- The **formula list** page from the front of the past paper you used (to see exactly what is given).
+- The **formula list** page from the front of the past paper you used, and the maths formula sheet in this app (it marks what is given and what must be memorised).
 - One or two extra past papers (not yet done) to take questions on your weak topics from, and their mark schemes.
 
 ## Exam format reminder
@@ -19,7 +19,7 @@
 | Calculator | not allowed | required |
 | Weight | 50% | 50% |
 
-Both papers include a list of formulae. For the Extended papers it covers areas and volumes (e.g. trapezium, circle, curved surface area and volume of a cylinder, cone and sphere, volume of a prism and pyramid) and, for Extended only, the quadratic formula, the sine rule, the cosine rule and the area of a triangle ½ab sin C. **Check the list in your own past paper** — anything not on it must be learnt.
+Both papers print the same List of formulas on page 2: area of a triangle ½bh; area πr² and circumference 2πr of a circle; curved surface area of a cylinder (2πrh) and of a cone (πrl); surface area of a sphere (4πr²); volumes of a prism (Al), pyramid (⅓Ah), cylinder (πr²h), cone (⅓πr²h) and sphere (4/3 πr³); the quadratic formula; the sine rule; the cosine rule a² = b² + c² − 2bc cos A; and area = ½ab sin C. **Everything else must be learnt** — including the trapezium, arc length and sector area.
 
 ## How to do it
 
@@ -70,10 +70,12 @@ Geometry and mensuration
 - Pythagoras a² + b² = c²; SOH CAH TOA.
 - Angle sum of a polygon (n − 2) × 180°; exterior angles of a polygon add to 360°.
 - Circle area πr² and circumference 2πr are on the list, but know them anyway — you need them for arcs and sectors.
+- Area of a trapezium ½(a + b)h; parallelogram base × height.
 - Arc length (θ/360) × 2πr; sector area (θ/360) × πr².
 - Similar shapes: area factor k², volume factor k³.
 - Density = mass ÷ volume.
-- Exact values: sin 30° = ½, cos 60° = ½, tan 45° = 1, sin 60° = cos 30° = √3/2, sin 45° = cos 45° = √2/2, tan 60° = √3, tan 30° = 1/√3.
+- Exact values: sin 30° = ½, cos 60° = ½, tan 45° = 1, sin 60° = cos 30° = √3/2, sin 45° = cos 45° = √2/2, tan 60° = √3, tan 30° = 1/√3; sin 0° = cos 90° = 0, sin 90° = cos 0° = 1, tan 0° = 0.
+- Trig equations for 0°–360°: second solution 180° − x₁ (sin), 360° − x₁ (cos), x₁ + 180° (tan).
 - Circle theorems with their reasons (angle at centre = 2 × angle at circumference, angle in a semicircle = 90°, angles in the same segment are equal, opposite angles of a cyclic quadrilateral add to 180°, tangent ⟂ radius, alternate segment theorem).
 
 Statistics and probability
@@ -82,3 +84,4 @@ Statistics and probability
 - Interquartile range = upper quartile − lower quartile.
 - P(not A) = 1 − P(A); independent events P(A and B) = P(A) × P(B); mutually exclusive P(A or B) = P(A) + P(B).
 - Conditional probability: P(A given B) = P(A and B) ÷ P(B).
+- Quartiles of a list: LQ at (n + 1)/4, UQ at 3(n + 1)/4; pie chart angle = frequency ÷ total × 360°.

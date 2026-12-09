@@ -1,6 +1,9 @@
 /* IGCSE plan app (shared by the Spanish and English shells). Data and texts come from data-<lang>.js as window.DATA. */
 (function(){
 const DATA=window.DATA,T=DATA.T,S=DATA.S,LANG=DATA.lang,BASE=DATA.base;
+const pad2=n=>String(n).padStart(2,'0');
+/* Topic ids: an r1 entry may carry its own id as 3rd element (kept when lists change); otherwise it is positional */
+const rid=(k,i)=>(S[k].r1[i]&&S[k].r1[i][2])||`${k}-r1-${pad2(i+1)}`;
 const BASE9=['math','stats','bio','chem','phys','bus','eng','fr','spa'],ALL_SUBJ=BASE9.concat(['geo','cs','ger','music','art','pe']).filter(k=>S[k]);
 /* A student's own profile (set by the welcome screen). No profile = Carlota's original plan. */
 const PKEY='igcse-profile-v1';
@@ -46,29 +49,33 @@ const iso=d=>d.toISOString().slice(0,10);
 const add=(d,n)=>{const x=new Date(d);x.setUTCDate(x.getUTCDate()+n);return x};
 const pd=k=>new Date(k+'T00:00:00Z');
 const START=PROF?pd(PROF.start):D(2026,10,16),EXAM=PROF?pd(PROF.exam):D(2027,0,11),END=add(EXAM,-1);
-let R1_END='2026-12-28',R2_END='2027-01-08';
+let R1_END=DATA.CUT?'2026-12-30':'2026-12-28',R2_END='2027-01-08';
 const SPECIAL={'2026-12-24':2,'2026-12-25':0,'2026-12-31':2,'2027-01-01':0};
 const fmt=d=>`${DIA[d.getUTCDay()]} ${d.getUTCDate()} ${MES[d.getUTCMonth()]}`;
 function hoursFor(d){const k=iso(d);if(k in SPECIAL)return SPECIAL[k];if(k>='2026-12-22')return 4;const w=d.getUTCDay();return (w===0||w===6)?4:2}
 
 /* ----- Schedule generator (deterministic) ----- */
-function makeQueues(key){const q={},tot={},pass={};ORDER.forEach(k=>{q[k]=S[k][key].slice();tot[k]=q[k].length;pass[k]=.5/Math.max(tot[k],1)});return {q,tot,pass,key}}
+const r2id=(k,i)=>(S[k].r2[i]&&S[k].r2[i][2])||`${k}-r2-${pad2(i+1)}`;
+const curSrc=key=>k=>S[k][key].map((e,i)=>[e[0],e[1],key==='r1'?rid(k,i):r2id(k,i)]);
+/* Lists as they were before CUT (DATA.OLD): used to replay the days already studied exactly as they were */
+const CUT=DATA.CUT||null,OLDL=DATA.OLD||{};
+const oldSrc=k=>OLDL[k]?OLDL[k].map((e,i)=>[e[0],e[1],`${k}-r1-${pad2(i+1)}`]):curSrc('r1')(k);
+const byId={};Object.keys(S).forEach(k=>[...S[k].r1.map((e,i)=>[e,rid(k,i)]),...(S[k].x||[]).map(e=>[e,e[2]])].forEach(([e,id])=>byId[id]=e));
+function makeQueues(key,src){const q={},tot={},pass={};src=src||curSrc(key);ORDER.forEach(k=>{q[k]=src(k);tot[k]=q[k].length;pass[k]=.5/Math.max(tot[k],1)});return {q,tot,pass,key}}
 const isPair=t=>/\(1\/2\)/.test(t);
-const sid=(st,b)=>`${b}-${st.key}-${String(st.tot[b]-st.q[b].length).padStart(2,'0')}`;
 function pick(st,used,room){let b=null;for(const k of ORDER){if(!st.q[k].length||used.has(k)||(room<2&&isPair(st.q[k][0][0])))continue;if(b===null||st.pass[k]<st.pass[b]-1e-9)b=k}
   if(b===null)for(const k of ORDER){if(st.q[k].length&&(b===null||st.pass[k]<st.pass[b]-1e-9))b=k}
-  if(b===null)return null;st.pass[b]+=1/st.tot[b];const [t,dt]=st.q[b].shift();return {s:b,t,dt,id:sid(st,b)}}
-const R1=makeQueues('r1'),R2=makeQueues('r2');
+  if(b===null)return null;st.pass[b]+=1/st.tot[b];const [t,dt,id]=st.q[b].shift();return {s:b,t,dt,id}}
 const FINAL=DATA.FINAL;Object.entries(FINAL).forEach(([k,a])=>a.forEach((s,i)=>s.id=`f-${k}-${i+1}`));
 const days=[];let leftover=[];
 /* Lays out a profile plan: which days are Round 1 / Round 2 / final sprint and how many sessions each day gets.
    Free hours are spread evenly; also used by the welcome screen to say whether everything fits. */
-function layout(P,order){
+function layout(P,order,o){o=o||{};
   const st=pd(P.start),ex=pd(P.exam),all=[];
   for(let d=new Date(st);d<ex;d=add(d,1)){const k=iso(d);all.push({d:new Date(d),k,h:ruleHours(P.rule,k,d)})}
   const nF=all.length>=14?2:0,body=all.slice(0,all.length-nF);all.slice(all.length-nF).forEach(x=>{x.phase='f';x.u=0;x.n=0});
-  const N1=order.reduce((a,k)=>a+((S[k]&&S[k].r1.length)||0),0),N2=order.reduce((a,k)=>a+((S[k]&&S[k].r2.length)||0),0);
-  const fi=body.findIndex(x=>x.h>0);
+  const N1=order.reduce((a,k)=>a+(o.n1?o.n1(k):((S[k]&&S[k].r1.length)||0)),0),N2=order.reduce((a,k)=>a+(o.n2?o.n2(k):((S[k]&&S[k].r2.length)||0)),0);
+  const fi=o.noKick?-1:body.findIndex(x=>x.h>0);
   const base=i=>Math.max(0,body[i].h-(i===fi?1:0)),isRev=i=>body[i].d.getUTCDay()===0&&base(i)>0;
   let b=body.length-1;
   for(let it=0;it<3;it++){
@@ -86,36 +93,60 @@ function layout(P,order){
   return {days:all,N1,N2,c1,c2,need:N1+N2,hours:all.reduce((a,x)=>a+x.h,0),short:s1+Math.max(0,s2-Math.max(0,c1-N1)),r1short:s1,fits:s1+Math.max(0,s2-Math.max(0,c1-N1))===0}}
 window.IGLayout=(P,order)=>layout(P,order.filter(k=>S[k]));
 const FREE=()=>({s:'mix',t:T.freeT,dt:T.freeD});
-if(PROF){
-  const LY=layout(PROF,ORDER),fkeys=Object.keys(FINAL);let fi=0;
-  const r1d=LY.days.filter(x=>x.phase==='r1'),r2d=LY.days.filter(x=>x.phase==='r2');
-  if(r1d.length)R1_END=r1d[r1d.length-1].k;R2_END=r2d.length?r2d[r2d.length-1].k:R1_END;
-  LY.days.forEach(x=>{const slots=[];
-    if(x.phase==='f'){const src=(FINAL[fkeys[fi++]]||[]).filter(s=>ORDER.includes(s.s));slots.push(...src.slice(0,x.h))}
+function placeProf(LYdays,R1,R2,fk){LYdays.forEach(x=>{const slots=[];
+    if(x.phase==='f'){const src=(FINAL[fk.keys[fk.i++]]||[]).filter(s=>ORDER.includes(s.s));slots.push(...src.slice(0,x.h))}
     else{const st=x.phase==='r1'?R1:R2,used=new Set();
       if(x.kick)slots.push({s:'mix',t:T.kickT,dt:T.kickD,kick:true,id:'kickoff'});
       for(let i=0;i<x.n;i++){const p=pick(st,used,x.n-i);if(!p)break;used.add(p.s);slots.push(p);
-        if(isPair(p.t)&&st.q[p.s].length){const [t,dt]=st.q[p.s].shift();st.pass[p.s]+=1/st.tot[p.s];slots.push({s:p.s,t,dt,id:sid(st,p.s)});i++}}}
+        if(isPair(p.t)&&st.q[p.s].length){const [t,dt,id]=st.q[p.s].shift();st.pass[p.s]+=1/st.tot[p.s];slots.push({s:p.s,t,dt,id});i++}}}
     const rev=x.rev?[{s:'mix',t:T.revT,dt:T.revD,id:'weekly-review'}]:[];
     while(slots.length+rev.length<x.h)slots.push(FREE());
     slots.push(...rev);
-    days.push({d:x.d,k:x.k,h:x.h,phase:x.phase,slots})});
-  /* Round 1 topics that did not fit stay visible as "not placed" (the dashboard counts them) */
-  ORDER.forEach(k=>{while(R1.q[k].length){const [t,dt]=R1.q[k].shift();leftover.push({s:k,t,dt,id:sid(R1,k)})}});
-}
-else for(let d=new Date(START);d<=END;d=add(d,1)){
+    days.push({d:x.d,k:x.k,h:x.h,phase:x.phase,slots})})}
+function genBase(R1,R2,from,to){for(let d=new Date(from);d<=to;d=add(d,1)){
   const k=iso(d),h=hoursFor(d),phase=k<=R1_END?'r1':k<=R2_END?'r2':'f',slots=[];
   if(phase==='f'){slots.push(...FINAL[k].slice(0,h))}
   else{
     let n=h;const st=phase==='r1'?R1:R2,used=new Set(),tail=[];
     if(k==='2026-11-16'){slots.push({s:'mix',t:T.kickT,dt:T.kickD,kick:true,id:'kickoff'});n--}
     if(phase==='r1'&&d.getUTCDay()===0&&n>0){tail.push({s:'mix',t:T.revT,dt:T.revD,id:'weekly-review'});n--}
-    for(let i=0;i<n;i++){const p=pick(st,used,n-i);if(!p){slots.push({s:'mix',t:T.freeT,dt:T.freeD});continue}used.add(p.s);slots.push(p);
-      if(isPair(p.t)&&st.q[p.s].length){const [t,dt]=st.q[p.s].shift();st.pass[p.s]+=1/st.tot[p.s];slots.push({s:p.s,t,dt,id:sid(st,p.s)});i++}}
+    for(let i=0;i<n;i++){let q=st,p=pick(st,used,n-i);if(!p&&phase==='r1'&&st!==R2){q=R2;p=pick(R2,used,n-i)}if(!p){slots.push({s:'mix',t:T.freeT,dt:T.freeD});continue}used.add(p.s);slots.push(p);
+      if(isPair(p.t)&&q.q[p.s].length){const [t,dt,id]=q.q[p.s].shift();q.pass[p.s]+=1/q.tot[p.s];slots.push({s:p.s,t,dt,id});i++}}
     slots.push(...tail);
   }
   days.push({d:new Date(d),k,h,phase,slots});
+}}
+/* Topics already placed before CUT stay where they were; the rest of the (new) lists is planned from CUT on */
+const usedIds=()=>new Set(days.flatMap(x=>x.slots.map(s=>s.id)).filter(Boolean));
+const restSrc=u=>k=>curSrc('r1')(k).filter(e=>!u.has(e[2]));
+let R1,R2;
+if(PROF){
+  const fk={keys:Object.keys(FINAL),i:0};
+  if(CUT&&CUT>PROF.start&&CUT<PROF.exam){
+    const O2=DATA.OLD2||{},LYo=layout(PROF,ORDER,{n1:k=>oldSrc(k).length,n2:k=>k in O2?O2[k]:S[k].r2.length});placeProf(LYo.days.filter(x=>x.k<CUT),makeQueues('r1',oldSrc),makeQueues('r2'),{keys:fk.keys,i:0});
+    const u=usedIds();R1=makeQueues('r1',restSrc(u));R2=makeQueues('r2');
+    const LY=layout(Object.assign({},PROF,{start:CUT}),ORDER,{n1:k=>R1.q[k].length,noKick:true});
+    const r1d=LY.days.filter(x=>x.phase==='r1'),r2d=LY.days.filter(x=>x.phase==='r2');
+    if(r1d.length)R1_END=r1d[r1d.length-1].k;else R1_END=iso(add(pd(CUT),-1));R2_END=r2d.length?r2d[r2d.length-1].k:R1_END;
+    placeProf(LY.days,R1,R2,fk);
+  }else{
+    R1=makeQueues('r1');R2=makeQueues('r2');
+    const LY=layout(PROF,ORDER);
+    const r1d=LY.days.filter(x=>x.phase==='r1'),r2d=LY.days.filter(x=>x.phase==='r2');
+    if(r1d.length)R1_END=r1d[r1d.length-1].k;R2_END=r2d.length?r2d[r2d.length-1].k:R1_END;
+    placeProf(LY.days,R1,R2,fk);
+  }
 }
+else if(CUT&&CUT>iso(START)){
+  genBase(makeQueues('r1',oldSrc),makeQueues('r2'),START,add(pd(CUT),-1));
+  const u=usedIds();R1=makeQueues('r1',restSrc(u));R2=makeQueues('r2');
+  genBase(R1,R2,pd(CUT),END);
+}
+else{R1=makeQueues('r1');R2=makeQueues('r2');genBase(R1,R2,START,END)}
+/* Days already studied show the topic's current title */
+days.forEach(x=>x.slots.forEach(s=>{const e=s.id&&byId[s.id];if(e){s.t=e[0];s.dt=e[1]}}));
+/* Round 1 topics that did not fit stay visible as "not placed" (the dashboard counts them) */
+ORDER.forEach(k=>{while(R1.q[k].length){const [t,dt,id]=R1.q[k].shift();leftover.push({s:k,t,dt,id})}});
 days.forEach(x=>x.slots.forEach(s=>{if(s.id==='weekly-review'){s.topics=days.filter(y=>y.d<=x.d&&y.d>add(x.d,-7)).flatMap(y=>y.slots.filter(z=>z.id&&/-r1-/.test(z.id)).map(z=>z.id)).join(',')}}));
 /* A student's own dates and subjects replace Carlota's fixed texts */
 if(PROF){const dm=k=>{const d=pd(k);return `${d.getUTCDate()} ${MES[d.getUTCMonth()]}`},ES=LANG==='es',n=ORDER.length,fs=add(pd(R2_END),1);
@@ -293,14 +324,14 @@ $('goToday').addEventListener('click',()=>go(days.some(d=>d.k===todayK)?todayK:d
 
 /* ----- Subjects view ----- */
 function renderSubjects(){
-  $('subjects').innerHTML=ORDER.map(k=>{const s=S[k];
-    const row=(key,i,t)=>{const id=`${k}-${key}-${String(i+1).padStart(2,'0')}`;const ok=!!done[id];const q=quiz[id];const d=slotDate[id];
+  $('subjects').innerHTML=(ORDER.some(k=>BASE9.includes(k))?`<p class="tip" style="grid-column:1/-1;margin:0 0 .4rem"><a href="${BASE}master.html" style="font-weight:700;color:var(--ink)">📘 ${LANG==='es'?'Documento maestro: todos los apuntes, fórmulas y fechas':'Master document: all notes, formulae and dates'} →</a></p>`:'')+ORDER.map(k=>{const s=S[k];
+    const row=(key,i,t)=>{const id=key==='r1'?rid(k,i):r2id(k,i);const ok=!!done[id];const q=quiz[id];const d=slotDate[id];
       return `<li class="${ok?'ok':''}"><a href="${BASE}session.html?id=${id}${d?'&d='+d:''}&lang=${LANG}"><span class="n">${ok?'✓':String(i+1).padStart(2,'0')}</span><span>${esc(t[0])}</span>${q?`<span class="qb ${level(q.p)}">${q.p}%</span>`:'<span></span>'}</a>${key==='r1'?`<button type="button" class="prc" data-practice="${id}" data-title="${esc(t[0])}" aria-label="${LANG==='es'?'Practicar':'Practice'}: ${esc(t[0])}">🃏</button>`:''}</li>`};
-    const all=[...s.r1.map((t,i)=>`${k}-r1-${String(i+1).padStart(2,'0')}`),...s.r2.map((t,i)=>`${k}-r2-${String(i+1).padStart(2,'0')}`)];
+    const all=[...s.r1.map((t,i)=>rid(k,i)),...s.r2.map((t,i)=>r2id(k,i))];
     const nd=all.filter(id=>done[id]).length;
     return `<article class="subj" id="s-${k}"><div class="subj-h"><span class="badge" style="background:${COL(k)}">${ic(k)}</span><div><h3>${s.es}</h3><small>${s.en} · ${s.code}</small></div></div>
     <div class="papers">${s.papers.map(([a,b])=>`<div><span>${a}</span><span>${b}</span></div>`).join('')}</div>
-    <p class="tip">${s.tip}</p><small class="num" style="color:var(--muted)">${T.doneOf(nd,all.length)}</small>
+    <p class="tip">${s.tip}</p>${s.formulas?`<p style="margin:.2rem 0 .6rem"><a href="${BASE}session.html?id=formulas-${k}&lang=${LANG}" style="font-weight:600;color:var(--ink)">📐 ${LANG==='es'?'Hoja de fórmulas':'Formula sheet'} →</a></p>`:''}<small class="num" style="color:var(--muted)">${T.doneOf(nd,all.length)}</small>
     <details class="subj-more" data-k="${k}" ${subjOpen(k)?'open':''}><summary>${LANG==='es'?`Ver temas y sesiones (${all.length})`:`See topics and sessions (${all.length})`}</summary>
     <h4>${T.r1Topics}</h4><ol class="subj-topics">${s.r1.map((t,i)=>row('r1',i,t)).join('')}</ol>
     <h4>${T.r2Topics}</h4><ol class="subj-topics">${s.r2.map((t,i)=>row('r2',i,t)).join('')}</ol></details></article>`}).join('');

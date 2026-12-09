@@ -1,27 +1,74 @@
 # Organisation and people
 
-> **In the exam:** Very frequent. Paper 1 asks "Define span of control" [2], "Identify two methods of external recruitment" [2], "Outline two benefits of on-the-job training" [4], "Explain two barriers to communication" [6], "Which leadership style should the manager use? Justify your answer" [6]. Paper 2 commonly asks you to evaluate recruitment methods, training methods or communication methods for the case-study business, or the effects of reducing the workforce.
+> **In the exam:** Very frequent. Paper 1 asks "Define span of control" [2], "Outline two benefits of on-the-job training" [4], "Explain one advantage and one disadvantage of using emails to communicate with employees" [6] (2027 specimen), "Which leadership style should the manager use? Justify your answer" [8]. Paper 2 (2027 specimen) asks "Explain two benefits of providing employment contracts for its employees" [8]; 12-mark questions ask you to choose a recruitment, training or communication method, or which employee to make redundant.
 
 ## What you need to know
 
-- Simple organisational structures and organisation charts; hierarchy, levels, chain of command, span of control; the effect of tall and flat structures.
-- Roles and responsibilities of directors, managers, supervisors and other employees.
-- Functions of management: planning, organising, coordinating, commanding, controlling.
-- Delegation: benefits and trust.
-- Leadership styles: autocratic, democratic, laissez-faire — features and when appropriate.
-- Trade unions: what they are and the benefits of membership.
-- Recruitment and selection: job analysis, job description, person specification, advertising, application forms/CVs, interviews and tests; internal and external recruitment.
-- Benefits and limitations of part-time and full-time employees.
-- Importance of training; induction, on-the-job and off-the-job training.
-- Reducing the size of the workforce: dismissal and redundancy; how to choose who to make redundant.
-- Legal controls over employment: health and safety, discrimination, minimum wage, contracts.
-- Effective communication; internal and external communication; methods (verbal, written, visual, electronic); communication barriers and how to reduce them.
+- Recruitment and selection: job descriptions, person specifications, job advertisements (including employment agencies and online recruitment); selection methods (CV/résumé, application forms, references, testing/assessment centres, interviews); internal vs external recruitment; recommending who to employ (2.1.1).
+- Employment contracts (duties and responsibilities, working hours, holiday entitlement, sick pay) and their benefits; legal controls: unfair dismissal, discrimination, health and safety, legal minimum wage, and their effects (2.1.2).
+- Training: why it matters; induction, on-the-job and off-the-job training — advantages and disadvantages (2.1.3).
+- Main functional areas (operations, marketing, finance, human resources); tall and flat hierarchies, chains of command, spans of control; interpreting organisation charts; flexible working (home working, flexible hours); part-time vs full-time employees (2.2.1).
+- Functions of management: planning, organising, coordinating, commanding, controlling; advantages and disadvantages of delegation (2.2.2).
+- Leadership styles: autocratic, democratic, laissez-faire; recommending a style (2.2.3).
+- Downsizing and redundancy: reasons and choosing who to make redundant (2.2.4).
+- Trade unions: what they are and the benefits to members (2.2.5).
+- Communication: why it matters; methods and their advantages and disadvantages; internal and external; recommending a method; communication barriers, their causes, problems and how to reduce them (2.3).
 
 ## Notes
 
-### Organisation charts
+### Functional areas and organisation charts
+
+Most businesses are organised into four **main functional areas** (departments):
+- **Operations** — producing the goods or services.
+- **Marketing** — market research, the marketing mix, sales.
+- **Finance** — recording money, budgets, raising finance, paying wages and suppliers.
+- **Human resources (HR)** — recruitment, training, contracts, redundancies.
 
 An **organisation chart** shows the internal structure of a business: levels of hierarchy, who reports to whom, and the departments.
+
+<svg viewBox="0 0 600 300" role="img" aria-label="Organisation chart of a manufacturing business. The managing director is at the top; below are four functional managers: operations, marketing, finance and human resources. Below the operations manager are two supervisors, and below each supervisor are production workers. Labels show levels of hierarchy, the chain of command running down the chart, and the span of control of the managing director, which is four." style="max-width:100%;height:auto">
+<rect x="230" y="14" width="140" height="36" rx="5" fill="none" stroke="currentColor" stroke-width="2"/>
+<text x="300" y="37" text-anchor="middle" font-size="13" fill="currentColor">Managing Director</text>
+<line x1="300" y1="50" x2="300" y2="70" stroke="currentColor" stroke-width="1.5"/>
+<line x1="85" y1="70" x2="515" y2="70" stroke="currentColor" stroke-width="1.5"/>
+<line x1="85" y1="70" x2="85" y2="86" stroke="currentColor" stroke-width="1.5"/>
+<line x1="228" y1="70" x2="228" y2="86" stroke="currentColor" stroke-width="1.5"/>
+<line x1="372" y1="70" x2="372" y2="86" stroke="currentColor" stroke-width="1.5"/>
+<line x1="515" y1="70" x2="515" y2="86" stroke="currentColor" stroke-width="1.5"/>
+<rect x="30" y="86" width="110" height="36" rx="5" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<text x="85" y="109" text-anchor="middle" font-size="12" fill="currentColor">Operations</text>
+<rect x="173" y="86" width="110" height="36" rx="5" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<text x="228" y="109" text-anchor="middle" font-size="12" fill="currentColor">Marketing</text>
+<rect x="317" y="86" width="110" height="36" rx="5" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<text x="372" y="109" text-anchor="middle" font-size="12" fill="currentColor">Finance</text>
+<rect x="460" y="86" width="110" height="36" rx="5" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<text x="515" y="109" text-anchor="middle" font-size="12" fill="currentColor">Human resources</text>
+<line x1="85" y1="122" x2="85" y2="140" stroke="currentColor" stroke-width="1.5"/>
+<line x1="45" y1="140" x2="135" y2="140" stroke="currentColor" stroke-width="1.5"/>
+<line x1="45" y1="140" x2="45" y2="154" stroke="currentColor" stroke-width="1.5"/>
+<line x1="135" y1="140" x2="135" y2="154" stroke="currentColor" stroke-width="1.5"/>
+<rect x="10" y="154" width="70" height="32" rx="5" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<text x="45" y="175" text-anchor="middle" font-size="12" fill="currentColor">Supervisor</text>
+<rect x="100" y="154" width="70" height="32" rx="5" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<text x="135" y="175" text-anchor="middle" font-size="12" fill="currentColor">Supervisor</text>
+<line x1="45" y1="186" x2="45" y2="204" stroke="currentColor" stroke-width="1.5"/>
+<line x1="135" y1="186" x2="135" y2="204" stroke="currentColor" stroke-width="1.5"/>
+<rect x="10" y="204" width="70" height="32" rx="5" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<text x="45" y="225" text-anchor="middle" font-size="12" fill="currentColor">Workers</text>
+<rect x="100" y="204" width="70" height="32" rx="5" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<text x="135" y="225" text-anchor="middle" font-size="12" fill="currentColor">Workers</text>
+<line x1="175" y1="134" x2="570" y2="134" stroke="#2a7ab0" stroke-width="1.5" stroke-dasharray="4 3"/>
+<text x="375" y="152" text-anchor="middle" font-size="12" fill="#2a7ab0">span of control of the MD = 4 managers</text>
+<line x1="210" y1="215" x2="210" y2="275" stroke="currentColor" stroke-width="1.5"/>
+<polygon points="210,282 204,268 216,268" fill="currentColor"/>
+<text x="222" y="245" font-size="12" fill="currentColor">chain of command</text>
+<text x="222" y="261" font-size="12" fill="currentColor">(instructions pass down)</text>
+<text x="420" y="225" font-size="12" fill="currentColor">4 levels of hierarchy:</text>
+<text x="420" y="241" font-size="12" fill="currentColor">director → managers →</text>
+<text x="420" y="257" font-size="12" fill="currentColor">supervisors → workers</text>
+</svg>
+
+*A simple organisation chart: four functional areas under the managing director. Adding levels makes the structure taller; widening spans makes it flatter.*
 
 - **Hierarchy:** the levels of management, from highest to lowest.
 - **Chain of command:** the route through which decisions and instructions are passed down (and information up).
@@ -33,16 +80,24 @@ An **organisation chart** shows the internal structure of a business: levels of 
 | Slow communication; messages distorted | Managers may be overloaded; less supervision |
 | Senior managers far from workers | More delegation → workers more motivated |
 
-**Delegation:** giving a subordinate the authority to do tasks. Benefits: managers have time for important work; subordinates feel trusted and motivated (job enrichment). Risks: manager is still responsible; subordinate may lack skills; managers may fear losing control.
+**Reading a chart:** count the levels (hierarchy), count the boxes directly under one manager (span of control), follow the lines down (chain of command).
 
-### Roles in a business
+### Functions of management and delegation
 
-- **Directors:** responsible for strategy and long-term objectives.
-- **Managers:** responsible for a department; plan, organise, coordinate, command and control.
-- **Supervisors:** watch over workers and check that tasks are done.
-- **Workers (operatives):** carry out tasks.
+**Functions of management:** planning (setting objectives and deciding how to reach them), organising (arranging resources and people), coordinating (making departments work together), commanding (guiding and instructing staff), controlling (measuring performance against targets and correcting problems).
 
-**Functions of management:** planning (setting objectives), organising (resources), coordinating (making departments work together), commanding (guiding and instructing staff), controlling (measuring performance against targets).
+**Delegation:** giving a subordinate the authority to do tasks.
+
+| Advantages | Disadvantages |
+|---|---|
+| Managers have time for more important work (planning) | Manager is still responsible if the task goes wrong |
+| Subordinates feel trusted → motivated (job enrichment) | Subordinate may lack the skills or experience |
+| Decisions made faster by the people closest to the problem | Managers may fear losing control; work may take longer at first |
+
+### Flexible working
+
+- **Home working** (remote working): employees work from home some or all of the time. Business: saves office space and costs, wider choice of employees; but harder to supervise and communicate, needs IT. Employee: no travel time or cost; but can feel isolated.
+- **Flexible hours** (flexitime): employees choose their start and finish times within limits. Helps employees with family commitments → better motivation, lower labour turnover; but harder to arrange meetings and cover busy times.
 
 ### Leadership styles
 
@@ -73,11 +128,23 @@ Process:
 | Advantages | Cheaper and quicker; person already known; motivates staff (promotion); less induction | Wider choice of candidates; new ideas and skills |
 | Disadvantages | Narrow choice; no new ideas; creates another vacancy; jealousy | More expensive (advertising, agencies); slower; longer induction; risk of unknown person |
 
-External methods: local newspapers, specialist magazines, recruitment agencies, government job centres, online job websites and social media.
+External methods of advertising: local newspapers, specialist magazines, **employment (recruitment) agencies** (find and shortlist candidates for a fee), government job centres, and **online recruitment** (job websites, the business's own website, social media — cheap and reaches many people, but may bring too many unsuitable applicants).
+
+**Selection methods:**
+
+| Method | Purpose |
+|---|---|
+| CV / résumé | Candidate's own summary of qualifications and experience |
+| Application form | Same questions for every applicant → easy to compare |
+| References | Former employer or teacher confirms the candidate's honesty and ability |
+| Testing / assessment centres | Skills, aptitude or personality tests; at an assessment centre candidates do group tasks and role plays over a day |
+| Interviews | Face-to-face or online questions; check personality, communication and fit with the team |
+
+**Recommending who to employ:** compare each candidate with the **person specification** — qualifications, experience, skills needed for the job — and the business's situation (e.g. a candidate with management experience for a new branch manager).
 
 **Part-time vs full-time:**
 - Part-time: flexible cover for busy times; lower total wages; easier to adjust staffing — but less commitment, harder to communicate with, more workers to train.
-- Full-time: more commitment and continuity — but less flexible, higher cost.
+- Full-time: more commitment and continuity; easier to communicate with and train — but less flexible, higher cost.
 
 ### Training
 
@@ -87,31 +154,60 @@ External methods: local newspapers, specialist magazines, recruitment agencies, 
 | On-the-job | Trained by watching/working with an experienced worker at the workplace | Cheap; work still done; specific to the job | Bad habits copied; trainer's output falls |
 | Off-the-job | Training away from the workplace, e.g. college course, training centre | Wider skills; expert trainers; may motivate | Expensive; work time lost; trained staff may leave for better jobs |
 
-### Reducing the workforce
+### Reducing the size of the workforce
 
-- **Dismissal:** being sacked for unsatisfactory work or behaviour (e.g. theft, repeated lateness). Not the employer's fault.
-- **Redundancy:** worker loses their job because they are no longer needed — not their fault (e.g. factory closes, automation, falling demand). Usually given redundancy payment.
-- Choosing who: voluntary redundancy, early retirement, last-in-first-out, or by skills/performance. Must be fair and legal.
-- Effects: lower costs; but survivors' morale and security fall; bad publicity.
+- **Downsizing:** reducing the number of employees in a business.
+- **Reasons:** automation (machines replace workers), reduced demand for products, need to lower costs (e.g. after falling profits).
+- **Redundancy:** an employee loses their job because they are no longer needed — not because of anything they did wrong. Usually given a redundancy payment.
+- **Dismissal** is different: the employee is sacked for unsatisfactory work or behaviour (e.g. theft, repeated lateness).
+- **Recommending who to make redundant:** compare employees on skills needed in future, performance/appraisal record, length of service (e.g. last-in-first-out), flexibility, attendance; or ask for volunteers first. The choice must be fair and legal (no discrimination).
+- Effects: lower costs; but the remaining employees' morale and security fall; bad publicity.
+
+### Employment contracts
+
+An **employment contract** is a legal agreement between employer and employee. Main contents (syllabus): **duties and responsibilities**, **working hours**, **holiday entitlement**, **sick pay** (also usually pay, start date and notice period).
+
+| Benefits for the employer | Benefits for the employee |
+|---|---|
+| Clear what the employee must do → fewer misunderstandings | Security: knows pay, hours and holidays |
+| States the notice employees must give → time to fill the vacancy | Legal protection: can take the employer to court if the contract is broken |
+| Can dismiss an employee who does not meet the contract without being sued for unfair dismissal | Knows what is expected → less stress |
 
 ### Legal controls over employment
 
-Protect workers against: **unfair dismissal**, **discrimination** (gender, race, religion, age, disability), unsafe conditions (**health and safety** law), very low pay (**minimum wage**). Contracts of employment set out pay, hours, duties. Effects on business: higher costs (training, equipment, wages), but better motivated staff and a good reputation.
+| Legal control | Protects employees from… | Effect on employers |
+|---|---|---|
+| Unfair dismissal | Being sacked without a fair reason or procedure | Must follow fair procedures and keep records; may pay compensation |
+| Discrimination | Being treated unfairly because of gender, race, religion, age, disability | Must recruit, pay and promote fairly; wider pool of talent |
+| Health and safety | Unsafe working conditions | Costs of training, equipment and checks; fewer accidents and days lost |
+| Legal minimum wage | Very low pay | Higher wage costs, especially for unskilled workers; may improve motivation |
+
+Overall effects: higher costs for employers, but better-motivated employees, lower labour turnover and a good reputation.
 
 ### Communication
 
 **Effective communication** = exchange of information between people that is understood. Elements: **sender → message → medium → receiver → feedback**.
-- Internal (within the business) vs external (with customers, suppliers, government).
-- One-way (no feedback) vs two-way (feedback).
 
-| Method | Examples | Advantages | Disadvantages |
-|---|---|---|---|
-| Verbal | Meetings, phone calls, video calls | Immediate feedback; body language helps | No permanent record; may be misunderstood |
-| Written | Letters, reports, notices, email, text | Permanent record; can be detailed | Slow feedback; may be ignored; too long |
-| Visual | Charts, diagrams, videos, posters | Clear, attractive, easy to understand data | Needs explanation; can be misread |
-| Electronic | Email, intranet, messaging apps | Fast; reaches many people at once | Information overload; needs equipment; security |
+**Why communication is important:** employees know what to do (fewer mistakes, less waste); departments coordinate; decisions are made on correct information; employees feel involved (motivation); customers and suppliers receive the right information (orders, complaints).
 
-**Barriers and solutions:**
+- **Internal** communication: within the business (managers and employees). **External**: with people outside (customers, suppliers, banks, government).
+
+| Method | Advantages | Disadvantages |
+|---|---|---|
+| Meetings — face-to-face | Immediate feedback; body language; good for discussion and sensitive news | Time-consuming; hard to gather everyone; no record unless minutes are taken |
+| Meetings — virtual (video call) | People in different places/countries can join; saves travel time and cost | Needs reliable internet and equipment; harder to read body language |
+| Email | Fast; can send to many people at once; permanent record; attachments | Information overload; may be ignored; no immediate feedback; tone misread |
+| Text messages | Very fast; read quickly on mobiles; good for short urgent messages | Only short messages; no detail; personal phone numbers needed |
+| Social media | Reaches many customers instantly (external); two-way; cheap | Negative comments spread fast; not suitable for confidential messages |
+| Phone calls (incl. mobile) | Immediate two-way; personal; quick | No written record; may not reach the person |
+| Letters | Formal; permanent record; legal documents (e.g. contracts) | Slow; costly to post; no immediate feedback |
+| Posters and noticeboards | Seen by everyone in the workplace; cheap; permanent reminder | May not be read; easily ignored; cannot check understanding |
+
+**Recommending a method:** consider urgency, how many people, whether feedback is needed, whether a record is needed, cost, and whether the message is confidential.
+
+**Communication barriers** — examples and reasons: jargon, a message that is too long, the wrong medium, a long chain of command, the receiver not listening, technology failures. **Problems caused:** mistakes and waste, slow decisions, low motivation, lost orders and dissatisfied customers.
+
+**Barriers and how to reduce or remove them:**
 
 | Barrier | Solution |
 |---|---|
@@ -139,6 +235,8 @@ Protect workers against: **unfair dismissal**, **discrimination** (gender, race,
 | Redundancy | When an employee is no longer needed and so loses their job, not due to any aspect of their work being unsatisfactory |
 | Trade union | A group of workers who have joined together to ensure their interests are protected |
 | Effective communication | The exchange of information between people or groups, with feedback |
+| Downsizing | Reducing the number of employees in a business |
+| Employment contract | A legal agreement between an employer and an employee listing the rights and responsibilities of both |
 
 ## Worked examples
 
@@ -153,7 +251,7 @@ Job description (1); person specification (1). (Also accept application form, CV
 - Cheaper and faster (K): no need to pay for job advertisements or an agency (App), so the fifth shop can open sooner and costs are kept low (An).
 - Candidate already known (K): Marta has seen Luis's work for 6 years and he knows the repair procedures (App), so there is less risk of appointing the wrong person and less induction training is needed (An). Accept also: motivates other technicians who see a promotion route.
 
-**Q3. Marta uses an autocratic leadership style. Do you think she should change to a democratic style as the business grows? Justify your answer. [6]**
+**Q3. Marta uses an autocratic leadership style. Do you think she should change to a democratic style as the business grows? Justify your answer. [8]** *(2 K + 2 App + 2 An + 2 Ev)*
 
 - Autocratic: Marta makes all decisions (K). Quick decisions and consistent standards across shops (An). But with five shops she cannot be everywhere, so decisions in other shops wait for her, and skilled technicians may feel undervalued (App/An).
 - Democratic: involves staff and delegates (K). Skilled technicians are likely to have good ideas about repairs; delegation to shop managers lets each shop respond quickly to customers, and greater responsibility motivates (Herzberg) (App/An). Risk: slower decisions and some managers may make mistakes.
@@ -175,7 +273,7 @@ Job description (1); person specification (1). (Also accept application form, CV
 3. Outline two disadvantages of a tall organisational structure. [4]
 4. Explain two reasons why a supermarket might employ part-time workers. [6]
 5. A factory manager needs to tell 300 workers about a new safety rule. Explain two suitable methods of communication. [6]
-6. A furniture factory must reduce its workforce by 20 because of falling demand. Should it ask for voluntary redundancies or choose workers based on performance? Justify your answer. [6]
+6. A furniture factory must reduce its workforce by 20 because of falling demand. Should it ask for voluntary redundancies or choose workers based on performance? Justify your answer. [8]
 
 <details><summary>Answers</summary>
 

@@ -1,114 +1,142 @@
-# Exam format and mark scheme
+# Exam format and mark scheme: Paper 2
 
-> **In the exam:** Cambridge IGCSE English First Language 0500 has two papers, each 2 hours and 80 marks, each worth 50% of the grade. Paper 1 tests reading (with some marks for writing). Paper 2 tests writing (with some marks for reading in Section A). Every question type below appears on every paper, so knowing the format is worth marks in itself.
+> **In the exam:** The January mock is the **whole of Paper 2 – Directed Writing and Composition** of Cambridge IGCSE (9–1) First Language English **0990** (2 hours, 80 marks, 50% of the qualification). 0990 sits exactly the same papers as 0500; only the grading (9–1 instead of A*–G) differs, so any **0500 Paper 2 past paper (0500/21, 22 or 23)** is valid practice. You answer two questions: Section A (directed writing) and one Section B composition. Paper 1 (Reading) is **not** in the mock.
 
 ## What you need to know
 
-The syllabus assesses five **Reading** objectives and five **Writing** objectives.
+Paper 2 is mainly a writing paper, but Section A also tests reading.
 
 - **R1** Demonstrate understanding of explicit meanings
 - **R2** Demonstrate understanding of implicit meanings and attitudes
 - **R3** Analyse, evaluate and develop facts, ideas and opinions, using appropriate support from the text
-- **R4** Demonstrate understanding of how writers achieve effects and influence readers
+- **R4** Demonstrate understanding of how writers achieve effects and influence readers *(only in the June 2027 Question 1(a))*
 - **R5** Select and use information for specific purposes
 - **W1** Articulate experience and express what is thought, felt and imagined
-- **W2** Organise and structure ideas and opinions for deliberate effect
+- **W2** Organise and structure facts, ideas and opinions for deliberate effect
 - **W3** Use a range of vocabulary and sentence structures appropriate to context
-- **W4** Use register appropriate to context
+- **W4** Use register appropriate to context (2027 wording: *use language appropriate to purpose and to engage the audience* – the skill is the same)
 - **W5** Make accurate use of spelling, punctuation and grammar
 
 ## Notes
 
-### Paper 1 – Reading (2 hours, 80 marks)
+### Paper 2 in the past papers you will practise with (2020–2026 format)
 
-You get a **reading booklet insert** with three texts (Text A, Text B, Text C) and a question paper. Answer **all** questions.
-
-| Question | Text | What you do | Marks | Suggested time |
+| Section | What you do | Marks | Length | Time |
 |---|---|---|---|---|
-| **Q1** short answers | Text A | Short comprehension questions: find facts, explain in your own words, show what is implied | 15 | 20 min |
-| **Q1** summary (last part) | Text B | Continuous summary of a set topic, own words, **no more than 120 words** | 15 (10 reading + 5 writing) | 25 min |
-| **Q2** short answers | Text C | Find words that carry an idea; explain phrases in your own words | 10 | 15 min |
-| **Q2** writer's effect | Text C | Choose words/phrases from **two** given paragraphs and explain meaning and effect (about 200–300 words) | 15 | 25 min |
-| **Q3** extended response | Text C | Write a letter, report, journal, speech, interview or article using and developing ideas from Text C (250–350 words) | 25 (15 reading + 10 writing) | 35 min |
+| **A: Directed writing** (compulsory, Question 1) | Read **one or two texts** (650–750 words in total, printed in an insert). Write a discursive, argumentative or persuasive **speech, letter or article** that uses and **evaluates** the ideas in the text(s) and gives your own view | **40** = 15 reading (R1, R2, R3, R5) + 25 writing (W1–W5) | about 250–350 words | about 1 hour |
+| **B: Composition** (Questions 2–5, answer **one**) | Two **descriptive** titles and two **narrative** titles | **40** = 16 content and structure (W1, W2) + 24 style and accuracy (W3, W4, W5) | about 350–450 words | about 1 hour |
 
-Total: Q1 = 30, Q2 = 25, Q3 = 25. The exact sub-question letters (a), (b), (c)… can vary between series, so read the front page and the question paper carefully.
+No dictionaries. You answer in the question paper booklet.
 
-### Paper 2 – Directed Writing and Composition (2 hours, 80 marks)
+### What changes in June 2027 (flag: not in your mock)
 
-| Section | What you do | Marks | Length | Suggested time |
-|---|---|---|---|---|
-| **A: Directed writing** (compulsory) | Read **two** texts on the same topic; write an argumentative or discursive piece (letter, article or speech) that evaluates the ideas in both | 40 (15 reading + 25 writing) | 250–350 words | 1 hour |
-| **B: Composition** (choose **one** of four) | Two **descriptive** titles and two **narrative** titles | 40 (16 content and structure + 24 style and accuracy) | 350–450 words | 1 hour |
+Cambridge revised the syllabus for first exams in **June 2027**. Total marks (80) and time (2 hours) do not change. Section B does not change (only small rewording of the mark scheme). Section A does:
 
-### How the mark schemes work (plain English)
+| | Past papers (your mock) | From June 2027 |
+|---|---|---|
+| Reading texts | 1–2 texts, 650–750 words | 1–2 texts, **550–650 words** |
+| Questions | one task, Question 1 [40] | **1(a)** [5] + **1(b)** [35] |
+| 1(a) | – | "Use your own words to **evaluate** [a person]'s **attitude** to … Give details from the text to justify your answer." Tests R3, R4 |
+| Forms | speech, letter, article | speech, letter, article **or report** |
+| Reading marks | 15 | 5 in 1(a) + **10** in 1(b) |
+| Writing marks | 25 | 25 (unchanged) |
 
-Examiners mark longer answers with **levels**: they read the whole answer, decide which level description fits best, then choose a mark inside that level. You can't "collect" marks for features; the overall quality decides.
+So: everything you practise for the mock still counts in June. For June you add a short 1(a) answer (about 10 minutes) and the report form. Both are taught in the directed-writing sessions.
 
-**Short-answer questions (Q1, Q2 short parts)** use a point-based mark scheme: one mark per correct idea. "Own words" questions give no mark if you just copy key words.
+<svg viewBox="0 0 640 300" role="img" aria-label="Paper 2 structure: past papers compared with June 2027" style="max-width:100%;height:auto"><text x="165" y="30" text-anchor="middle" font-size="14" font-weight="bold" fill="currentColor">Past papers · January mock</text><text x="475" y="30" text-anchor="middle" font-size="14" font-weight="bold" fill="currentColor">From June 2027</text><rect x="20" y="45" width="290" height="135" rx="8" fill="none" stroke="currentColor"/><text x="32" y="70" font-size="13" font-weight="bold" fill="currentColor">Section A · Directed writing · 40</text><text x="32" y="95" font-size="13" fill="currentColor">1–2 texts (650–750 words)</text><text x="32" y="118" font-size="13" fill="currentColor">Speech, letter or article</text><text x="32" y="141" font-size="13" fill="currentColor">About 250–350 words</text><text x="32" y="164" font-size="13" fill="currentColor">15 reading + 25 writing</text><rect x="330" y="45" width="290" height="135" rx="8" fill="none" stroke="#2a7ab0" stroke-width="2"/><text x="342" y="70" font-size="13" font-weight="bold" fill="currentColor">Section A · Directed writing · 40</text><text x="342" y="95" font-size="13" fill="currentColor">1–2 texts (550–650 words)</text><text x="342" y="118" font-size="13" fill="#2a7ab0">1(a) evaluate an attitude · 5</text><text x="342" y="141" font-size="13" fill="#2a7ab0">1(b) speech, letter, article, report</text><text x="342" y="164" font-size="13" fill="currentColor">250–350 words · 10 R + 25 W</text><rect x="20" y="195" width="290" height="90" rx="8" fill="none" stroke="currentColor"/><text x="32" y="220" font-size="13" font-weight="bold" fill="currentColor">Section B · Composition · 40</text><text x="32" y="243" font-size="13" fill="currentColor">4 titles: 2 descriptive, 2 narrative</text><text x="32" y="266" font-size="13" fill="currentColor">350–450 words · 16 C&amp;S + 24 S&amp;A</text><rect x="330" y="195" width="290" height="90" rx="8" fill="none" stroke="currentColor"/><text x="342" y="220" font-size="13" font-weight="bold" fill="currentColor">Section B · Composition · 40</text><text x="342" y="243" font-size="13" fill="currentColor">Unchanged</text><text x="342" y="266" font-size="13" fill="currentColor">350–450 words · 16 C&amp;S + 24 S&amp;A</text></svg>
 
-**Summary – reading (10 marks):** top level = you include a wide range of relevant ideas, clearly understood, focused on the question. Lower levels = few ideas, some irrelevant, or copied without showing understanding.
+*Paper 2 at a glance: what you practise for the mock (left) and what changes in June 2027 (blue).*
 
-**Summary – writing (5 marks):** top level = concise, well organised, in your own words, fluent. Low level = lifted phrases, lists, over the word limit, rambling.
+### How Paper 2 is marked
 
-**Writer's effect (15 marks):** top level = you choose precise, interesting words, explain their meaning and the *specific* effect on the reader, and show how the images work together (the overall impression). Middle level = sensible choices, meanings explained, effects general ("makes it vivid"). Low level = long quotes, meanings only, or devices named with no explanation.
+All four marks you get are **level marks**: the examiner reads the whole answer, picks the level description that fits best, then a mark inside that level. You do not "collect" marks for features; the overall quality decides.
 
-**Extended response Q3 (15 reading + 10 writing):** top reading = you use many ideas from the text, develop them (draw inferences, go beyond the surface), and stay in role. Top writing = the right voice for the audience, well-structured, varied and accurate language.
+| Mark | Out of | Levels and mark bands |
+|---|---|---|
+| Section A reading (past papers) | 15 | 6 levels: 13–15 · 10–12 · 7–9 · 5–6 · 3–4 · 1–2 |
+| Section A writing | 25 | 6 levels: 22–25 · 18–21 · 14–17 · 10–13 · 6–9 · 1–5 |
+| 2027 only: 1(a) reading | 5 | 3 levels: 4–5 · 2–3 · 1 |
+| 2027 only: 1(b) reading | 10 | 5 levels: 9–10 · 7–8 · 5–6 · 3–4 · 1–2 |
+| Section B content and structure | 16 | 6 levels: 14–16 · 11–13 · 8–10 · 5–7 · 3–4 · 1–2 |
+| Section B style and accuracy | 24 | 6 levels: 21–24 · 17–20 · 13–16 · 9–12 · 5–8 · 1–4 |
 
-**Directed writing (15 reading + 25 writing):** top reading = you *evaluate* the ideas in both texts (judge how strong or convincing they are), not just repeat them, and you build a clear argument. Top writing = confident, persuasive style, register exactly right for the audience, carefully paragraphed, highly accurate.
+What lifts you to the top levels, in plain words:
+- **Section A reading:** you **evaluate** ideas (explicit and implicit) from the text(s) instead of repeating them, and blend them into your own developed argument.
+- **Section A writing:** an effective style, a structure that helps the reader, precise vocabulary, the right register for the audience, almost no errors.
+- **Section B content and structure:** an engaging, well-developed piece with a deliberate structure; for description a convincing overall picture, for narrative a well-developed plot with characterisation and a climax.
+- **Section B style and accuracy:** precise vocabulary and varied sentences chosen for effect, language that engages the reader, almost no errors.
 
-**Composition (16 + 24):** top content and structure = an original, engaging piece with a deliberate structure (narrative: tension, credible characters, a satisfying ending; descriptive: a vivid, developed picture without turning into a story). Top style and accuracy = precise and ambitious vocabulary, varied sentences used for effect, almost no errors.
+### Command words you will meet in Paper 2
 
-### Key principle
+| Word | What it asks |
+|---|---|
+| **Evaluate** | Judge the quality, importance or value of something (how convincing, reliable, fair) |
+| **Justify** | Support your judgement with evidence or argument (details from the text) |
+| **Outline** | Set out the main points briefly |
+| **Explain** | Make clear why or how, supported with evidence |
+| **Describe** | Give the characteristics and main features (Section B descriptive titles) |
 
-Each long answer is marked for **what** you say (reading/content) and **how** you say it (writing/style). Plan for both.
+### Timing plan for the mock (120 minutes)
+
+| Minutes | Step |
+|---|---|
+| 0–10 | Section A: read the task first (form, audience, purpose, bullets), then the text(s), annotating |
+| 10–20 | Plan Section A |
+| 20–52 | Write Section A (about 300–350 words) |
+| 52–60 | Check Section A |
+| 60–67 | Section B: read all four titles, choose, plan |
+| 67–110 | Write Section B (about 400 words) |
+| 110–120 | Proofread Section B |
+
+Some students prefer to write the composition first while fresh. Either order is allowed; the key is to stop Section A at 60 minutes.
 
 ## Worked examples
 
-**1. Which question would this be, and how many marks?** "Write a summary of the dangers faced by deep-sea divers, according to Text B. Your summary should not be more than 120 words." [15]
+**1. Split the marks.** A past-paper task says: "Write a speech… Up to 15 marks are available for the content of your answer and up to 25 marks for the quality of your writing." [2]
 
-Model answer: Paper 1, the summary part of Question 1. 10 marks for selecting relevant ideas (Reading), 5 marks for writing concisely in your own words (Writing).
-*Why:* knowing the split tells you that half-copying the text costs you the writing marks, even if every idea is correct.
+Model answer: 15 marks for reading (how well you select and evaluate ideas from the texts) and 25 for writing (style, structure, vocabulary, register, accuracy).
+*Why:* a beautifully written speech that only repeats the texts still loses most of the 15.
 
-**2. A student writes 600 words for the Section B composition and makes many careless errors. Which marks suffer?** [2]
+**2. A student writes 650 words for Section B with many careless errors. Which marks suffer?** [2]
 
-Model answer: Style and accuracy (out of 24) suffers because of the errors (W5); the excessive length risks loose structure and loss of control (W2), and leaves less time to check.
-*Why:* length is guidance, not a target; examiners reward control, not quantity.
+Model answer: Style and accuracy (/24) suffers because of the errors (W5); the excessive length risks loose structure (W2, content and structure /16) and leaves no time to proofread.
+*Why:* length is guidance, not a target; examiners reward control.
 
-**3. Explain the difference between R1 and R2 using an example.** [2]
+**3. Is this a June 2027 question or a past-paper question?** "Use your own words to evaluate the coach's attitude to winning. Give details from the text to justify your answer. [5]" [1]
 
-Model answer: R1 is explicit meaning – the text says "the village had no electricity". R2 is implicit – the text says "children did homework by candlelight", from which you infer there was no electricity and that life was hard.
+Model answer: June 2027 – it is the new Question 1(a). Past papers have only one Section A task worth 40.
 
 ## Common mistakes
 
-- Spending too long on Q1 and rushing Q3, which is worth 25 marks.
-- Writing a summary in note form or bullet points – it must be continuous prose.
-- Going over 120 words in the summary; anything beyond the limit is ignored and concision is lost.
-- In Paper 2 Section A, repeating ideas from the texts without evaluating them – this caps your reading mark.
-- Choosing a descriptive title and then writing a story (or vice versa).
-- Forgetting the form and audience: no greeting in a letter, no sense of an audience in a speech.
+- Spending 75 minutes on Section A and rushing the composition (both are worth 40).
+- Repeating ideas from the texts without evaluating them – this caps the reading mark.
+- Forgetting the form and audience: no greeting in a letter, no sense of a listener in a speech.
+- Choosing a descriptive title and then writing a story (or the reverse).
+- Writing far more than the suggested length and running out of checking time.
+- Practising with old Paper 1 questions for this mock – the mock is Paper 2 only.
 
 ## Practice questions
 
-1. How many texts are in the Paper 1 insert, and which question is based on Text C? [2]
-2. State the word guidance for (a) the summary, (b) Q3, (c) directed writing, (d) composition. [4]
-3. In Paper 2 Section A, how are the 40 marks split? [2]
-4. Which assessment objective is tested most directly by the writer's effect question? [1]
-5. Name two possible forms for Q3. [2]
-6. A student chooses a descriptive title and writes 400 words describing a storm, with a short plot at the end. What risk do they take? [2]
-7. Draw your own timing plan for Paper 1 that adds up to 120 minutes. [3]
+1. How many questions do you answer in Paper 2, and from which sections? [2]
+2. State the word guidance for (a) directed writing, (b) composition. [2]
+3. In past-paper Section A, how are the 40 marks split, and which assessment objectives does each part test? [3]
+4. Name the three forms used in past-paper Section A and the extra form possible from June 2027. [2]
+5. What are the two marks in Section B, and out of how much is each? [2]
+6. Describe the new Question 1(a) for June 2027 in one sentence. [2]
+7. Write your own timing plan for Paper 2 that adds up to 120 minutes. [2]
 
 <details><summary>Answers</summary>
 
-1. Three texts (A, B, C); Q2 and Q3 are both based on Text C.
-2. (a) no more than 120 words; (b) 250–350 words; (c) 250–350 words; (d) 350–450 words.
-3. 15 marks for reading (selecting and evaluating ideas from the texts) and 25 marks for writing.
-4. R4 – understanding how writers achieve effects.
-5. Any two: letter, report, journal, speech, interview, article.
-6. The response may drift into narrative; descriptive writing should focus on creating atmosphere and detail, so a plot-driven ending can lower the content and structure mark. A small amount of movement is fine if description dominates.
-7. Example: 5 min read the insert and questions · Q1 short answers 20 · summary 25 · Q2 short answers 15 · writer's effect 25 · Q3 30. Total 120 (keep the last minutes of Q3 for checking).
+1. Two: Question 1 in Section A (compulsory) and one of Questions 2–5 in Section B.
+2. (a) about 250–350 words; (b) about 350–450 words.
+3. 15 reading (R1, R2, R3, R5) + 25 writing (W1–W5).
+4. Speech, letter, article; from 2027 also a report.
+5. Content and structure /16; style and accuracy /24.
+6. A 5-mark question asking you to evaluate a person's attitude in an extract, in your own words, with details from the text to justify it.
+7. Example: Section A 60 (10 read, 10 plan, 32 write, 8 check) + Section B 60 (7 choose and plan, 43 write, 10 proofread).
 
 </details>
 
 ## Plan for this hour
 
-10 min read the tables above · 15 min make a one-page "exam map" of both papers from memory, then check it · 20 min practice questions · 10 min read the level descriptions again and write, in your own words, what a top answer needs for each question · 5 min note anything unclear in your error log.
+10 min read the two format tables and the diagram · 10 min make a one-page "Paper 2 map" from memory, then check it · 15 min read the mark-band table and, in your own words, write what a top answer needs for each of the four marks · 20 min practice questions · 5 min note what you are unsure about in your error log.

@@ -15,13 +15,13 @@
     {
       "lvl": 1,
       "marks": 2,
-      "q": "(a) Triangle PQR has PQ = 5 cm, angle PQR = 40° and QR = 7 cm.\nTriangle XYZ has XY = 5 cm, angle XYZ = 40° and YZ = 7 cm.\nWrite down the condition that shows the triangles are congruent. [1]\n(b) Explain why two triangles with the same three angles are not necessarily congruent. [1]",
+      "q": "(a) Write down the order of rotational symmetry of a parallelogram. [1]\n(b) A prism has a cross-section that is a regular pentagon. How many planes of symmetry does the prism have? [1]",
       "ms": [
-        "(a) B1: SAS (two sides and the included angle)",
-        "(b) B1: they are similar but can be different sizes (one can be an enlargement of the other)"
+        "(a) B1: 2",
+        "(b) B1: 6"
       ],
-      "model": "(a) SAS: two sides and the angle between them are equal.\n(b) Equal angles only make the triangles similar; one could be an enlargement of the other, so the sides need not be equal.",
-      "tip": "AAA is a test for similarity, not congruence."
+      "model": "(a) A parallelogram looks the same after a half turn, so the order is 2 (it has no lines of symmetry).\n(b) 5 planes along the length (one through each line of symmetry of the pentagon) + 1 plane across the middle = 6.",
+      "tip": "For a prism: planes of symmetry = lines of symmetry of the cross-section + 1."
     },
     {
       "lvl": 2,

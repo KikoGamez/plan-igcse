@@ -1,0 +1,50 @@
+{
+  "id": "fr-r1-12",
+  "questions": [
+    {
+      "type": "mcq",
+      "q": "Complete: J'ai décidé ___ apprendre le japonais.",
+      "options": [
+        "à",
+        "de",
+        "d'",
+        "—"
+      ],
+      "answer": 2,
+      "why": "décider de + infinitive; de becomes d' before a vowel."
+    },
+    {
+      "type": "mcq",
+      "q": "You hear: « Je viens de rentrer du collège. » What does it mean?",
+      "options": [
+        "I am going to come home from school.",
+        "I have just come home from school.",
+        "I come home from school every day.",
+        "I came from school by bus."
+      ],
+      "answer": 1,
+      "why": "venir de + infinitive = to have just done something."
+    },
+    {
+      "type": "mcq",
+      "q": "Answer the question « Tu as donné les clés à ton père ? » with two pronouns.",
+      "options": [
+        "Oui, je lui les ai données.",
+        "Oui, je les lui ai données.",
+        "Oui, je les ai lui données.",
+        "Oui, je leur les ai donnés."
+      ],
+      "answer": 1,
+      "why": "Order: le/la/les before lui/leur; données agrees with les (= les clés, fem. pl.) placed before avoir."
+    },
+    {
+      "type": "short",
+      "q": "Translate into French: After having eaten, we went to the cinema.",
+      "model": "Après avoir mangé, nous sommes allés au cinéma.",
+      "points": [
+        "après avoir + past participle (mangé)",
+        "nous sommes allés (être verb, agreement)"
+      ]
+    }
+  ]
+}

@@ -3,15 +3,15 @@
   "questions": [
     {
       "type": "mcq",
-      "q": "Aqueous bromine is shaken with an alkene. What is the colour change?",
+      "q": "Which compound is unsaturated?",
       "options": [
-        "colourless to orange",
-        "orange to colourless",
-        "orange to clear brown",
-        "no change; stays orange"
+        "CH₄",
+        "C₂H₆",
+        "C₃H₆",
+        "C₂H₅OH"
       ],
-      "answer": 1,
-      "why": "Bromine adds across the C=C, so the orange colour disappears; an alkane would stay orange."
+      "answer": 2,
+      "why": "C₃H₆ (propene) has a C=C double bond, so not all carbon–carbon bonds are single. The others have only single bonds."
     },
     {
       "type": "mcq",
@@ -27,23 +27,35 @@
     },
     {
       "type": "mcq",
-      "q": "Which is the repeat unit of the addition polymer made from propene, CH₂=CHCH₃?",
+      "q": "Going up the fractionating column, what happens to the chain length and boiling point of the fractions?",
       "options": [
-        "–CH₂–CH(CH₃)–",
-        "–CH₂=CH(CH₃)–",
-        "–CH₂–CH₂–CH₂–",
-        "–CH=CH–CH₃–"
+        "chain length increases, boiling point increases",
+        "chain length decreases, boiling point decreases",
+        "chain length decreases, boiling point increases",
+        "chain length increases, boiling point decreases"
       ],
-      "answer": 0,
-      "why": "The C=C becomes C–C in the main chain and the CH₃ group becomes a side group."
+      "answer": 1,
+      "why": "Small molecules with low boiling points rise to the top; long chains with high boiling points condense near the bottom."
+    },
+    {
+      "type": "mcq",
+      "q": "What is the name of CH₂=CHCH₂CH₃?",
+      "options": [
+        "butane",
+        "but-2-ene",
+        "but-1-ene",
+        "propene"
+      ],
+      "answer": 2,
+      "why": "Four carbons and a C=C starting at carbon 1 (numbering from the end nearer the double bond): but-1-ene."
     },
     {
       "type": "short",
-      "q": "Write the balanced symbol equation for the complete combustion of ethanol.",
-      "model": "C₂H₅OH + 3O₂ → 2CO₂ + 3H₂O",
+      "q": "State what is meant by a hydrocarbon, and name the main constituent of natural gas.",
+      "model": "A hydrocarbon is a compound that contains hydrogen and carbon only. Natural gas is mainly methane.",
       "points": [
-        "products CO₂ and H₂O only",
-        "balanced: 3O₂, 2CO₂, 3H₂O"
+        "hydrogen and carbon only",
+        "methane"
       ]
     }
   ]

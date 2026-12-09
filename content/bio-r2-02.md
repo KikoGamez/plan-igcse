@@ -47,6 +47,6 @@ Marking happens next session, with the mark scheme and the examiner report for *
 Last check before starting the timer (mostly the sciences still to come, plus Biology links that appear in mixed questions):
 - Physics: speed = distance ÷ time; F = ma; W = mg; work done = F × d; P = W ÷ t; V = IR; P = IV; ρ = m ÷ V; v = fλ; efficiency = useful output ÷ total input × 100 %.
 - Chemistry: amount of substance (mol) = mass (g) ÷ molar mass (g/mol); 1 mol of any gas = 24 dm³ at r.t.p. (1 dm³ = 1000 cm³); concentration can be measured in g/dm³.
-- Carbon cycle links: photosynthesis removes CO₂; respiration, decomposition and combustion return it.
-- Energy transfer in food chains is inefficient: energy lost as heat from respiration, in uneaten parts, in egestion.
-- Antibiotics kill bacteria but do not affect viruses; antibiotic resistance develops by natural selection.
+- Biology links that appear in mixed questions: respiration releases energy (never "makes" it); photosynthesis 6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂; diffusion is a net movement down a concentration gradient.
+- Antibiotic-resistant bacteria develop by natural selection: mutation → non-resistant killed → resistant survive, reproduce and pass on the allele.
+- If a Biology part you meet is on food chains, the carbon cycle, ecosystems or drugs, it is outside your mock list: note it and move on.

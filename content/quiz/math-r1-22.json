@@ -1,0 +1,51 @@
+{
+  "id": "math-r1-22",
+  "questions": [
+    {
+      "type": "mcq",
+      "q": "Rounding each number to 1 significant figure, which is the best estimate of 38.7 × 0.493 ÷ 2.13?",
+      "options": [
+        "10",
+        "9.5",
+        "8",
+        "20"
+      ],
+      "answer": 0,
+      "why": "40 × 0.5 ÷ 2 = 10. Each number must be rounded to 1 s.f. and the rounded calculation shown."
+    },
+    {
+      "type": "mcq",
+      "q": "A calculator shows that a journey took 2.4 hours. How long is this?",
+      "options": [
+        "2 h 4 min",
+        "2 h 40 min",
+        "2 h 24 min",
+        "2 h 14 min"
+      ],
+      "answer": 2,
+      "why": "0.4 × 60 = 24 minutes, so 2 hours 24 minutes."
+    },
+    {
+      "type": "mcq",
+      "q": "Write 8.35 p.m. using the 24-hour clock.",
+      "options": [
+        "08 35",
+        "20 35",
+        "18 35",
+        "22 35"
+      ],
+      "answer": 1,
+      "why": "For p.m. times add 12 to the hours: 8 + 12 = 20, so 20 35."
+    },
+    {
+      "type": "short",
+      "q": "It is 10 15 in London. Singapore is 8 hours ahead of London. A flight leaves London at 10 15 and takes 13 h 20 min. Find the local time in Singapore when it lands.",
+      "model": "10 15 + 13 h 20 min = 23 35 London time. Singapore is 8 hours ahead: 23 35 + 8 h = 07 35 the next day.",
+      "points": [
+        "23 35 London time",
+        "add 8 hours",
+        "07 35 next day"
+      ]
+    }
+  ]
+}

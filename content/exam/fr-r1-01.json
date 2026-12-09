@@ -1,91 +1,111 @@
 {
-  "id": "fr-r1-01",
-  "questions": [
+ "id": "fr-r1-01",
+ "questions": [
+  {
+   "lvl": 1,
+   "marks": 2,
+   "q": "Compréhension orale (transcription — demandez à quelqu'un de vous la lire deux fois). Vous entendez ce message sur votre répondeur.\n« Bonjour, ici le cabinet du docteur Martin. Votre rendez-vous n'est plus mardi à dix heures : il est déplacé à mercredi, à quatorze heures trente. Merci. »\nPour chaque question, cochez la bonne case.\n(a) Le nouveau rendez-vous est… A lundi B mardi C mercredi D jeudi [1]\n(b) À quelle heure ? A 10h00 B 10h30 C 14h00 D 14h30 [1]",
+   "ms": [
+    "(a) C — mercredi (mardi is the distractor)",
+    "(b) D — 14h30 (quatorze heures trente)"
+   ],
+   "model": "(a) C\n(b) D",
+   "tip": "The first day and time you hear are the old appointment: listen for « n'est plus » and « déplacé »."
+  },
+  {
+   "lvl": 1,
+   "marks": 3,
+   "q": "Format check. Answer in English.\n(a) How many questions are there in the Listening paper, and how do you answer them? [1]\n(b) What happens during the 10 minutes before the Speaking test? [1]\n(c) What are the three questions of the Writing paper? [1]",
+   "ms": [
+    "(a) 37 questions, all multiple choice / matching (tick a box or write a letter); answers transferred to an answer sheet in the last 6 min",
+    "(b) you study the role-play scenario on your card; no notes allowed",
+    "(c) Q1 form-filling; Q2 80–90 words; Q3 email/letter or article/blog of 130–140 words"
+   ],
+   "model": "(a) 37, all multiple choice or matching.\n(b) I study the role-play card without writing notes.\n(c) A form, an 80–90-word text, and a 130–140-word email/letter or article/blog.",
+   "tip": "Knowing the format saves time and nerves on the day."
+  },
+  {
+   "lvl": 2,
+   "marks": 4,
+   "q": "Compréhension orale (transcription — lue deux fois). Vous entendez Hugo.\n« Je suis en troisième dans un collège à Nantes. Ma matière préférée, c'est la géographie, mais je trouve l'anglais difficile. Le mercredi après-midi, je n'ai pas cours, alors je joue au handball avec mon club. L'année prochaine, j'irai au lycée en ville. »\nCochez les deux bonnes affirmations pour chaque question.\n(a) A Hugo habite à Nantes. B Hugo adore l'anglais. C Hugo aime la géographie. D Hugo a cours le mercredi après-midi. E Hugo est au lycée. [2]\n(b) A Hugo fait du handball. B Hugo joue seul. C Hugo joue dans un club. D Hugo ira au lycée cette année. E Hugo ne fait pas de sport. [2]",
+   "ms": [
+    "(a) A and C (1 mark each)",
+    "(b) A and C (1 mark each)",
+    "D in (b) is wrong: he goes to the lycée next year",
+    "if more than two boxes are ticked, mark only the first two"
+   ],
+   "model": "(a) A, C\n(b) A, C",
+   "tip": "Each wrong statement contains a detail that the recording contradicts: a negative (je n'ai pas cours) or a different time (l'année prochaine)."
+  },
+  {
+   "lvl": 2,
+   "marks": 4,
+   "q": "Jeu de rôle (Speaking). Candidat(e) : vous-même. Professeur : un(e) employé(e) de l'office de tourisme. Vous êtes en vacances à La Rochelle.\nÉcrivez ce que vous diriez pour répondre à chaque question.\n1. Bonjour, je peux vous aider ?\n2. Vous restez combien de jours à La Rochelle ?\n3. Qu'est-ce que vous avez déjà visité ici ?\n4. Vous préférez visiter un musée ou aller à la plage ? Pourquoi ?",
+   "ms": [
+    "1. a clear request, e.g. Je voudrais un plan de la ville, s'il vous plaît.",
+    "2. a number of days, e.g. Je reste cinq jours.",
+    "3. past tense, e.g. J'ai visité le port / l'aquarium.",
+    "4. preference + reason, e.g. Je préfère la plage parce qu'il fait beau.",
+    "1 mark per answer here; in the real role play each answer is 0–2: 2 = communicated and accurate"
+   ],
+   "model": "1. Bonjour, je voudrais un plan de la ville, s'il vous plaît.\n2. Je reste ici cinq jours, jusqu'à samedi.\n3. Hier, j'ai visité l'aquarium et le vieux port.\n4. Je préfère aller à la plage parce que j'adore nager et il fait très beau.",
+   "tip": "Answer in the tense of the question: « avez déjà visité » needs the passé composé. Use vous with an employee."
+  },
+  {
+   "lvl": 3,
+   "marks": 6,
+   "q": "Écriture — Question 2 (format). Mon collège. Écrivez 80–90 mots en français.\n• À quelle heure commencent les cours ?\n• Qui est votre professeur préféré ? Pourquoi ?\n• Qu'est-ce que vous avez fait au collège la semaine dernière ?\n• Que pensez-vous de l'uniforme scolaire ?\n• Qu'est-ce que vous ferez pendant les prochaines vacances ?",
+   "ms": [
+    "start time of lessons",
+    "favourite teacher + reason",
+    "past event at school last week (passé composé)",
+    "opinion on uniform with a reason",
+    "plans for the holidays (future / futur proche)",
+    "links with simple connectors (et, mais, parce que, ensuite)"
+   ],
+   "levels": [
     {
-      "lvl": 1,
-      "marks": 2,
-      "q": "Compréhension orale (transcription). Vous entendez ce message sur votre répondeur.\n« Bonjour, ici le cabinet du docteur Martin. Votre rendez-vous n'est plus mardi à dix heures : il est déplacé à mercredi, à quatorze heures trente. Merci. »\nRépondez en français.\n(a) Quel jour est le nouveau rendez-vous ? [1]\n(b) À quelle heure ? [1]",
-      "ms": [
-        "(a) mercredi (reject mardi)",
-        "(b) 14h30 / quatorze heures trente / deux heures et demie (de l'après-midi)"
-      ],
-      "model": "(a) Mercredi.\n(b) À quatorze heures trente (14h30).",
-      "tip": "The first time and day you hear are the distractor: listen for 'n'est plus' and 'déplacé'."
+     "m": "5–6",
+     "d": "All five tasks completed with relevant information and opinions. Meaning clear; straightforward vocabulary and structures; past and future correct; linked with a range of simple connectors."
     },
     {
-      "lvl": 1,
-      "marks": 3,
-      "q": "Compréhension écrite. Lisez le message de Lina.\n« Salut ! Ce soir, je ne peux pas venir au cinéma parce que je dois garder mon petit frère. Mes parents sont au restaurant pour leur anniversaire de mariage. On peut y aller dimanche après-midi ? Bises, Lina »\nRépondez en français.\n(a) Pourquoi Lina ne peut-elle pas aller au cinéma ce soir ? [1]\n(b) Où sont ses parents ? [1]\n(c) Quand propose-t-elle d'aller au cinéma ? [1]",
-      "ms": [
-        "(a) elle doit garder son (petit) frère (allow 'garder mon petit frère')",
-        "(b) au restaurant",
-        "(c) dimanche (après-midi)"
-      ],
-      "model": "(a) Elle doit garder son petit frère.\n(b) Ils sont au restaurant.\n(c) Dimanche après-midi.",
-      "tip": "You can lift words from the text, but change 'mon' to 'son' if needed — the meaning must be clear."
+     "m": "3–4",
+     "d": "Most tasks completed. Mostly relevant; some repetition; tense errors sometimes; some linking."
     },
     {
-      "lvl": 2,
-      "marks": 4,
-      "q": "Lisez le texte. Vrai ou faux ? Corrigez les phrases fausses.\n« Je m'appelle Hugo et je suis en troisième dans un collège à Nantes. Mon collège est assez grand : il y a huit cents élèves. Ma matière préférée, c'est la géographie, mais je trouve l'anglais difficile. Le mercredi, je n'ai pas cours l'après-midi, alors je joue au handball avec mon club. L'année prochaine, j'irai au lycée en ville. »\n(a) Hugo habite à Nantes. [1]\n(b) Hugo adore l'anglais. [1]\n(c) Hugo a cours le mercredi après-midi. [1]\n(d) Hugo fait du handball dans un club. [1]",
-      "ms": [
-        "(a) VRAI",
-        "(b) FAUX — il trouve l'anglais difficile / sa matière préférée est la géographie",
-        "(c) FAUX — il n'a pas cours le mercredi après-midi",
-        "(d) VRAI",
-        "a 'faux' answer without a correct correction scores 0"
-      ],
-      "model": "(a) Vrai.\n(b) Faux : il trouve l'anglais difficile.\n(c) Faux : il n'a pas cours le mercredi après-midi.\n(d) Vrai.",
-      "tip": "For a false statement, the mark is for the correction — write a short French phrase from the text."
-    },
-    {
-      "lvl": 2,
-      "marks": 4,
-      "q": "Jeu de rôle. Vous êtes dans un office de tourisme en France. L'examinateur/L'examinatrice joue le rôle de l'employé(e). Écrivez ce que vous diriez pour chaque tâche (une phrase par tâche).\n1. Saluez l'employé(e) et dites que vous voulez visiter la ville.\n2. Demandez un plan de la ville.\n3. Dites combien de jours vous restez.\n4. Demandez à quelle heure le musée ouvre.",
-      "ms": [
-        "1. greeting + wish to visit, e.g. Bonjour, je voudrais visiter la ville.",
-        "2. request for a map, e.g. Avez-vous un plan de la ville, s'il vous plaît ?",
-        "3. number of days, e.g. Je reste trois jours.",
-        "4. question about opening time, e.g. À quelle heure le musée ouvre-t-il ? / Le musée ouvre à quelle heure ?",
-        "each task: message must be clear and unambiguous; minor errors do not lose the mark"
-      ],
-      "model": "1. Bonjour madame, je voudrais visiter la ville.\n2. Est-ce que vous avez un plan de la ville, s'il vous plaît ?\n3. Je reste ici trois jours, jusqu'à samedi.\n4. À quelle heure est-ce que le musée ouvre ?",
-      "tip": "Use 'vous' with an official or stranger, and make a question sound like a question ('Est-ce que…?')."
-    },
-    {
-      "lvl": 3,
-      "marks": 6,
-      "q": "Écriture — tâche courte. Vous écrivez un email à votre correspondant(e) français(e) au sujet de votre collège. Écrivez 60–80 mots en français.\nMentionnez :\n• à quelle heure les cours commencent\n• votre professeur préféré(e) et pourquoi\n• ce que vous avez fait au collège la semaine dernière\n• ce que vous ferez pendant les prochaines vacances",
-      "ms": [
-        "communicates the start time of lessons",
-        "names / describes a favourite teacher with a reason",
-        "describes something done at school last week (past tense)",
-        "describes plans for the next holidays (future / futur proche)",
-        "uses connectives and opinions (parce que, mais, donc)",
-        "verbs and agreements mostly accurate"
-      ],
-      "levels": [
-        {"m": "5–6", "d": "All four points communicated clearly and developed. Good range of vocabulary and structures, with correct past and future tenses, opinions and reasons. Mostly accurate; errors do not affect meaning."},
-        {"m": "3–4", "d": "Three or four points communicated, some only briefly. Some variety of language and at least one correct tense other than the present. Errors occasionally make meaning unclear."},
-        {"m": "1–2", "d": "One or two points communicated. Very simple, repetitive language, mainly in the present tense. Frequent errors impede communication."}
-      ],
-      "model": "Salut Paul !\nDans mon collège, les cours commencent à huit heures et quart. Mon professeur préféré, c'est Mme López, la prof de biologie, parce qu'elle est patiente et ses cours sont passionnants. La semaine dernière, nous avons fait une expérience au laboratoire et j'ai beaucoup appris. Pendant les prochaines vacances, j'irai à la montagne avec ma famille et je ferai du ski.\nÀ bientôt !\nMarta",
-      "tip": "Each bullet point needs its own sentence; check which tense each bullet asks for before you write."
-    },
-    {
-      "lvl": 3,
-      "marks": 6,
-      "q": "Lisez le blog de Camille et répondez aux questions en français.\n« Avant, je détestais réviser : je regardais mes notes la veille de l'examen et je paniquais. L'an dernier, j'ai eu une très mauvaise note en histoire, et ça m'a fait réfléchir. Maintenant, je révise un peu chaque jour, toujours à la bibliothèque, parce qu'à la maison mon frère fait trop de bruit. Je fais des fiches et je les relis dans le bus. Ma copine Inès préfère réviser en écoutant de la musique, mais moi, ça me déconcentre. Le mois prochain, je passerai mes examens blancs, et pour la première fois, je ne suis pas stressée. »\n(a) Comment Camille révisait-elle avant ? [1]\n(b) Qu'est-ce qui l'a fait changer ? [1]\n(c) Pourquoi ne révise-t-elle pas à la maison ? [1]\n(d) Où relit-elle ses fiches ? [1]\n(e) Pourquoi n'écoute-t-elle pas de musique quand elle révise ? [1]\n(f) Comment se sent-elle avant ses examens blancs ? [1]",
-      "ms": [
-        "(a) elle regardait ses notes la veille de l'examen (seulement) / à la dernière minute",
-        "(b) une (très) mauvaise note en histoire",
-        "(c) son frère fait trop de bruit",
-        "(d) dans le bus",
-        "(e) ça la déconcentre / elle ne peut pas se concentrer",
-        "(f) elle n'est pas stressée / elle est calme / (assez) confiante; reject 'stressée'"
-      ],
-      "model": "(a) Elle regardait ses notes seulement la veille de l'examen.\n(b) Elle a eu une très mauvaise note en histoire.\n(c) Parce que son frère fait trop de bruit.\n(d) Dans le bus.\n(e) Parce que la musique la déconcentre.\n(f) Elle n'est pas stressée.",
-      "tip": "Watch for 'Avant… Maintenant…' and for negatives such as 'je ne suis pas stressée' — they reverse the meaning."
+     "m": "1–2",
+     "d": "Some tasks attempted with little detail. Basic, repetitive language; meaning often unclear."
     }
-  ]
+   ],
+   "model": "Salut Paul !\nDans mon collège, les cours commencent à huit heures et quart. Mon professeur préféré, c'est Mme López, la prof de biologie, parce qu'elle est patiente. La semaine dernière, nous avons fait une expérience au laboratoire et c'était passionnant. Je pense que l'uniforme est pratique, mais il n'est pas très joli. Pendant les prochaines vacances, j'irai à la montagne avec ma famille et je ferai du ski.\nÀ bientôt !\nMarta",
+   "tip": "Five bullets ≈ 17 words each. Check which tense each bullet needs before you write."
+  },
+  {
+   "lvl": 3,
+   "marks": 6,
+   "q": "Conversation (Speaking, topic area B — les loisirs). Préparez une réponse développée (3–5 phrases) à chaque question.\n(a) Qu'est-ce que tu as fait le week-end dernier ? [3]\n(b) Tu préfères sortir avec tes amis ou rester à la maison ? Pourquoi ? [3]",
+   "ms": [
+    "(a) passé composé used correctly, with at least one detail (who / where) and a reaction (c'était…)",
+    "(b) clear preference + justified reason(s) + an example or a contrast (mais, par contre)",
+    "credit development, opinions with parce que/car, and a second time frame",
+    "accurate verb forms and agreements"
+   ],
+   "levels": [
+    {
+     "m": "5–6",
+     "d": "Both answers developed and relevant; opinions justified; past and another time frame used accurately; good range of vocabulary."
+    },
+    {
+     "m": "3–4",
+     "d": "Relevant answers with some development; simple opinions; some errors in verbs."
+    },
+    {
+     "m": "1–2",
+     "d": "Very short answers; little or no justification; frequent errors."
+    }
+   ],
+   "model": "(a) Samedi, je suis allée au cinéma avec deux copines et nous avons vu une comédie. C'était très drôle. Dimanche, j'ai fait mes devoirs, puis j'ai joué au tennis avec mon père.\n(b) Je préfère sortir avec mes amis, parce qu'on rigole beaucoup et on découvre de nouveaux endroits. Par contre, quand je suis fatiguée, je reste à la maison pour lire. Ce week-end, je vais aller à un concert en ville.",
+   "tip": "Conversation questions follow a pattern: past (Q3), opinion + pourquoi (Q4), future (Q5). Prepare an answer for each type."
+  }
+ ]
 }

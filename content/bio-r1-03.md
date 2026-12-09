@@ -1,6 +1,6 @@
 # Enzymes
 
-> **In the exam:** In Co-ordinated Sciences 0654, Biology questions appear alongside Chemistry and Physics in the same papers. **Paper 2** (Multiple Choice, Extended: 45 min, 40 four-option questions across all three sciences, 30 %) is likely to include an item on enzyme graphs or what "denatured" means. **Paper 4** (Theory, Extended: 2 h, 120 marks, 50 %; in the 2025 specimen Questions 1–4 are Biology, about 40 marks) often tests enzymes inside another topic — e.g. explaining a fall in the rate of photosynthesis or digestion at high temperature (active site, denaturation) for about 3–4 marks. **Paper 6** (Alternative to Practical: 1 h 30 min, 60 marks, 20 %, all three sciences) includes rates of enzyme-catalysed reactions, "including judging end-points, e.g. colour changes", as a Biology context: variables, method, tables and graphs.
+> **In the exam:** In Co-ordinated Sciences 0973, Biology questions appear alongside Chemistry and Physics in the same papers. **Paper 2** (Multiple Choice, Extended: 45 min, 40 four-option questions across all three sciences, 30 %) is likely to include an item on enzyme graphs or what "denatured" means. **Paper 4** (Theory, Extended: 2 h, 120 marks, 50 %; in the 2025 specimen Questions 1–4 are Biology, about 40 marks) often tests enzymes inside another topic — e.g. explaining a fall in the rate of photosynthesis or digestion at high temperature (active site, denaturation) for about 3–4 marks. **Paper 6** (Alternative to Practical: 1 h 30 min, 60 marks, 20 %, all three sciences) includes rates of enzyme-catalysed reactions, "including judging end-points, e.g. colour changes", as a Biology context: variables, method, tables and graphs.
 
 ## What you need to know
 
@@ -30,6 +30,26 @@
 
 **Specificity**: each enzyme catalyses only one type of reaction, because only one substrate has a shape complementary to (fits) its active site. Example: amylase breaks down starch but not protein.
 
+<svg viewBox="0 0 620 225" role="img" aria-label="Enzyme action: substrate fits the active site, forms an enzyme-substrate complex, products are released" style="max-width:100%;height:auto" xmlns="http://www.w3.org/2000/svg" font-family="sans-serif" font-size="13" fill="none" stroke="currentColor" stroke-width="1.5">
+<path d="M30,150 C30,110 50,105 68,105 L68,105 L78,125 L102,125 L112,105 C130,105 150,110 150,150 C150,185 30,185 30,150 Z" fill="#2a7ab0" fill-opacity="0.15" stroke="#2a7ab0"/>
+<path d="M68,68 L112,68 L102,90 L78,90 Z" fill="#d1495b" fill-opacity="0.2" stroke="#d1495b"/>
+<text x="90" y="210" text-anchor="middle" font-size="13" font-weight="bold" fill="currentColor" stroke="none">enzyme + substrate</text>
+<line x1="102" y1="128" x2="150" y2="60" stroke-width="1"/><text x="154" y="64" fill="currentColor" stroke="none">active site</text>
+<text x="90" y="60" text-anchor="middle" fill="currentColor" stroke="none">substrate</text>
+<line x1="170" y1="140" x2="215" y2="140" stroke="currentColor" stroke-width="1.5"/><path d="M207.6,143.1 L215,140 L207.6,136.9 Z" fill="currentColor" stroke="currentColor" stroke-width="1"/>
+<path d="M230,150 C230,110 250,105 268,105 L268,105 L278,125 L302,125 L312,105 C330,105 350,110 350,150 C350,185 230,185 230,150 Z" fill="#2a7ab0" fill-opacity="0.15" stroke="#2a7ab0"/>
+<path d="M268,103 L312,103 L302,125 L278,125 Z" fill="#d1495b" fill-opacity="0.2" stroke="#d1495b"/>
+<text x="290" y="210" text-anchor="middle" font-size="13" font-weight="bold" fill="currentColor" stroke="none">enzyme–substrate complex</text>
+<line x1="370" y1="140" x2="415" y2="140" stroke="currentColor" stroke-width="1.5"/><path d="M407.6,143.1 L415,140 L407.6,136.9 Z" fill="currentColor" stroke="currentColor" stroke-width="1"/>
+<path d="M440,150 C440,110 460,105 478,105 L478,105 L488,125 L512,125 L522,105 C540,105 560,110 560,150 C560,185 440,185 440,150 Z" fill="#2a7ab0" fill-opacity="0.15" stroke="#2a7ab0"/>
+<path d="M468,75 L490,75 L485,97 L473,97 Z" fill="#d1495b" fill-opacity="0.2" stroke="#d1495b"/>
+<path d="M512,75 L534,75 L529,97 L517,97 Z" fill="#d1495b" fill-opacity="0.2" stroke="#d1495b"/>
+<text x="500" y="62" text-anchor="middle" fill="currentColor" stroke="none">products</text>
+<text x="500" y="210" text-anchor="middle" font-size="13" font-weight="bold" fill="currentColor" stroke="none">enzyme unchanged + products</text>
+</svg>
+
+*Figure: the substrate has a shape complementary to the active site, so it fits and forms an enzyme–substrate complex; the products are released and the enzyme can be used again. A different substrate would not fit (specificity).*
+
 ### Effect of temperature
 
 Core — describe: as temperature rises, activity increases to a maximum at the **optimum temperature**, then decreases rapidly at higher temperatures.
@@ -49,6 +69,29 @@ Core — describe: as temperature rises, activity increases to a maximum at the 
 - Examples: proteases in the stomach work best in acidic conditions (about pH 2, provided by hydrochloric acid); amylase and lipase in the small intestine work best in slightly alkaline/neutral conditions.
 - Supplement: away from the optimum the **shape of the active site** changes, so the substrate **fits** less well and fewer enzyme–substrate complexes form; at extreme pH the enzyme is **denatured**.
 - Graph: a peak at the optimum, falling on both sides.
+
+<svg viewBox="0 0 660 240" role="img" aria-label="Graphs of rate of enzyme reaction against temperature and against pH" style="max-width:100%;height:auto" xmlns="http://www.w3.org/2000/svg" font-family="sans-serif" font-size="13" fill="none" stroke="currentColor" stroke-width="1.5">
+<line x1="50" y1="200" x2="290" y2="200" stroke="currentColor" stroke-width="1.5"/><path d="M282.6,203.1 L290,200 L282.6,196.9 Z" fill="currentColor" stroke="currentColor" stroke-width="1"/>
+<line x1="50" y1="200" x2="50" y2="30" stroke="currentColor" stroke-width="1.5"/><path d="M53.1,37.4 L50,30 L46.9,37.4 Z" fill="currentColor" stroke="currentColor" stroke-width="1"/>
+<text x="170.0" y="232" text-anchor="middle" fill="currentColor" stroke="none">temperature / °C</text>
+<text x="36" y="115.0" text-anchor="middle" fill="currentColor" stroke="none" transform="rotate(-90 36 115.0)">rate of reaction</text>
+<path d="M55,190 C110,175 160,120 190,60 C200,45 212,50 222,90 C232,135 240,180 248,195" stroke="#2a7ab0" stroke-width="2.5"/>
+<line x1="203" y1="50" x2="203" y2="200" stroke-dasharray="4 4" stroke-width="1"/>
+<text x="203" y="216" text-anchor="middle" font-size="12" fill="currentColor" stroke="none">optimum (≈37 °C)</text>
+<text x="258" y="105" font-size="12" fill="#d1495b" stroke="none">denatured</text>
+<line x1="380" y1="200" x2="620" y2="200" stroke="currentColor" stroke-width="1.5"/><path d="M612.6,203.1 L620,200 L612.6,196.9 Z" fill="currentColor" stroke="currentColor" stroke-width="1"/>
+<line x1="380" y1="200" x2="380" y2="30" stroke="currentColor" stroke-width="1.5"/><path d="M383.1,37.4 L380,30 L376.9,37.4 Z" fill="currentColor" stroke="currentColor" stroke-width="1"/>
+<text x="500.0" y="232" text-anchor="middle" fill="currentColor" stroke="none">pH</text>
+<text x="366" y="115.0" text-anchor="middle" fill="currentColor" stroke="none" transform="rotate(-90 366 115.0)">rate of reaction</text>
+<path d="M395,195 C430,190 445,60 470,58 C495,56 505,190 540,195" stroke="#2a7ab0" stroke-width="2.5"/>
+<path d="M520,190 C540,185 560,60 580,58 C600,56 605,150 615,190" stroke="#d1495b" stroke-width="2.5" stroke-dasharray="6 3"/>
+<text x="470" y="48" text-anchor="middle" font-size="12" fill="currentColor" stroke="none">protease (stomach)</text>
+<text x="470" y="216" text-anchor="middle" font-size="12" fill="currentColor" stroke="none">≈ pH 2</text>
+<text x="585" y="40" text-anchor="middle" font-size="12" fill="currentColor" stroke="none">amylase</text>
+<text x="585" y="216" text-anchor="middle" font-size="12" fill="currentColor" stroke="none">≈ pH 7</text>
+</svg>
+
+*Figure: left, rate rises to the optimum temperature then falls quickly as the enzyme is denatured. Right, each enzyme has its own optimum pH; activity falls on either side.*
 
 ### Investigating enzyme activity (Core)
 

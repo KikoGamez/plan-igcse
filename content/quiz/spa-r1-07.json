@@ -1,0 +1,62 @@
+{
+  "id": "spa-r1-07",
+  "questions": [
+    {
+      "type": "mcq",
+      "q": "The task says: «…observa que uno de sus amigos se dirige sigilosamente hacia el río. Continúe la historia.» How should you begin?",
+      "options": [
+        "Retell the camping trip from the day you left home",
+        "Start at the moment after the prompt, using its details",
+        "Write a description of the river with no events",
+        "Begin with «Me desperté y desayuné»"
+      ],
+      "answer": 1,
+      "why": "Continue exactly where the prompt stops and use its details; retelling wastes words."
+    },
+    {
+      "type": "mcq",
+      "q": "Which line of dialogue is punctuated correctly?",
+      "options": [
+        "\"Ven aquí\", dijo mi madre.",
+        "—Ven aquí —dijo mi madre.",
+        "—Ven aquí, dijo mi madre.",
+        "-Ven aquí- dijo mi madre."
+      ],
+      "answer": 1,
+      "why": "Spanish dialogue uses the raya to open the speech and to frame the narrator's comment."
+    },
+    {
+      "type": "mcq",
+      "q": "Complete: Mientras ___ (llover), Ana ___ (abrir) la puerta de golpe.",
+      "options": [
+        "llovió / abría",
+        "llueve / abrió",
+        "llovía / abría",
+        "llovía / abrió"
+      ],
+      "answer": 3,
+      "why": "Imperfecto for the background (llovía), indefinido for the single action (abrió)."
+    },
+    {
+      "type": "mcq",
+      "q": "Which feature does the top narrative band (14–16) require?",
+      "options": [
+        "Many different events and characters",
+        "A plot strongly developed with description, characterisation and an effective climax",
+        "At least half the story in dialogue",
+        "A happy ending"
+      ],
+      "answer": 1,
+      "why": "The descriptors reward a well-defined, developed plot with fiction features and an effective climax — not quantity of events."
+    },
+    {
+      "type": "short",
+      "q": "Rewrite «Pablo estaba nervioso» so that it shows the feeling instead of telling it.",
+      "model": "A Pablo le temblaban las manos y no dejaba de mirar el reloj.",
+      "points": [
+        "a physical action or detail",
+        "the word «nervioso» is not used"
+      ]
+    }
+  ]
+}

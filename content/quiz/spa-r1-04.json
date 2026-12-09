@@ -3,6 +3,18 @@
   "questions": [
     {
       "type": "mcq",
+      "q": "Which forms can be set in Section A (directed writing) of the 0502 writing paper?",
+      "options": [
+        "Report, blog or diary",
+        "Speech, letter or article",
+        "Any form the candidate chooses",
+        "Interview, review or story"
+      ],
+      "answer": 1,
+      "why": "The syllabus says a discursive, argumentative or persuasive speech, letter or article. Report, journal and interview belong to the reading paper's extended response, not to this section."
+    },
+    {
+      "type": "mcq",
       "q": "Which opening is correct for a formal letter to a newspaper editor?",
       "options": [
         "Estimado señor director,",
@@ -12,6 +24,18 @@
       ],
       "answer": 2,
       "why": "Spanish letters use dos puntos after the greeting, and a formal register."
+    },
+    {
+      "type": "mcq",
+      "q": "A directed writing answer follows Text A paragraph by paragraph, then Text B, reusing many of their words. What is the likely effect on the writing mark (out of 25)?",
+      "options": [
+        "No effect: content is marked separately",
+        "It can still reach the top band if accurate",
+        "It is held to about level 3 (10–13) or below",
+        "It scores zero"
+      ],
+      "answer": 2,
+      "why": "The writing descriptors place a structure that follows the original texts at level 3, and copied words/phrases at level 2."
     },
     {
       "type": "mcq",

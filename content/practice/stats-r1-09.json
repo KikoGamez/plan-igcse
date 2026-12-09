@@ -60,6 +60,26 @@
   {
    "f": "Common conditional probability mistake",
    "b": "Dividing by the total (1 or n) instead of P(B), the probability of the given event."
+  },
+  {
+   "f": "Absolute risk",
+   "b": "The probability of the event in one group, e.g. 45 passes out of 60 → 0.75."
+  },
+  {
+   "f": "Relative risk",
+   "b": "Risk in group A ÷ risk in group B. 1.5 means 1.5 times as likely in group A."
+  },
+  {
+   "f": "Is the dice biased?",
+   "b": "Compare observed with expected frequencies (trials × probability). A big difference over many trials suggests bias."
+  },
+  {
+   "f": "Exhaustive events",
+   "b": "Events that cover every possible outcome; their probabilities add to 1."
+  },
+  {
+   "f": "Experimental vs theoretical probability",
+   "b": "As the number of trials increases, relative frequency gets closer to the theoretical probability."
   }
  ],
  "gaps": [
@@ -124,6 +144,12 @@
    "a": [
     "1",
     "one"
+   ]
+  },
+  {
+   "s": "Risk with A is 0.6 and with B is 0.4. The relative risk of A compared with B is ___ .",
+   "a": [
+    "1.5"
    ]
   }
  ],

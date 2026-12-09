@@ -1,8 +1,8 @@
 # Thermal physics
 
-> **Important for 0654:** Thermal physics in Co-ordinated Sciences 0654 has **no equations**. Specific heat capacity (c = ΔE ÷ mΔθ), pV = constant, the kelvin scale/absolute zero and the measurement of temperature are only in Physics 0625 and are **not examined**. Everything here is explaining with particles and with conduction, convection and radiation.
+> **Important for 0973:** Thermal physics in Co-ordinated Sciences 0973 has **no equations**. Specific heat capacity (c = ΔE ÷ mΔθ), pV = constant and the kelvin scale/absolute zero are only in Physics 0625 and are **not examined**. Measuring temperature is not a theory objective in 0973, **but it is examined in the practical papers**: the syllabus list of Physics practical contexts (Paper 5/6) includes "cooling and heating, including measurement of temperature" — so you must be able to read a thermometer and run a heating or cooling experiment (see *Paper 6 skills* below). Everything else here is explaining with particles and with conduction, convection and radiation.
 
-> **In the exam:** In 0654 (Extended) Physics questions appear alongside Biology and Chemistry. Paper 2 (Multiple Choice, 45 min, 40 questions across all three sciences): typically 1–3 items here (particle diagrams, gas pressure, expansion, evaporation, conduction/convection/radiation). Paper 4 (Theory, 2 h, 120 marks): describe/explain parts of 2–5 marks (gas pressure with particles, Brownian motion, evaporation and cooling, boiling vs evaporation, radiation and surface colour). Paper 6 (Alternative to Practical, 1 h 30 min, 60 marks): "cooling and heating, including measurement of temperature" is a named practical context — cooling curves, comparing insulation or surfaces, reading thermometers.
+> **In the exam:** In 0973 (Extended) Physics questions appear alongside Biology and Chemistry. Paper 2 (Multiple Choice, 45 min, 40 questions across all three sciences): typically 1–3 items here (particle diagrams, gas pressure, expansion, evaporation, conduction/convection/radiation). Paper 4 (Theory, 2 h, 120 marks): describe/explain parts of 2–5 marks (gas pressure with particles, Brownian motion, evaporation and cooling, boiling vs evaporation, radiation and surface colour). Paper 6 (Alternative to Practical, 1 h 30 min, 60 marks): "cooling and heating, including measurement of temperature" is a named practical context — cooling curves, comparing insulation or surfaces, reading thermometers.
 
 ## What you need to know
 
@@ -36,6 +36,15 @@ Syllabus sections P2.1–P2.3 (Core, then *Supplement* for Extended).
 | Shape/volume | fixed shape and volume | fixed volume, takes shape of container | fills container; easily compressed |
 | Forces between particles *(S)* | strong | weaker | very weak |
 
+<svg viewBox="0 0 600 212" role="img" aria-label="Particle diagrams of a solid, a liquid and a gas" style="max-width:100%;height:auto">
+<g fill="none" stroke="currentColor" stroke-width="1.5"><rect x="20" y="45" width="160" height="120"/><rect x="220" y="45" width="160" height="120"/><rect x="420" y="45" width="160" height="120"/></g>
+<g fill="#2a7ab0" fill-opacity="0.25" stroke="currentColor"><circle cx="37" cy="64" r="9"/><circle cx="58" cy="64" r="9"/><circle cx="79" cy="64" r="9"/><circle cx="100" cy="64" r="9"/><circle cx="121" cy="64" r="9"/><circle cx="142" cy="64" r="9"/><circle cx="163" cy="64" r="9"/><circle cx="37" cy="85" r="9"/><circle cx="58" cy="85" r="9"/><circle cx="79" cy="85" r="9"/><circle cx="100" cy="85" r="9"/><circle cx="121" cy="85" r="9"/><circle cx="142" cy="85" r="9"/><circle cx="163" cy="85" r="9"/><circle cx="37" cy="106" r="9"/><circle cx="58" cy="106" r="9"/><circle cx="79" cy="106" r="9"/><circle cx="100" cy="106" r="9"/><circle cx="121" cy="106" r="9"/><circle cx="142" cy="106" r="9"/><circle cx="163" cy="106" r="9"/><circle cx="37" cy="127" r="9"/><circle cx="58" cy="127" r="9"/><circle cx="79" cy="127" r="9"/><circle cx="100" cy="127" r="9"/><circle cx="121" cy="127" r="9"/><circle cx="142" cy="127" r="9"/><circle cx="163" cy="127" r="9"/><circle cx="37" cy="148" r="9"/><circle cx="58" cy="148" r="9"/><circle cx="79" cy="148" r="9"/><circle cx="100" cy="148" r="9"/><circle cx="121" cy="148" r="9"/><circle cx="142" cy="148" r="9"/><circle cx="163" cy="148" r="9"/><circle cx="233" cy="150" r="9"/><circle cx="253" cy="150" r="9"/><circle cx="274" cy="150" r="9"/><circle cx="296" cy="150" r="9"/><circle cx="316" cy="150" r="9"/><circle cx="338" cy="150" r="9"/><circle cx="360" cy="150" r="9"/><circle cx="242" cy="131" r="9"/><circle cx="263" cy="131" r="9"/><circle cx="287" cy="131" r="9"/><circle cx="307" cy="131" r="9"/><circle cx="330" cy="131" r="9"/><circle cx="351" cy="131" r="9"/><circle cx="233" cy="112" r="9"/><circle cx="256" cy="112" r="9"/><circle cx="277" cy="112" r="9"/><circle cx="300" cy="112" r="9"/><circle cx="321" cy="112" r="9"/><circle cx="344" cy="112" r="9"/><circle cx="366" cy="112" r="9"/><circle cx="245" cy="93" r="9"/><circle cx="268" cy="93" r="9"/><circle cx="290" cy="93" r="9"/><circle cx="333" cy="93" r="9"/><circle cx="356" cy="93" r="9"/><circle cx="258" cy="76" r="9"/><circle cx="280" cy="76" r="9"/><circle cx="445" cy="60" r="9"/><circle cx="530" cy="62" r="9"/><circle cx="480" cy="100" r="9"/><circle cx="555" cy="120" r="9"/><circle cx="450" cy="140" r="9"/><circle cx="520" cy="148" r="9"/></g>
+<g stroke="currentColor" stroke-width="1.2"><line x1="456" y1="56" x2="482" y2="50"/><line x1="523" y1="72" x2="508" y2="92"/><line x1="469" y1="107" x2="442" y2="122"/><line x1="560" y1="109" x2="568" y2="84"/><line x1="461" y1="144" x2="488" y2="154"/><line x1="531" y1="144" x2="560" y2="136"/></g>
+<g fill="currentColor" font-family="sans-serif" text-anchor="middle"><text x="100" y="186" font-size="14">solid</text><text x="300" y="186" font-size="14">liquid</text><text x="500" y="186" font-size="14">gas</text><text x="100" y="204" font-size="12">regular, vibrate in place</text><text x="300" y="204" font-size="12">close, slide past each other</text><text x="500" y="204" font-size="12">far apart, fast, random</text></g>
+</svg>
+
+*Particle diagrams: draw solid particles touching in a regular pattern, liquid particles touching but irregular, gas particles far apart (lines show fast random motion).*
+
 - Changes of state: melting (s → l), boiling/evaporation (l → g), condensation (g → l), solidification/freezing (l → s).
 - **Temperature:** the higher the temperature, the faster the particles move (the greater their average kinetic energy).
 - *Supplement:* properties follow from forces and distances — solids keep their shape because strong forces hold particles in fixed positions; gases are easily compressed because particles are far apart with negligible forces between them.
@@ -68,6 +77,21 @@ Smoke particles in air (in a smoke cell under a light microscope) move in a rand
 
 - **Conduction:** good conductors are metals; bad conductors (insulators): plastic, wood, glass, air, fibreglass. *Supplement:* in all solids, hotter particles vibrate more and pass the vibrations on to neighbours (lattice vibrations); in metals, delocalised (mobile) electrons also move through the metal and carry energy quickly, which is why metals are the best conductors.
 - **Convection:** in liquids and gases. Heated fluid expands, its density decreases, so it rises; cooler, denser fluid sinks to replace it → a convection current. *Supplement:* always explain in terms of **density**.
+
+<svg viewBox="0 0 600 262" role="img" aria-label="Left: conduction along a metal rod heated at one end. Right: convection current in a beaker of water heated at one side of the base" style="max-width:100%;height:auto">
+<defs><marker id="p5a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="currentColor"/></marker></defs>
+<rect x="30" y="95" width="250" height="25" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<g fill="none" stroke="currentColor"><circle cx="45" cy="107" r="6"/><circle cx="67" cy="107" r="6"/><circle cx="89" cy="107" r="6"/><circle cx="111" cy="107" r="6"/><circle cx="133" cy="107" r="6"/><circle cx="155" cy="107" r="6"/><circle cx="177" cy="107" r="6"/><circle cx="199" cy="107" r="6"/><circle cx="221" cy="107" r="6"/><circle cx="243" cy="107" r="6"/><circle cx="265" cy="107" r="6"/></g>
+<path d="M45 160 Q30 140 50 125 Q55 140 62 132 Q72 148 55 160 Z" fill="#d1495b" fill-opacity="0.6" stroke="#d1495b"/>
+<line x1="60" y1="75" x2="270" y2="75" stroke="currentColor" stroke-width="2" marker-end="url(#p5a)"/>
+<path d="M340 45 V225 H560 V45" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<line x1="340" y1="65" x2="560" y2="65" stroke="currentColor" stroke-dasharray="6 4"/>
+<g stroke="#2a7ab0" stroke-width="2" marker-end="url(#p5a)"><line x1="385" y1="200" x2="385" y2="95"/><line x1="392" y1="88" x2="508" y2="88"/><line x1="515" y1="95" x2="515" y2="200"/><line x1="508" y1="207" x2="392" y2="207"/></g>
+<path d="M375 255 Q362 238 382 230 Q386 242 392 236 Q402 250 390 255 Z" fill="#d1495b" fill-opacity="0.6" stroke="#d1495b"/>
+<g fill="currentColor" font-family="sans-serif" font-size="13"><text x="155" y="30" text-anchor="middle" font-size="14">Conduction (metal rod)</text><text x="450" y="30" text-anchor="middle" font-size="14">Convection (water)</text><text x="160" y="64" text-anchor="middle" font-size="12">energy flows from hot end to cold end</text><text x="26" y="112" text-anchor="end">hot</text><text x="286" y="112">cold</text><text x="155" y="185" text-anchor="middle" font-size="12">particles vibrate more and pass on vibrations;</text><text x="155" y="202" text-anchor="middle" font-size="12">in metals, free electrons also carry energy</text><text x="395" y="130" font-size="12">warm water rises</text><text x="395" y="145" font-size="12">(less dense)</text><text x="507" y="170" text-anchor="end" font-size="12">cool water sinks</text><text x="507" y="185" text-anchor="end" font-size="12">(denser)</text><text x="405" y="250">heat</text></g>
+</svg>
+
+*Conduction passes energy along a solid; convection moves the warm fluid itself, making a convection current.*
 - **Radiation:** thermal radiation is mainly infrared; it needs no medium (travels through a vacuum, e.g. from the Sun).
   - Dull black surfaces are the best emitters and the best absorbers; shiny white/silver surfaces are the worst emitters and absorbers (best reflectors).
   - *Supplement — Earth's temperature:* the Earth absorbs radiation from the Sun and emits infrared radiation into space. If it absorbs energy faster than it emits it, its temperature rises; if absorption and emission rates are equal, its temperature stays constant.
@@ -130,7 +154,7 @@ Smoke particles in air (in a smoke cell under a light microscope) move in a rand
 - Writing "heat rises" — hot fluid rises because it is less dense.
 - Saying radiation needs a medium, or that shiny surfaces are good emitters.
 - Confusing evaporation and boiling; not saying that the **more energetic** particles escape.
-- Writing an answer about specific heat capacity or kelvin — these are not in 0654 and earn nothing unless the question gives you what you need.
+- Writing an answer about specific heat capacity or kelvin — these are not in 0973 and earn nothing unless the question gives you what you need.
 
 ## Practice questions
 

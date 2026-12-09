@@ -7,10 +7,10 @@
       "q": "Define “fringe benefits”. [2]",
       "ms": [
         "Benefits given to employees in addition to their wage or salary (1)",
-        "Non-cash/non-financial rewards such as a company car, free meals, health insurance, discounts (1) — an example is enough for the second mark"
+        "that have a money value, e.g. a company car, free meals, health insurance, discounts (1) — an example is enough for the second mark"
       ],
       "model": "Fringe benefits are rewards given to workers on top of their wage or salary, such as a company car, free health insurance or staff discounts.",
-      "tip": "Give an example — it often secures the second mark."
+      "tip": "Give an example — it often secures the second mark. Remember: the Cambridge syllabus lists fringe benefits as a FINANCIAL method of motivation."
     },
     {
       "lvl": 1,
@@ -63,42 +63,28 @@
         "Second method — App: applied to the business in the question (1)",
         "Second method — An: consequence for the business explained (1)",
         "e.g. Job rotation (K) — workers move between tasks on the line, e.g. assembly, checking, packing (App) — less boredom, so absenteeism falls and output rises; workers also become multi-skilled to cover absences (An)",
-        "e.g. Job enlargement (K) — more tasks of similar level added to each job (App) — more variety reduces boredom (An)",
+        "e.g. Praise / employee of the month (K) — supervisors recognise the best worker on the line each month (App) — meets esteem needs at low cost, so workers try harder and stay (An)",
         "e.g. Job enrichment (K) — e.g. responsibility for checking quality of their own components (App) — meets esteem needs/Herzberg motivator, so workers feel valued and stay (An)",
-        "e.g. Teamworking / cell production (K) — teams responsible for a whole component (App) — meets social needs, workers take pride and labour turnover falls (An)",
+        "e.g. Teamworking (K) — teams responsible for a whole component (App) — meets social needs, workers take pride and labour turnover falls (An)",
         "e.g. Training (K) — learn new skills, e.g. machine maintenance (App) — chance of promotion, so motivation and productivity rise (An)"
       ],
       "model": "First, SpeedyParts could use job rotation, moving workers between different tasks on the line such as assembling, testing and packing components every few hours. This gives more variety, so workers are less bored and less likely to take days off. It also means workers can cover for each other, so the line keeps running when someone is absent.\nSecond, it could introduce teamworking, where small teams are responsible for producing a complete component and checking its quality. This meets workers’ social needs and gives them responsibility, which Herzberg calls a motivator. Workers feel more valued, so fewer of them leave, reducing the cost of recruiting and training replacements.",
-      "tip": "Link back to the problems in the question: absenteeism and labour turnover. Marking: Do not credit financial methods (piece rate, bonus, commission)."
+      "tip": "Link back to the problems in the question: absenteeism and labour turnover. Marking: Do not credit financial methods (piece rate, bonus, commission, profit sharing, fringe benefits — fringe benefits are financial in the Cambridge syllabus)."
     },
     {
       "lvl": 3,
-      "marks": 6,
-      "q": "CarMax sells new and used cars. Its 12 sales staff are currently paid a fixed salary of $2 400 per month. Sales have been falling, and the manager thinks staff are not trying hard enough. She is considering changing to a lower basic salary plus commission on each car sold.\n\nShould CarMax pay its sales staff a fixed salary or a basic salary plus commission? Justify your answer. [6]",
+      "marks": 8,
+      "q": "CarMax sells new and used cars. Its 12 sales staff are currently paid a fixed salary of $2 400 per month. Sales have been falling, and the manager thinks staff are not trying hard enough. She is considering changing to a lower basic salary plus commission on each car sold.\n\nShould CarMax pay its sales staff a fixed salary or a basic salary plus commission? Justify your answer. [8]",
       "ms": [
-        "Indicative content — K/App (up to 2), An (up to 2), Ev (up to 2):",
+        "Award up to 2 marks for each of: K — relevant points identified (2); App — points applied to CarMax (2); An — developed consequences for the business (2); Ev — a justified decision that does not just repeat earlier points (2). [Cambridge 2027 Paper 1 part (d) format]",
         "Commission: pay linked to sales, so staff have an incentive to sell more cars → revenue rises; cost of pay rises only when sales rise",
         "Commission drawbacks: income less certain → stress/insecurity, staff may leave; may use pushy selling or offer big discounts → customer dissatisfaction / lower profit margin; less teamwork as staff compete",
         "Fixed salary: security, staff can give honest advice and good after-sales service; easy to budget; but no incentive to sell more (current problem)",
         "Herzberg: pay is a hygiene factor; Taylor: money motivates",
         "Ev: a justified decision, e.g. basic + commission because sales are falling and pay will be partly self-financing, provided the basic is high enough for security / commission is paid on profit or customer satisfaction; or keep salary and use non-financial methods if falling sales are caused by external factors"
       ],
-      "levels": [
-        {
-          "m": "5–6",
-          "d": "Developed analysis of both methods applied to CarMax, with a justified decision explaining why it is better than the alternative and/or what it depends on."
-        },
-        {
-          "m": "3–4",
-          "d": "Developed analysis of at least one method applied to CarMax; decision weakly justified or one-sided."
-        },
-        {
-          "m": "1–2",
-          "d": "Knowledge of salary and/or commission, with little application to CarMax."
-        }
-      ],
       "model": "Paying commission would link each salesperson’s pay to the number of cars they sell. This gives them a clear incentive to follow up customers and close more sales, so CarMax’s revenue should rise. It also reduces risk for CarMax, because total pay rises only when sales rise.\nHowever, staff income would become less certain. Some of the 12 staff may feel insecure and leave, and others might pressure customers or give large discounts to make a sale, which could damage CarMax’s reputation and profit margin. A fixed salary of $2 400 gives security and encourages honest advice, but it gives no reward for extra effort, which the manager thinks is the cause of falling sales.\nI recommend a basic salary plus commission, because cars are expensive products where each extra sale adds a lot of revenue, so even a small commission can be a strong incentive. However, this only works if falling sales are caused by low effort and not by a recession or a competitor. CarMax should keep the basic salary high enough for security and pay part of the commission on customer satisfaction scores so that staff do not use pushy selling.",
-      "tip": "Use the context: falling sales, 12 staff, the $2 400 salary. Evaluation should consider what the decision depends on."
+      "tip": "Use the context: falling sales, 12 staff, the $2 400 salary. Evaluation should consider what the decision depends on. 2027 format: this 8-mark question is point-marked — 2 K + 2 App + 2 An + 2 Ev — so you need at least two developed points AND a justified decision."
     }
   ]
 }

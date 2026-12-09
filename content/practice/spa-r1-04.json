@@ -6,8 +6,8 @@
    "b": "Forma, Audiencia, Propósito, Registro."
   },
   {
-   "f": "Escritura dirigida",
-   "b": "Escribir (carta, artículo, discurso) evaluando ideas de uno o dos textos y dando tu opinión."
+   "f": "Escritura dirigida (Sección A)",
+   "b": "Discurso, carta o artículo de 250–350 palabras que evalúa las opiniones de dos textos y da la opinión propia; 40 puntos."
   },
   {
    "f": "Evaluar ideas",
@@ -54,12 +54,32 @@
    "b": "Usar «¡qué pasa!» en un discurso formal o usted en una carta a un amigo."
   },
   {
-   "f": "Qué premia la lectura en este ejercicio",
-   "b": "Ideas de ambos textos, evaluadas y desarrolladas."
+   "f": "Qué premia la lectura (15 puntos)",
+   "b": "Comprender significados explícitos e implícitos, seleccionar ideas de ambos textos y evaluarlas y desarrollarlas."
   },
   {
-   "f": "Qué premia la escritura",
-   "b": "Registro adecuado, estructura, vocabulario variado y ortografía correcta."
+   "f": "Qué premia la redacción (25 puntos)",
+   "b": "Ideas bien expresadas, estructura eficaz, vocabulario variado y preciso, registro adecuado y corrección."
+  },
+  {
+   "f": "Formas posibles en la Sección A",
+   "b": "Solo discurso, carta o artículo (discursivo, argumentativo o persuasivo). No informe, blog ni diario."
+  },
+  {
+   "f": "Reparto de los 40 puntos de la Sección A",
+   "b": "15 lectura (contenido de los textos) + 25 redacción."
+  },
+  {
+   "f": "Qué baja la nota de redacción al nivel 3 o menos",
+   "b": "Seguir el orden de los textos originales o copiar sus palabras."
+  },
+  {
+   "f": "Seis preguntas para evaluar una idea",
+   "b": "¿Pruebas? ¿Generaliza? ¿Quién lo dice y qué interés tiene? ¿Contradice al otro texto? ¿Consecuencias? ¿Qué falta?"
+  },
+  {
+   "f": "Si la tarea da las primeras palabras",
+   "b": "Cópielas exactamente y continúe con naturalidad."
   }
  ],
  "gaps": [
@@ -117,6 +137,19 @@
    "s": "La R de F-A-P-R significa ___ .",
    "a": [
     "registro"
+   ]
+  },
+  {
+   "s": "La Sección A pide entre 250 y ___ palabras.",
+   "a": [
+    "350"
+   ]
+  },
+  {
+   "s": "En la Sección A, ___ puntos son de lectura y 25 de redacción.",
+   "a": [
+    "15",
+    "quince"
    ]
   }
  ],

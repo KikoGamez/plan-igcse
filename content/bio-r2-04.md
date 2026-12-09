@@ -1,17 +1,17 @@
 # Biology: weak topics and definitions
 
-> **Goal:** use your Paper 4 error log to fix your two weakest Biology topics, and make sure you can write every 0654 Biology definition in syllabus wording.
+> **Goal:** use your Paper 4 error log to fix your two weakest Biology topics, and make sure you can write every 0973 Biology definition in your mock (B1–B17, without Drugs) in syllabus wording.
 
 ## Before you start
 
 - Your **error log** from "Mark Paper 4" (Biology lines), plus any Biology mistakes from earlier practice.
 - The Round 1 Biology pages for the topics you need.
 - Blank index cards or a flashcard app; pen; timer.
-- A few unused Biology questions for re-testing: the Round 1 practice questions, or Biology questions (Q1–4) from another 0654 Paper 4 or a 0654 Paper 2 you have not done.
+- A few unused Biology questions for re-testing: the Round 1 practice questions, or Biology questions (Q1–4) from another 0973 Paper 4 or a 0973 Paper 2 you have not done.
 
 ## Exam format reminder
 
-Biology is tested together with Chemistry and Physics in every 0654 paper:
+Biology is tested together with Chemistry and Physics in every 0973 paper:
 - **Paper 2** Multiple Choice (Extended): 45 min, 40 four-option questions on all three sciences, 30 %.
 - **Paper 4** Theory (Extended): 2 h, 120 marks, short-answer and structured questions, 50 % (in the specimen, Q1–4 are Biology, about 40 marks).
 - **Paper 6** Alternative to Practical: 1 h 30 min, 60 marks, 20 %.
@@ -42,7 +42,7 @@ Biology is tested together with Chemistry and Physics in every 0654 paper:
 
 ## Quick-fire revision
 
-Flashcard set — the definitions and descriptions in the 0654 Biology syllabus (C = Core, S = Supplement). Wording follows the syllabus.
+Flashcard set — the definitions and descriptions in the 0973 Biology syllabus for your mock, B1–B17 without B14 Drugs (C = Core, S = Supplement). Wording follows the syllabus.
 
 | Ref | Term | Definition (syllabus wording) |
 |---|---|---|
@@ -86,7 +86,6 @@ Flashcard set — the definitions and descriptions in the 0654 Biology syllabus 
 | B13 C | Hormone | a chemical substance, produced by a gland and carried by the blood, which alters the activity of one or more specific target organs |
 | B13 C | Adrenaline | the hormone secreted in 'fight or flight' situations; effects: increased breathing rate, increased heart rate, increased pupil diameter |
 | B13 S | Homeostasis | the maintenance of a constant internal environment |
-| B14 C | Drug | any substance taken into the body that modifies or affects chemical reactions in the body |
 | B15 C | Asexual reproduction | a process resulting in the production of genetically identical offspring from one parent |
 | B15 C | Sexual reproduction | a process involving the fusion of the nuclei of two gametes to form a zygote and the production of offspring that are genetically different from each other |
 | B15 C | Species | a group of organisms that can reproduce to produce fertile offspring |
@@ -111,15 +110,5 @@ Flashcard set — the definitions and descriptions in the 0654 Biology syllabus 
 | B17 C | Continuous variation | results in a range of phenotypes between two extremes, e.g. body length |
 | B17 C | Discontinuous variation | results in a limited number of phenotypes with no intermediates, e.g. ABO blood groups |
 | B17 C | Mutation | a genetic change (the way in which new alleles are formed) |
-| B18 C | Food chain | shows the transfer of energy from one organism to the next, beginning with a producer |
-| B18 C | Food web | a network of interconnected food chains |
-| B18 C | Producer | an organism that makes its own organic nutrients, usually using energy from sunlight, through photosynthesis |
-| B18 C | Consumer | an organism that gets its energy by feeding on other organisms |
-| B18 C | Herbivore | an animal that gets its energy by eating plants |
-| B18 C | Carnivore | an animal that gets its energy by eating other animals |
-| B18 C | Decomposer | an organism that gets its energy from dead or waste organic material |
-| B18 S | Trophic level | the position of an organism in a food chain and food web |
-| B19 C | Ecosystem | a unit containing the community of organisms and their environment, interacting together |
-| B19 C | Biodiversity | the number of different species that live in an area |
 
 Also learn these "state" facts word for word: xylem – transport of water and mineral ions, and support; phloem – transport of sucrose and amino acids; each pathogen has its own antigens, which have specific shapes (S); specific antibodies have complementary shapes which fit specific antigens (S); a human diploid cell has 23 pairs of chromosomes (S).

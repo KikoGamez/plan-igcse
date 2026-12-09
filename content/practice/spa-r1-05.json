@@ -6,28 +6,8 @@
    "b": "Crea una imagen y atmósfera con detalles sensoriales; no es una historia."
   },
   {
-   "f": "Composición narrativa",
-   "b": "Cuenta una historia con estructura, personajes, tensión y final."
-  },
-  {
-   "f": "Estructura narrativa",
-   "b": "Planteamiento, nudo, clímax, desenlace."
-  },
-  {
-   "f": "In medias res",
-   "b": "Empezar con acción, diálogo o imagen impactante."
-  },
-  {
    "f": "Mostrar, no decir",
    "b": "Le temblaban las manos mejor que Estaba nervioso."
-  },
-  {
-   "f": "Raya (—)",
-   "b": "Signo que abre cada intervención en un diálogo en español."
-  },
-  {
-   "f": "Tiempos de la narración",
-   "b": "Indefinido para acciones (abrió); imperfecto para fondo (llovía)."
   },
   {
    "f": "Los cinco sentidos",
@@ -38,10 +18,6 @@
    "b": "Con una imagen final o cierre circular que resume el ambiente."
   },
   {
-   "f": "Final a evitar",
-   "b": "«Y entonces me desperté y todo era un sueño»."
-  },
-  {
    "f": "Palabras vagas a evitar",
    "b": "cosa, bonito, muy grande."
   },
@@ -50,41 +26,43 @@
    "b": "Frases largas descriptivas + frases cortas para impacto."
   },
   {
-   "f": "Conectores narrativos",
-   "b": "De pronto, Mientras tanto, Al cabo de un rato, Poco después."
-  },
-  {
-   "f": "Acentos en pasados",
-   "b": "llegó, corrió, miró, salí."
-  },
-  {
    "f": "Planificación",
    "b": "Dedica unos 5 minutos a planear antes de escribir."
+  },
+  {
+   "f": "Sección B: formato",
+   "b": "Cuatro títulos (2 descriptivos y 2 narrativos); se elige uno; unas 350–450 palabras; 40 puntos."
+  },
+  {
+   "f": "Reparto de los 40 puntos de la composición",
+   "b": "16 contenido y estructura + 24 estilo y precisión."
+  },
+  {
+   "f": "Plan de cámara (descripción de un lugar)",
+   "b": "Panorama, zona, detalle, cambio en el tiempo, imagen final."
+  },
+  {
+   "f": "Plan para describir a una persona",
+   "b": "Primera imagen, apariencia, gestos y voz, personalidad mostrada con hábitos u objetos, imagen final."
+  },
+  {
+   "f": "Qué lleva la descripción al nivel más alto",
+   "b": "Muchas ideas e imágenes desarrolladas que crean una visión de conjunto convincente, con variedad de enfoque."
+  },
+  {
+   "f": "Qué la deja en nivel 3–4",
+   "b": "Convertirla en una historia o limitarse a detalles sencillos."
+  },
+  {
+   "f": "Visión de conjunto",
+   "b": "La impresión global que deja la descripción."
+  },
+  {
+   "f": "Personificación",
+   "b": "Dar rasgos humanos a cosas: «la estación bostezaba»."
   }
  ],
  "gaps": [
-  {
-   "s": "En español, el diálogo se marca con la ___ .",
-   "a": [
-    "raya"
-   ]
-  },
-  {
-   "s": "En narración, el pretérito ___ expresa acciones puntuales.",
-   "a": [
-    "indefinido",
-    "perfecto simple"
-   ]
-  },
-  {
-   "s": "El imperfecto describe el ___ de la historia.",
-   "a": [
-    "fondo",
-    "ambiente",
-    "escenario",
-    "contexto"
-   ]
-  },
   {
    "s": "Una composición descriptiva no es una ___ .",
    "a": [
@@ -95,30 +73,46 @@
    ]
   },
   {
-   "s": "Los cinco ___ ayudan a describir.",
+   "s": "En la Sección B se eligen ___ de los cuatro títulos.",
    "a": [
-    "sentidos"
+    "uno",
+    "1"
    ]
   },
   {
-   "s": "Nudo es la ___ de la historia.",
+   "s": "La composición debe tener entre 350 y ___ palabras.",
    "a": [
-    "complicación",
-    "complicacion",
-    "problema"
+    "450"
    ]
   },
   {
-   "s": "Empezar con acción se llama in ___ res.",
+   "s": "El estilo y la precisión valen ___ puntos.",
    "a": [
-    "medias"
+    "24",
+    "veinticuatro"
    ]
   },
   {
-   "s": "Hay que evitar el final «todo era un ___ ».",
+   "s": "El contenido y la estructura valen ___ puntos.",
    "a": [
-    "sueño",
-    "sueno"
+    "16",
+    "dieciséis"
+   ]
+  },
+  {
+   "s": "Dar rasgos humanos a un objeto se llama ___ .",
+   "a": [
+    "personificación",
+    "personificacion"
+   ]
+  },
+  {
+   "s": "Una expresión gastada como «blanco como la nieve» es un ___ .",
+   "a": [
+    "cliché",
+    "cliche",
+    "tópico",
+    "topico"
    ]
   }
  ],
@@ -129,22 +123,6 @@
    "points": [
     "Descriptiva: atmósfera sin trama (1)",
     "Narrativa: historia estructurada (1)"
-   ]
-  },
-  {
-   "q": "Escriba dos frases de diálogo con raya. [2]",
-   "model": "—¿Has cerrado la puerta? —preguntó Clara. —Claro que sí —respondió él.",
-   "points": [
-    "Raya al inicio de cada intervención (1)",
-    "Verbo de habla correctamente enmarcado (1)"
-   ]
-  },
-  {
-   "q": "Explique por qué «y todo era un sueño» es un mal final. [2]",
-   "model": "Es un final poco original que no resuelve la historia.",
-   "points": [
-    "Poco original (1)",
-    "No resuelve la trama (1)"
    ]
   },
   {
@@ -162,6 +140,22 @@
     "Vista (1)",
     "Oído (1)",
     "Olfato (1)"
+   ]
+  },
+  {
+   "q": "Describa en dos frases la apariencia y un rasgo de personalidad de una persona mayor, sin nombrar la personalidad. [2]",
+   "model": "Tiene las manos nudosas y un moño blanco sujeto con una horquilla de nácar. Cada tarde deja migas de pan en el alféizar para los gorriones.",
+   "points": [
+    "Apariencia con detalles precisos (1)",
+    "Personalidad mostrada con un hábito (1)"
+   ]
+  },
+  {
+   "q": "Escriba dos elementos de un plan de cámara para «Una estación de esquí al amanecer». [2]",
+   "model": "Panorama: montañas azuladas y pistas vacías bajo la primera luz. Detalle: un monitor que sopla en sus manos junto al telesilla.",
+   "points": [
+    "Panorama (1)",
+    "Detalle concreto (1)"
    ]
   }
  ]

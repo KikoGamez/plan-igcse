@@ -1,6 +1,6 @@
 # Electricity: quantities
 
-> **In the exam:** In Co-ordinated Sciences 0654 (Extended) Physics questions appear alongside Biology and Chemistry. Paper 2 (Multiple Choice, 45 min, 40 questions across all three sciences): typically 1–3 items here (charging by friction, Q = It, R = V ÷ I, resistance of wires, meters). Paper 4 (Theory, 2 h, 120 marks): definitions of current, e.m.f. and p.d. (1–2 marks each) alongside R = V ÷ I and I = Q ÷ t calculations, often inside a circuits question. Paper 6 (Alternative to Practical, 1 h 30 min, 60 marks): measuring current and p.d., finding a resistance, and "the relationship between the p.d. across a wire and its length" are named practical contexts.
+> **In the exam:** In Co-ordinated Sciences 0973 (Extended) Physics questions appear alongside Biology and Chemistry. Paper 2 (Multiple Choice, 45 min, 40 questions across all three sciences): typically 1–3 items here (charging by friction, Q = It, R = V ÷ I, resistance of wires, meters). Paper 4 (Theory, 2 h, 120 marks): definitions of current, e.m.f. and p.d. (1–2 marks each) alongside R = V ÷ I and I = Q ÷ t calculations, often inside a circuits question. Paper 6 (Alternative to Practical, 1 h 30 min, 60 marks): measuring current and p.d., finding a resistance, and "the relationship between the p.d. across a wire and its length" are named practical contexts.
 
 ## What you need to know
 
@@ -17,7 +17,7 @@ Syllabus section P4.2 (Core, then *Supplement* for Extended).
 - Recall and use R = V ÷ I; describe an experiment to find resistance with a voltmeter and an ammeter.
 - *Supplement:* sketch and explain the current–voltage graph of a resistor of constant resistance; resistance of a metallic conductor is directly proportional to its length and inversely proportional to its cross-sectional area.
 
-**Not in 0654** (they are in Physics 0625): electric field patterns (point charge, sphere, plates), I–V graphs of a filament lamp and a diode, and the equations V = W ÷ Q / E = W ÷ Q. Skip them.
+**Not in 0973** (they are in Physics 0625): electric field patterns (point charge, sphere, plates), I–V graphs of a filament lamp and a diode, and the equations V = W ÷ Q / E = W ÷ Q. Skip them.
 
 ## Notes
 
@@ -57,6 +57,25 @@ An electric field is a region in which an electric charge experiences a force. I
 ### Resistance
 
 - R = V ÷ I. Experiment: resistor in series with an ammeter, a variable resistor and a supply; voltmeter in parallel across the resistor; vary the current with the variable resistor; record pairs of V and I; calculate R for each and average (or plot I against V).
+
+<svg viewBox="0 0 600 285" role="img" aria-label="Circuit to measure resistance: cell, ammeter in series, variable resistor in series, resistor with a voltmeter in parallel across it" style="max-width:100%;height:auto">
+<g fill="none" stroke="currentColor" stroke-width="1.8"><path d="M295 60 H80 V116 M80 144 V200 H260 M340 200 H520 V155 M520 105 V60 H305"/><path d="M230 200 V250 H286 M314 250 H370 V200"/><rect x="260" y="193" width="80" height="14"/><rect x="513" y="105" width="14" height="50"/><circle cx="80" cy="130" r="14"/><circle cx="300" cy="250" r="14"/></g>
+<line x1="295" y1="45" x2="295" y2="75" stroke="currentColor" stroke-width="1.8"/><line x1="305" y1="52" x2="305" y2="68" stroke="currentColor" stroke-width="4"/>
+<defs><marker id="p8a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="currentColor"/></marker></defs>
+<line x1="503" y1="165" x2="535" y2="98" stroke="currentColor" stroke-width="1.5" marker-end="url(#p8a)"/>
+<circle cx="230" cy="200" r="3.5" fill="currentColor"/><circle cx="370" cy="200" r="3.5" fill="currentColor"/>
+<g fill="currentColor" font-family="sans-serif" font-size="13"><text x="80" y="135" text-anchor="middle" font-weight="bold">A</text><text x="300" y="255" text-anchor="middle" font-weight="bold">V</text><text x="290" y="40" text-anchor="end">+</text><text x="310" y="40">−</text><text x="300" y="98" text-anchor="middle">cell</text><text x="102" y="135">ammeter (in series)</text><text x="300" y="185" text-anchor="middle">resistor</text><text x="498" y="135" text-anchor="end">variable resistor</text><text x="300" y="280" text-anchor="middle">voltmeter (in parallel)</text></g>
+</svg>
+
+*Measuring resistance: ammeter in series, voltmeter in parallel across the resistor; the variable resistor changes the current. R = V ÷ I.*
+
+<svg viewBox="0 0 600 270" role="img" aria-label="Current–voltage graphs for two resistors of constant resistance: straight lines through the origin; the steeper line is the smaller resistance" style="max-width:100%;height:auto">
+<path d="M70 20 V230 H560" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<g stroke="#2a7ab0" stroke-width="2.5"><line x1="70" y1="230" x2="420" y2="30"/><line x1="70" y1="230" x2="550" y2="130"/></g>
+<g fill="currentColor" font-family="sans-serif" font-size="13"><text x="428" y="40">smaller R (steeper)</text><text x="550" y="116" text-anchor="end">larger R</text><text x="315" y="258" text-anchor="middle">p.d. / V</text><text transform="translate(30 165) rotate(-90)">current / A</text></g>
+</svg>
+
+*I–V graph for a resistor of constant resistance (Supplement): a straight line through the origin, so I ∝ V. Gradient = 1/R, so the steeper line has the smaller resistance.*
 - *Supplement — I–V graph of a resistor of constant resistance:* straight line through the origin (I ∝ V) because R is constant; the gradient of I against V is 1/R, so a steeper line means a smaller resistance.
 - *Supplement — wires:* longer → greater resistance (R ∝ L); thicker → less resistance (R ∝ 1/A). Double the length → double R; double the diameter → area × 4 → R ÷ 4.
 

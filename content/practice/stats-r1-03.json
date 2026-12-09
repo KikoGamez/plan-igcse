@@ -60,6 +60,30 @@
   {
    "f": "How to compare two data sets",
    "b": "Make two comparisons in context, with values: location (mean or median) and spread (sd or IQR). Pair mean with sd, median with IQR."
+  },
+  {
+   "f": "Geometric mean",
+   "b": "ⁿ√(x₁ × x₂ × … × xₙ). For growth rates use multipliers: 5%, 10%, 20% → ∛(1.05 × 1.10 × 1.20) = 1.115 → 11.5% per year."
+  },
+  {
+   "f": "Adding a constant k to every value",
+   "b": "Mean, median and mode all increase by k."
+  },
+  {
+   "f": "Multiplying every value by k",
+   "b": "Mean, median and mode are all multiplied by k."
+  },
+  {
+   "f": "Interdecile range",
+   "b": "90th percentile − 10th percentile (an interpercentile range)."
+  },
+  {
+   "f": "Estimating from a sample",
+   "b": "Sample mean estimates the population mean; population count ≈ sample proportion × population size. Larger samples → more reliable."
+  },
+  {
+   "f": "Which average?",
+   "b": "Mode: qualitative data / most popular size. Median: skewed data or outliers. Mean: symmetrical data, uses all values."
   }
  ],
  "gaps": [
@@ -120,6 +144,13 @@
    "a": [
     "65",
     "65.0"
+   ]
+  },
+  {
+   "s": "The geometric mean of 2, 8 and 32 is ___ .",
+   "a": [
+    "8",
+    "eight"
    ]
   }
  ],

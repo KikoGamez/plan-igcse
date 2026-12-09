@@ -1,85 +1,83 @@
 {
-  "id": "fr-r1-07",
-  "questions": [
-    {
-      "lvl": 1,
-      "marks": 2,
-      "q": "Compréhension orale (transcription — demandez à quelqu'un de vous la lire deux fois, ou lisez-la une fois puis cachez-la).\nVous entendez une annonce dans un supermarché.\n« Chers clients, aujourd'hui au rayon fruits, deux kilos d'oranges pour trois euros cinquante. Cette offre est valable jusqu'à samedi. »\nRépondez en français.\n(a) Combien coûtent deux kilos d'oranges ? [1]\n(b) Jusqu'à quand l'offre est-elle valable ? [1]",
-      "ms": [
-        "(a) 3,50 € / trois euros cinquante (reject 3 €)",
-        "(b) (jusqu'à) samedi"
-      ],
-      "model": "(a) Trois euros cinquante.\n(b) Jusqu'à samedi.",
-      "tip": "Write prices exactly: 'trois euros cinquante' is €3.50 — both numbers are needed."
-    },
-    {
-      "lvl": 1,
-      "marks": 3,
-      "q": "Compréhension orale (transcription). Vous entendez un message pour Emma.\n« Salut Emma, c'est Chloé. Pour la sortie de dimanche, on ne va plus à la plage, parce qu'il va pleuvoir. On ira plutôt à la patinoire. Rendez-vous devant la gare à quatorze heures, pas à treize heures comme prévu. Et n'oublie pas tes gants ! »\nChoisissez la bonne réponse (A, B ou C).\n(a) Où vont-elles dimanche ?  A à la plage  B à la patinoire  C à la gare [1]\n(b) À quelle heure est le rendez-vous ?  A 13h00  B 14h00  C 16h00 [1]\n(c) Qu'est-ce qu'Emma doit apporter ?  A des gants  B un maillot de bain  C un parapluie [1]",
-      "ms": [
-        "(a) B",
-        "(b) B",
-        "(c) A"
-      ],
-      "model": "(a) B (b) B (c) A",
-      "tip": "Every option is mentioned or suggested in the message — 'ne… plus', 'plutôt' and 'pas … comme prévu' point to the right one."
-    },
-    {
-      "lvl": 2,
-      "marks": 4,
-      "q": "Compréhension orale (transcription). Vous entendez Léo et Sarah.\n« — On va au concert vendredi ?\n— Vendredi, je ne peux pas, j'ai un match de basket. Samedi, peut-être ?\n— Samedi, les billets coûtent trente euros, c'est trop cher pour moi.\n— Alors, allons plutôt au festival gratuit dans le parc, dimanche.\n— D'accord ! Mais je dois rentrer avant vingt heures, parce que j'ai un contrôle lundi matin. »\nRépondez en français.\n(a) Pourquoi Sarah ne peut-elle pas aller au concert vendredi ? [1]\n(b) Pourquoi ne vont-ils pas au concert samedi ? [1]\n(c) Où vont-ils aller finalement ? [1]\n(d) Pourquoi Sarah doit-elle rentrer avant vingt heures ? [1]",
-      "ms": [
-        "(a) elle a un match de basket",
-        "(b) c'est trop cher / les billets coûtent 30 euros",
-        "(c) au festival (gratuit) dans le parc (reject 'au concert')",
-        "(d) elle a un contrôle lundi matin"
-      ],
-      "model": "(a) Elle a un match de basket.\n(b) Les billets sont trop chers (trente euros).\n(c) Au festival gratuit dans le parc.\n(d) Parce qu'elle a un contrôle lundi matin.",
-      "tip": "In conversations, plans change: wait for the final decision ('Alors… plutôt… D'accord !')."
-    },
-    {
-      "lvl": 2,
-      "marks": 5,
-      "q": "Compréhension orale (transcription). Vous entendez Lucas, qui fait un échange scolaire.\n« Je suis en échange à Québec, au Canada, depuis trois mois. Ce qui m'a surpris, c'est le froid : en janvier, il a fait moins vingt-cinq degrés ! Ma famille d'accueil est très gentille ; le père est professeur de musique et il m'apprend le piano. Au lycée, les cours finissent à quinze heures, ce qui est génial, parce que j'ai le temps de faire du hockey. La seule chose qui me manque, c'est le pain français ! »\nRépondez en français.\n(a) Depuis combien de temps Lucas est-il à Québec ? [1]\n(b) Qu'est-ce qui l'a surpris ? [1]\n(c) Que fait le père de la famille d'accueil pour Lucas ? [1]\n(d) Pourquoi Lucas aime-t-il l'heure de la fin des cours ? [1]\n(e) Qu'est-ce qui lui manque ? [1]",
-      "ms": [
-        "(a) trois mois",
-        "(b) le froid / il a fait moins vingt-cinq degrés",
-        "(c) il lui apprend le piano (reject 'il est professeur de musique' alone)",
-        "(d) il a le temps de faire du hockey",
-        "(e) le pain français"
-      ],
-      "model": "(a) Depuis trois mois.\n(b) Le froid.\n(c) Il lui apprend le piano.\n(d) Parce qu'il a le temps de faire du hockey.\n(e) Le pain français.",
-      "tip": "Answer the exact question: (c) asks what the father DOES for Lucas, not what his job is."
-    },
-    {
-      "lvl": 3,
-      "marks": 6,
-      "q": "Compréhension orale (transcription). Vous entendez une interview avec Julie, cheffe cuisinière.\n« Quand j'étais petite, je voulais être pilote, mais j'ai découvert la cuisine grâce à ma grand-mère, qui faisait des gâteaux tous les dimanches. Après le collège, j'ai fait un apprentissage de trois ans dans un restaurant. Aujourd'hui, je suis cheffe à Lyon. Le plus dur, ce sont les horaires : je travaille le soir et le week-end, donc je vois peu mes amis. Mais j'adore créer de nouveaux plats, surtout avec des légumes de saison. Dans cinq ans, j'aimerais ouvrir mon propre restaurant, peut-être au bord de la mer. »\nRépondez en français.\n(a) Quel métier Julie voulait-elle faire quand elle était petite ? [1]\n(b) Qui lui a fait découvrir la cuisine ? [1]\n(c) Qu'a-t-elle fait après le collège ? [1]\n(d) Quelle est la conséquence de ses horaires de travail ? [1]\n(e) Qu'est-ce qu'elle aime dans son travail ? [1]\n(f) Quel est son projet pour l'avenir ? [1]",
-      "ms": [
-        "(a) pilote",
-        "(b) sa grand-mère",
-        "(c) un apprentissage (de trois ans)",
-        "(d) elle voit peu ses amis",
-        "(e) créer de nouveaux plats",
-        "(f) ouvrir son propre restaurant (au bord de la mer)"
-      ],
-      "model": "(a) Pilote.\n(b) Sa grand-mère.\n(c) Un apprentissage de trois ans.\n(d) Elle voit peu ses amis.\n(e) Créer de nouveaux plats.\n(f) Ouvrir son propre restaurant, peut-être au bord de la mer.",
-      "tip": "(d) asks for the consequence ('donc…'), not the cause — the hours alone do not answer it."
-    },
-    {
-      "lvl": 3,
-      "marks": 6,
-      "q": "Compréhension orale (transcription). Trois jeunes parlent des réseaux sociaux.\nKarim : « Pour moi, les réseaux sociaux, c'est super : je parle tous les jours avec mes cousins qui habitent au Sénégal. »\nManon : « Je passe trop de temps sur mon portable et après, je n'arrive pas à dormir. En plus, j'ai vu des messages méchants sur une copine. »\nHugo : « On apprend plein de choses avec les vidéos, c'est vrai. Mais il y a beaucoup de fausses informations, il faut faire attention. »\nPour chaque personne, écrivez P (opinion positive), N (opinion négative) ou P+N (positive et négative). Puis donnez une raison en français.\n(a) Karim [2]\n(b) Manon [2]\n(c) Hugo [2]",
-      "ms": [
-        "(a) P",
-        "(a) il parle avec ses cousins (au Sénégal)",
-        "(b) N",
-        "(b) elle n'arrive pas à dormir / elle passe trop de temps sur son portable / messages méchants (harcèlement)",
-        "(c) P+N",
-        "(c) on apprend plein de choses OR il y a beaucoup de fausses informations"
-      ],
-      "model": "(a) P — il parle tous les jours avec ses cousins au Sénégal.\n(b) N — elle n'arrive pas à dormir.\n(c) P+N — on apprend des choses avec les vidéos, mais il y a beaucoup de fausses informations.",
-      "tip": "'C'est vrai… Mais…' usually signals a mixed opinion (P+N)."
-    }
-  ]
+ "id": "fr-r1-07",
+ "questions": [
+  {
+   "lvl": 1,
+   "marks": 2,
+   "q": "Compréhension orale. Demandez à quelqu'un de lire chaque message deux fois. Pour chaque question, cochez la bonne case (A–D).\nMessage 1 : « Allô, c'est le cabinet du docteur Martin. Votre rendez-vous n'est plus mardi : il est déplacé à mercredi, à quatorze heures trente. »\n(a) Le nouveau rendez-vous est… A mardi à 14h30 B mercredi à 14h30 C mercredi à 4h30 D mardi à 10h00\nMessage 2 : « Le magasin ferme à dix-neuf heures, mais ce soir, exceptionnellement, nous fermons une heure plus tôt. »\n(b) Ce soir, le magasin ferme à… A 17h00 B 18h00 C 19h00 D 20h00",
+   "ms": [
+    "(a) B",
+    "(b) B",
+    "1 mark each; a box with two ticks scores 0"
+   ],
+   "model": "(a) B (b) B",
+   "tip": "'n'est plus' and 'une heure plus tôt' change the first information you hear: do the calculation."
+  },
+  {
+   "lvl": 1,
+   "marks": 3,
+   "q": "Compréhension orale. Vous entendez une annonce deux fois. Cochez la bonne case (A–D).\n« Bienvenue au camping Les Pins. La réception est ouverte de huit heures à vingt heures. Le petit-déjeuner est servi au restaurant, pas à la piscine. Le mardi soir, il y a un concert gratuit près du lac. Les vélos se louent à la réception : dix euros par jour. »\n(a) Où prend-on le petit-déjeuner ? A à la réception B au restaurant C à la piscine D près du lac\n(b) Le concert du mardi coûte… A rien B dix euros C huit euros D vingt euros\n(c) Pour louer un vélo, il faut aller… A au lac B au restaurant C à la réception D au parking",
+   "ms": [
+    "(a) B",
+    "(b) A",
+    "(c) C"
+   ],
+   "model": "(a) B (b) A (c) C",
+   "tip": "'pas à la piscine' cancels option C; 'gratuit' becomes 'rien' in the options."
+  },
+  {
+   "lvl": 2,
+   "marks": 5,
+   "q": "Compréhension orale. Vous entendez une conversation deux fois entre Inès et Paul au sujet de leurs amis. Choisissez l'affirmation (A–F) qui correspond à chaque personne. Il y a une affirmation de trop.\n« — Paul, tu as vu Léa ? Elle a un nouveau travail ? — Non, elle cherche toujours, mais elle a commencé des cours de guitare. — Et Malik ? — Il vient de partir au Canada pour ses études. — Sarah va bien ? — Elle s'est cassé la jambe au ski ! — Et Tom ? Il travaille encore au café ? — Non, il a arrêté, il travaille maintenant dans un supermarché. — Et Chloé ? — Elle a adopté un chat, elle est très contente. »\nA a un nouvel animal  B apprend un instrument  C est blessé(e)  D a changé de travail  E étudie à l'étranger  F a trouvé son premier emploi\n(a) Léa (b) Malik (c) Sarah (d) Tom (e) Chloé",
+   "ms": [
+    "(a) B",
+    "(b) E",
+    "(c) C",
+    "(d) D",
+    "(e) A",
+    "F is the extra statement (Léa has NOT found a job)"
+   ],
+   "model": "(a) B (b) E (c) C (d) D (e) A",
+   "tip": "The extra statement is often a trap that is mentioned and then denied: 'elle cherche toujours'."
+  },
+  {
+   "lvl": 2,
+   "marks": 4,
+   "q": "Compréhension orale. Vous entendez une interview deux fois. Cochez la bonne case (A–C).\n« — Nathan, tu fais partie du club de théâtre depuis quand ? — Depuis deux ans. Au début, j'étais très timide, c'est mon prof de français qui m'a conseillé d'essayer. — Vous répétez quand ? — Normalement le lundi, mais ce trimestre, c'est le jeudi parce que la salle est prise. — Et le prochain spectacle ? — En juin, une comédie. J'aurais préféré une pièce policière, mais la majorité a choisi la comédie. »\n(a) Qui a conseillé le théâtre à Nathan ? A ses parents B un professeur C un ami\n(b) Ce trimestre, le club répète… A le lundi B le mardi C le jeudi\n(c) Pourquoi ce changement ? A la salle n'est pas libre B le prof est malade C les élèves l'ont demandé\n(d) Le prochain spectacle sera… A une pièce policière B une comédie C une comédie musicale",
+   "ms": [
+    "(a) B",
+    "(b) C",
+    "(c) A",
+    "(d) B"
+   ],
+   "model": "(a) B (b) C (c) A (d) B",
+   "tip": "'Normalement… mais ce trimestre' and 'j'aurais préféré… mais' both put the answer after 'mais'."
+  },
+  {
+   "lvl": 3,
+   "marks": 4,
+   "q": "Compréhension orale. Vous entendez une interview deux fois. Cochez la bonne case (A–D).\n« Je m'appelle Clara. L'année dernière, j'ai passé trois mois dans une famille à Dakar, au Sénégal. Avant de partir, j'avais peur de ne rien comprendre, mais tout le monde parlait français et la famille m'a tout de suite mise à l'aise. Ce qui m'a le plus surprise, c'est la place de la musique : il y en avait partout, même dans les bus. Le plus difficile, c'était la chaleur, surtout l'après-midi. Je voudrais y retourner, mais cette fois pour travailler comme bénévole dans une école. »\n(a) Avant le séjour, Clara était… A impatiente B inquiète C fatiguée D déçue\n(b) La famille l'a… A ignorée B aidée à se sentir bien C emmenée en bus D aidée à apprendre le wolof\n(c) Le plus difficile pour Clara, c'était… A la langue B la nourriture C la température D la musique\n(d) Elle voudrait retourner au Sénégal pour… A voir sa famille d'accueil B étudier la musique C travailler sans être payée D apprendre à enseigner",
+   "ms": [
+    "(a) B (avais peur = inquiète)",
+    "(b) B (mise à l'aise)",
+    "(c) C (la chaleur)",
+    "(d) C (bénévole = sans être payée)"
+   ],
+   "model": "(a) B (b) B (c) C (d) C",
+   "tip": "The options paraphrase: 'peur' → inquiète, 'chaleur' → température, 'bénévole' → sans être payée."
+  },
+  {
+   "lvl": 3,
+   "marks": 6,
+   "q": "Compréhension orale. Vous entendez la suite de l'interview de Clara deux fois. Pour chaque question, cochez les DEUX bonnes affirmations.\n« Maintenant, je fais des études de langues. Le week-end, je donne des cours de français à des enfants, gratuitement. Je ne regarde presque plus la télévision ; je préfère écouter la radio sénégalaise en ligne. Mes parents étaient contre mon voyage au début, mais aujourd'hui ils sont fiers de moi. L'été prochain, mon frère partira lui aussi, au Québec. »\n(a) A Clara étudie les sciences. B Clara aide des enfants le week-end. C Clara est payée pour ses cours. D Clara écoute une radio du Sénégal. E Clara regarde beaucoup la télé.\n(b) A Ses parents ont toujours aimé l'idée du voyage. B Ses parents sont fiers d'elle maintenant. C Son frère va partir à l'étranger. D Son frère est déjà allé au Sénégal. E Clara partira au Québec l'été prochain.\n(c) Quelles phrases sont vraies sur l'ensemble de l'interview ? A Clara a passé un an au Sénégal. B La musique était très présente à Dakar. C Clara avait peur avant de partir. D La famille ne parlait pas français. E Clara n'aimerait pas y retourner.",
+   "ms": [
+    "(a) B, D",
+    "(b) B, C",
+    "(c) B, C",
+    "1 mark per correct tick; if more than two boxes are ticked, deduct 1 for each extra tick (minimum 0)"
+   ],
+   "model": "(a) B, D (b) B, C (c) B, C",
+   "tip": "Check each statement on its own: one changed detail (un an vs trois mois, Clara vs son frère) makes it false."
+  }
+ ]
 }

@@ -4,7 +4,8 @@
 
 ## Before you start
 
-- **Paper**: one Cambridge IGCSE Co-ordinated Sciences **0654 Paper 4** (Theory, Extended — components 41, 42 or 43) that you have **not** done. Best choice: May/June 2025 or Oct/Nov 2025, the first series on the current 2025–2027 syllabus. If you have done those, use 2024 or 2023: the format (2 hours, 120 marks) is the same, but a few questions may test topics that were removed in 2025 (for Biology, e.g. kidney, eye, tropisms, genetic modification). Skip those parts and note them.
+- **Paper**: one Cambridge IGCSE (9–1) Co-ordinated Sciences **0973 Paper 4** (Theory, Extended — components 41, 42 or 43) that you have **not** done. Best choice: May/June 2025, Oct/Nov 2025 or June 2026, on the current 2025–2027 syllabus. The 0654 (A*–G) Paper 4 of the same series is an equally good choice: its Biology content is word for word the same as 0973. Older papers (2024 or earlier) have the same format (2 hours, 120 marks), but some questions test topics removed in 2025 (for Biology, e.g. kidney, eye, tropisms, genetic modification).
+- **Your mock covers Biology B1–B17 except Drugs (B14).** Skip and note any Biology part on drugs or antibiotics as medicines (B14), food chains, food webs, the carbon cycle or ecosystems (B18), or human influences on ecosystems (B19). Antibiotic resistance as an example of **natural selection** (B17) *is* in your mock.
 - **Not** the Biology 0610 paper: your exam is the combined paper with Biology, Chemistry **and** Physics questions.
 - Do **not** open the mark scheme or examiner report — they are for the "Mark Paper 4" session.
 - **Timer** set to 60 minutes.
@@ -13,7 +14,7 @@
 
 ## Exam format reminder
 
-- **Paper 4 Theory (Extended): 2 hours, 120 marks, 50 % of the IGCSE** (the Double Award grade, A*A* to GG).
+- **Paper 4 Theory (Extended): 2 hours, 120 marks, 50 % of the IGCSE** (0973 is graded 9-9 to 1-1 as a Double Award).
 - Short-answer and structured questions, all compulsory, on the Core **and** Supplement content of all three sciences.
 - In the Cambridge specimen paper there are **12 questions of about 7–14 marks each**: Questions **1–4 Biology**, **5–8 Chemistry**, **9–12 Physics** — roughly 40 marks per science. Real papers follow a similar pattern, but check the order on your paper.
 - Pace: **1 mark per minute**. 120 marks in 120 minutes leaves almost no spare time, so you cannot afford to get stuck.
@@ -48,7 +49,7 @@ The paper is 2 hours, so it fits exactly into two 60-minute sessions:
   - *Suggest*: apply knowledge to an unfamiliar context; any sensible scientific answer may score.
   - *Calculate / Determine*: show working, give the unit, use the significant figures asked for.
   - *Compare*: make comparative points about both things ("A is …, whereas B is …").
-- **Biology questions in this paper** are usually context-based and mix topics (e.g. a photosynthesis experiment followed by translocation and uses of carbohydrates; a disease question moving to vaccination and antibodies). Expect a table or graph to read, a balanced equation (photosynthesis or aerobic respiration), a genetic diagram or Punnett square, and definitions in syllabus wording.
+- **Biology questions in this paper** are usually context-based and mix topics (e.g. a photosynthesis experiment followed by translocation and uses of carbohydrates; a disease question moving to vaccination and antibodies). Expect a table or graph to read, a balanced equation (photosynthesis or aerobic respiration), a labelled diagram (heart, leaf, flower, skin), a genetic diagram or Punnett square, and definitions in syllabus wording.
 - **Graph and data parts**: quote two values with units, state the trend and any peak or plateau.
 - **Genetic diagrams**: parental phenotypes and genotypes, gametes (circled, one allele each), offspring genotypes, phenotypes and ratio (1 : 1 or 3 : 1).
 - **Chemistry part**: balanced symbol equations with state symbols when asked; moles calculations step by step.

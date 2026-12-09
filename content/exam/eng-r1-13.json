@@ -1,0 +1,109 @@
+{
+  "id": "eng-r1-13",
+  "questions": [
+    {
+      "lvl": 1,
+      "marks": 2,
+      "q": "Task: “Your town council plans to turn a public park into a car park. Write a letter to the council giving your views.”\n\nWrite a suitable opening line (greeting) and sign-off for this letter. [2]",
+      "ms": [
+        "Greeting: Dear Sir or Madam / Dear Councillors (1)",
+        "Matching sign-off: Yours faithfully (or Yours sincerely only if a named person is greeted) (1)"
+      ],
+      "model": "Dear Sir or Madam, … Yours faithfully,",
+      "tip": "Match the sign-off to the greeting."
+    },
+    {
+      "lvl": 1,
+      "marks": 2,
+      "q": "Give two features that show a piece of writing is an article rather than a letter. [2]",
+      "ms": [
+        "Headline / subheading (1)",
+        "Hook opening for a general readership / no greeting or sign-off / addresses readers (1)"
+      ],
+      "model": "It has a headline, and it opens with a hook aimed at readers instead of a greeting such as “Dear…”.",
+      "tip": "Form features are part of W4."
+    },
+    {
+      "lvl": 2,
+      "marks": 4,
+      "q": "Rewrite this paragraph from a letter to a headteacher in an appropriate formal register. [4]\n\n“Look, the new phone rule is honestly ridiculous. Loads of us use our phones for homework stuff and it’s not fair that everyone gets punished cos a few people mess about.”",
+      "ms": [
+        "Removes slang/informal words (loads, stuff, cos, mess about) (1)",
+        "Removes contractions / uses full forms (1)",
+        "Polite, respectful tone even while disagreeing (1)",
+        "Keeps the meaning: phones used for homework; unfair to punish everyone (1)"
+      ],
+      "model": "With respect, I believe the new phone rule is unfair. Many students rely on their phones for homework applications and timetables, and it seems unjust that everyone should be penalised for the behaviour of a small number.",
+      "tip": "Keep the argument, change the words."
+    },
+    {
+      "lvl": 2,
+      "marks": 4,
+      "q": "Write the opening (about 60 words) of a speech to your classmates persuading them to join a beach clean-up. [4]",
+      "ms": [
+        "Greets/addresses audience (1)",
+        "Hook: question, striking fact or short anecdote (1)",
+        "Clear purpose/position (1)",
+        "Register: lively, direct, inclusive ‘we/you’, controlled (1)"
+      ],
+      "model": "Good morning, everyone. Quick question: how many of you swam at Playa Norte this summer? Now – how many of you noticed the bottle caps, the crisp packets, the knot of fishing line by the rocks? We all enjoy that beach. This Saturday, we can give something back. I want every one of you there.",
+      "tip": "Speech = greeting + hook + direct address + call to action."
+    },
+    {
+      "lvl": 3,
+      "marks": 6,
+      "q": "Write the first two sections (about 120 words) of a REPORT for your headteacher on whether the school should replace printed textbooks with tablets. Use subheadings. [6]",
+      "ms": [
+        "Title and/or To/From/Subject (1)",
+        "Introduction stating purpose (1)",
+        "Subheadings used (e.g. Background, Findings / Advantages) (1)",
+        "Impersonal, objective tone; no rhetorical questions (1)",
+        "Evidence presented factually (1)",
+        "Accurate, formal language (1)"
+      ],
+      "levels": [
+        {
+          "m": "5–6",
+          "d": "All conventions of a report (title, purpose, subheadings), consistently impersonal and formal, evidence presented clearly, accurate."
+        },
+        {
+          "m": "3–4",
+          "d": "Some report features and a mostly formal tone; some slips into speech or article style."
+        },
+        {
+          "m": "1–2",
+          "d": "Little sense of a report; informal or persuasive register; errors."
+        }
+      ],
+      "model": "Report: Replacing Printed Textbooks with Tablets\nTo: Mrs Duarte, Headteacher   From: Year 10 Student Council\n\nPurpose\nThis report considers the proposal to replace printed textbooks with tablets from next September and makes recommendations.\n\nFindings: advantages\nTablets would reduce the weight students carry each day and allow textbooks to be updated quickly. Several teachers reported that interactive exercises increase participation. However, a survey of 120 students found that a quarter have unreliable internet access at home, which would limit their ability to study.",
+      "tip": "A report presents findings and recommendations; it does not try to stir emotions."
+    },
+    {
+      "lvl": 3,
+      "marks": 8,
+      "q": "The same content must be written for two audiences: (a) a letter to the head of the local council and (b) an article for a student magazine. The topic is a plan to close the town’s skate park.\n\nWrite the opening paragraph of each (about 60 words each) and explain two differences in register. [8]",
+      "ms": [
+        "(a) letter: correct greeting, reason for writing, formal and polite, position (2)",
+        "(b) article: headline, hook, lively semi-formal style aimed at students, position (2)",
+        "Explanation of register difference 1, e.g. vocabulary/contractions (2)",
+        "Explanation of register difference 2, e.g. direct address/rhetorical questions vs measured statements (2)"
+      ],
+      "levels": [
+        {
+          "m": "7–8",
+          "d": "Both openings convincingly in form and register; two precise, well-explained differences."
+        },
+        {
+          "m": "4–6",
+          "d": "Both openings mostly appropriate; differences identified with some explanation."
+        },
+        {
+          "m": "1–3",
+          "d": "Little difference between the two; differences asserted, not explained."
+        }
+      ],
+      "model": "(a) Dear Councillor Méndez, I am writing to express my concern about the proposal to close the skate park on Calle Mayor. Although I recognise the cost of maintaining it, the park is one of the few safe, free spaces for young people in our town, and I urge the council to reconsider.\n\n(b) Grind to a Halt? Our Skate Park Needs You. If you have ever spent a Saturday afternoon perfecting an ollie on the half-pipe, listen up: the council wants to close it. Bulldozers, barriers, gone. Here is why we should not let that happen.\n\nDifferences: the letter uses formal vocabulary and full forms (“I recognise”, “I urge”) while the article uses informal, energetic language and a pun in the headline. The letter addresses one official politely; the article talks directly to students with ‘you’ and fragments for impact.",
+      "tip": "Same argument, different voice."
+    }
+  ]
+}

@@ -2,77 +2,82 @@
  "id": "fr-r1-01",
  "cards": [
   {
-   "f": "Four components of IGCSE French 0520?",
-   "b": "Listening, Reading, Speaking, Writing: 25% each."
+   "f": "Papers in the January French mock?",
+   "b": "Paper 1 Listening, Paper 3 Speaking, Paper 4 Writing. No Reading paper (it returns in June). Each is 25% of the IGCSE."
   },
   {
-   "f": "Topic area A?",
-   "b": "Everyday activities: home, routine, school, food and drink, health."
+   "f": "Paper 1 Listening: time, marks, questions?",
+   "b": "≈50 min including 6 min transfer time; 40 marks; 37 questions, all multiple choice or matching; each recording heard twice."
   },
   {
-   "f": "Topic area B?",
-   "b": "Personal and social life: family, friends, hobbies, holidays, festivals."
+   "f": "Listening Questions 35–37 task?",
+   "b": "Five statements per question: tick the TWO true ones (2 marks each, 6 in total)."
   },
   {
-   "f": "Topic area C?",
-   "b": "The world around us: town, shopping, services, environment, weather, transport."
+   "f": "Listening Questions 15–19 task?",
+   "b": "Match names of people, places, items or activities with statements A–F (one statement is spare)."
   },
   {
-   "f": "Topic area D?",
-   "b": "The world of work: further education, careers, part-time jobs, communication."
+   "f": "Speaking: what happens in the 10 minutes of preparation?",
+   "b": "You study the role-play scenario on your candidate card. No notes allowed. You are not told the conversation topics."
   },
   {
-   "f": "Topic area E?",
-   "b": "The international world: travel, tourism, life abroad, world issues."
+   "f": "Speaking structure?",
+   "b": "Greeting (30 s, not marked) → role play ≈2 min (5 questions × 2 marks) → topic conversation 1 (A or B, 4 min) → topic conversation 2 (C, D or E, 4 min)."
   },
   {
-   "f": "Cochez la bonne case",
-   "b": "Tick the correct box."
+   "f": "Speaking: how are the conversations marked?",
+   "b": "Both together: Communication /15 + Quality of Language /15. Total paper = 10 + 15 + 15 = 40."
   },
   {
-   "f": "Répondez en français",
-   "b": "Answer in French (answering in English loses the mark)."
+   "f": "Writing paper structure?",
+   "b": "1 h, 45 marks: Q1 form (5), Q2 80–90 words (12), Q3 email/letter or article/blog 130–140 words (28)."
   },
   {
-   "f": "Vrai ou faux ? Corrigez les phrases fausses",
-   "b": "True or false? Correct the false sentences."
+   "f": "Q3 Writing: three marking criteria?",
+   "b": "Task completion /10, Range /10, Accuracy /8."
   },
   {
-   "f": "Complétez les phrases",
-   "b": "Complete the sentences."
+   "f": "Topic area A sub-topics?",
+   "b": "Time expressions; food and drink; the human body and health; travel and transport."
+  },
+  {
+   "f": "Topic area B sub-topics?",
+   "b": "Self, family and friends; in the home; colours; clothes and accessories; leisure time."
+  },
+  {
+   "f": "Topic area C sub-topics?",
+   "b": "People and places; natural world, environment, climate, weather; communications and technology; built environment and shopping; measurements; materials."
+  },
+  {
+   "f": "Topic area D sub-topics?",
+   "b": "Education (schools, classroom, subjects, studying); work (jobs, careers, workplace)."
+  },
+  {
+   "f": "Topic area E sub-topics?",
+   "b": "Countries, nationalities and languages; culture, customs, faiths and celebrations."
   },
   {
    "f": "What is a distractor in Listening?",
-   "b": "Information that sounds like the answer but is not, e.g. a plan later cancelled (« mais finalement… »)."
-  },
-  {
-   "f": "Why must you wait for the final decision in Listening?",
-   "b": "Speakers change their minds; « Je voulais… mais finalement… » means the answer comes after « mais »."
-  },
-  {
-   "f": "What is 'lifting' in Reading?",
-   "b": "Copying words from the text. Only copy the relevant part, not a whole sentence containing wrong extra information."
-  },
-  {
-   "f": "What does a top Speaking/Writing answer include?",
-   "b": "Three time frames, opinions with reasons, connectives, one or two ambitious structures, and accurate basics."
-  },
-  {
-   "f": "Give three French connectives with meanings",
-   "b": "cependant (however), donc (so), par contre (on the other hand), ensuite (next), pourtant (yet)."
+   "b": "An option that is mentioned in the recording but is not the answer, e.g. a plan later cancelled (« mais finalement… »)."
   }
  ],
  "gaps": [
   {
-   "s": "Each of the four components of 0520 is worth ___ % of the qualification.",
+   "s": "The Listening paper has ___ questions and 40 marks.",
    "a": [
-    "25",
-    "25%",
-    "25 %"
+    "37"
    ]
   },
   {
-   "s": "In Listening, each recording is normally played ___ .",
+   "s": "At the end of Listening you have ___ minutes to transfer your answers.",
+   "a": [
+    "6",
+    "six"
+   ]
+  },
+  {
+   "s": "In Listening, each recording is played ___ .",
    "a": [
     "twice",
     "two times",
@@ -81,83 +86,74 @@
    ]
   },
   {
-   "s": "The instruction « ___ en français » means 'Answer in French'.",
+   "s": "The instruction « ___ (✓) la bonne case » means 'Tick the correct box'.",
    "a": [
-    "Répondez",
-    "Repondez"
+    "Cochez"
    ]
   },
   {
-   "s": "The instruction « Cochez la bonne ___ » means 'Tick the correct box'.",
+   "s": "Speaking conversation 2 is on a sub-topic from area C, D or ___ .",
    "a": [
-    "case"
+    "E"
    ]
   },
   {
-   "s": "Topic area ___ covers the world of work.",
+   "s": "Each role-play answer is worth up to ___ marks.",
    "a": [
-    "D"
+    "2",
+    "two",
+    "deux"
    ]
   },
   {
-   "s": "Copying a whole sentence from the Reading text can lose the mark if it contains wrong extra ___ .",
+   "s": "Writing Q3 is about 130–___ words.",
    "a": [
-    "information",
-    "info",
-    "detail",
-    "details",
-    "informations"
+    "140"
    ]
   },
   {
-   "s": "« Normalement, je vais au collège à vélo, mais aujourd'hui… » The words about the bike are a ___ .",
+   "s": "Writing Q2 is about ___–90 words.",
    "a": [
-    "distractor",
-    "distracteur"
-   ]
-  },
-  {
-   "s": "The Writing long task in this plan is ___ words (give the lower figure).",
-   "a": [
-    "130"
+    "80"
    ]
   }
  ],
  "short": [
   {
-   "q": "Name the four components of IGCSE French 0520 and say how much each is worth. [2]",
-   "model": "Listening, Reading, Speaking and Writing, each worth 25%.",
+   "q": "Describe the structure and marks of the Speaking test. [3]",
+   "model": "10 min preparation (role-play card, no notes); greeting not marked; role play with 5 questions × 2 marks = 10; two 4-minute topic conversations (A/B then C/D/E) marked together for Communication /15 and Quality of Language /15; total 40.",
    "points": [
-    "All four components named (1)",
-    "25% each (1)"
+    "Preparation and role play 5 × 2 (1)",
+    "Two conversations, A/B and C/D/E, 4 min each (1)",
+    "Communication 15 + Quality of Language 15 = 40 total (1)"
    ]
   },
   {
-   "q": "Listening: « Je voulais acheter un pantalon, mais il était trop cher, alors j'ai pris un tee-shirt. » What did she buy? Explain. [2]",
-   "model": "She bought a t-shirt. The trousers were a distractor because they were too expensive.",
+   "q": "Listening: « Je voulais acheter un pantalon, mais il était trop cher, alors j'ai pris un tee-shirt. » Qu'est-ce qu'elle a acheté ? A un pantalon B un tee-shirt C une jupe D rien. Explain. [2]",
+   "model": "B. The trousers are mentioned first but she did not buy them because they were too expensive: they are the distractor.",
    "points": [
-    "Un tee-shirt (1)",
-    "Trousers were wanted but not bought / distractor (1)"
+    "B / un tee-shirt (1)",
+    "Trousers = distractor, not bought (1)"
    ]
   },
   {
-   "q": "Translate these exam instructions: (a) Répondez en français (b) Corrigez les phrases fausses. [2]",
-   "model": "(a) Answer in French. (b) Correct the false sentences.",
+   "q": "Translate: (a) Cochez les deux bonnes affirmations (b) Répondez à la question 3(a) ou à la question 3(b). [2]",
+   "model": "(a) Tick the two correct statements. (b) Answer question 3(a) or question 3(b).",
    "points": [
-    "(a) Answer in French (1)",
-    "(b) Correct the false sentences (1)"
+    "(a) correct (1)",
+    "(b) correct (1)"
    ]
   },
   {
-   "q": "Explain why missing one bullet point in a Writing task is costly. [2]",
-   "model": "Communication marks depend on covering every bullet clearly, so a missing bullet caps the communication mark.",
+   "q": "Explain why missing one bullet point in Writing Q2 or Q3 is costly. [2]",
+   "model": "The task-completion mark depends on completing all the tasks in enough detail, so a missing bullet drops you into a lower band.",
    "points": [
     "Every bullet must be covered (1)",
-    "Missing one caps the communication mark (1)"
+    "Missing one lowers the task/communication band (1)"
    ]
   },
   {
-   "q": "Improve this Speaking answer: « J'aime le sport. » Give three ways. [3]",
+   "q": "Improve this conversation answer: « J'aime le sport. » Give three ways. [3]",
    "model": "Add a reason (parce que c'est rapide), add a past example (le week-end dernier, j'ai joué un match) and add a future plan (l'année prochaine, je voudrais m'inscrire dans un club).",
    "points": [
     "Opinion with a reason (1)",

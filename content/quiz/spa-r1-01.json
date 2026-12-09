@@ -3,6 +3,18 @@
   "questions": [
     {
       "type": "mcq",
+      "q": "In the writing paper (0502 Directed Writing and Composition), how are the 40 marks of Section A divided?",
+      "options": [
+        "40 for writing only",
+        "20 reading + 20 writing",
+        "15 reading + 25 writing",
+        "16 content and structure + 24 style and accuracy"
+      ],
+      "answer": 2,
+      "why": "Section A: 15 marks for the content taken from the texts (reading) and 25 for the quality of the writing. 16 + 24 is the split for the composition."
+    },
+    {
+      "type": "mcq",
       "q": "A question says « Explique con sus propias palabras… ». What must you do?",
       "options": [
         "Copy the sentence that contains the answer",

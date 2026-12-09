@@ -60,6 +60,38 @@
   {
    "f": "Two faults of response boxes",
    "b": "Overlapping boxes (0–1, 1–2) and not exhaustive (no box for 'more than 5'). Also give a time frame, e.g. per week."
+  },
+  {
+   "f": "Ordinal data",
+   "b": "Qualitative data with a natural order, e.g. grades A–E or 'poor/fair/good'."
+  },
+  {
+   "f": "Multivariate data",
+   "b": "Three or more variables recorded for each item."
+  },
+  {
+   "f": "Explanatory vs response variable",
+   "b": "Explanatory (independent) may cause the change and goes on the x-axis; response (dependent) is measured and goes on the y-axis."
+  },
+  {
+   "f": "Effect of grouping data",
+   "b": "Easier to summarise and display, but exact values are lost, so calculations (e.g. mean from midpoints) are only estimates."
+  },
+  {
+   "f": "Cluster sampling",
+   "b": "Choose some natural groups (e.g. schools) at random and sample within them. Cheap for spread-out populations, but clusters may not be representative."
+  },
+  {
+   "f": "Opportunity and judgement sampling",
+   "b": "Opportunity: whoever is available. Judgement: researcher picks who they think is representative. Quick and cheap, but likely to be biased."
+  },
+  {
+   "f": "Capture–recapture formula",
+   "b": "N = (n₁ × n₂) ÷ m: n₁ marked first, n₂ in second sample, m marked in second sample. Not given in the exam."
+  },
+  {
+   "f": "Capture–recapture assumptions",
+   "b": "Closed population (no births, deaths, migration); marked animals mix randomly; equal chance of capture; marks not lost."
   }
  ],
  "gaps": [
@@ -112,6 +144,18 @@
    "s": "An interviewer is told to ask 15 men and 15 women and chooses whom to ask. This is ___ sampling.",
    "a": [
     "quota"
+   ]
+  },
+  {
+   "s": "40 animals are marked; later 50 are caught and 8 are marked. The estimated population is ___ .",
+   "a": [
+    "250"
+   ]
+  },
+  {
+   "s": "Data such as grades A, B, C that can be put in order are called ___ data.",
+   "a": [
+    "ordinal"
    ]
   }
  ],

@@ -1,0 +1,163 @@
+{
+ "id": "stats-r1-10",
+ "cards": [
+  {
+   "f": "Statistical enquiry cycle",
+   "b": "Plan (hypothesis, method) → collect data → process and represent → interpret and discuss → refine and repeat."
+  },
+  {
+   "f": "Hypothesis",
+   "b": "A statement (not a question) that can be tested by collecting and analysing data, e.g. 'As cars get older their value goes down.'"
+  },
+  {
+   "f": "Constraints on an investigation",
+   "b": "Time, cost, ethical issues, confidentiality, convenience (e.g. no sampling frame)."
+  },
+  {
+   "f": "Strategies for non-response",
+   "b": "Reminders/follow-up, incentives, interviews instead of postal questionnaires, a larger initial sample."
+  },
+  {
+   "f": "Laboratory experiment",
+   "b": "Controlled conditions; the researcher changes the explanatory variable. Good control but may be unrealistic."
+  },
+  {
+   "f": "Field experiment",
+   "b": "In a real setting (e.g. a farm). More realistic, but not all other variables can be controlled."
+  },
+  {
+   "f": "Natural experiment",
+   "b": "The explanatory variable changes without the researcher's control, e.g. before/after a new law."
+  },
+  {
+   "f": "Simulation",
+   "b": "Using random numbers to model a real situation, e.g. digits 0–3 = rain when P(rain) = 0.4."
+  },
+  {
+   "f": "Reliability",
+   "b": "The extent to which repeated measurements give similar results. Larger samples and repeats improve it."
+  },
+  {
+   "f": "Validity",
+   "b": "The extent to which the data measure what was intended."
+  },
+  {
+   "f": "Random response technique",
+   "b": "Toss a coin privately: heads → answer Yes; tails → answer truthfully. Estimate = (Yes − n/2) ÷ (n/2)."
+  },
+  {
+   "f": "Extraneous variable",
+   "b": "A variable other than the explanatory variable that could affect the response, e.g. age or diet in a drug trial."
+  },
+  {
+   "f": "Control group",
+   "b": "A group that does not receive the treatment (or gets a placebo), used for comparison."
+  },
+  {
+   "f": "Matched pairs",
+   "b": "Each person in the treatment group is paired with a similar person (age, gender…) in the control group to control extraneous variables."
+  },
+  {
+   "f": "Cleaning data",
+   "b": "Before analysis: deal with missing values, wrong formats (units, symbols), impossible values and outliers."
+  }
+ ],
+ "gaps": [
+  {
+   "s": "The extent to which data measure what they are meant to measure is called ___ .",
+   "a": [
+    "validity"
+   ]
+  },
+  {
+   "s": "A group that is given no treatment, for comparison, is called a ___ group.",
+   "a": [
+    "control"
+   ]
+  },
+  {
+   "s": "An experiment where the researcher has no control over the explanatory variable is a ___ experiment.",
+   "a": [
+    "natural"
+   ]
+  },
+  {
+   "s": "Pairing similar people, one in each group, is called matched ___ .",
+   "a": [
+    "pairs"
+   ]
+  },
+  {
+   "s": "A trial run of an experiment to check the method is called a ___ .",
+   "a": [
+    "pre-test",
+    "pretest",
+    "pre test"
+   ]
+  },
+  {
+   "s": "A variable that is not being studied but could affect the results is an ___ variable.",
+   "a": [
+    "extraneous"
+   ]
+  },
+  {
+   "s": "A hypothesis must be written as a ___ , not a question.",
+   "a": [
+    "statement"
+   ]
+  },
+  {
+   "s": "Sources of secondary data should always be ___ .",
+   "a": [
+    "acknowledged",
+    "referenced",
+    "cited"
+   ]
+  }
+ ],
+ "short": [
+  {
+   "q": "Write a hypothesis to test whether people who live in the countryside walk more than people who live in towns. [1]",
+   "model": "People who live in the countryside walk more kilometres per week than people who live in towns.",
+   "points": [
+    "a statement comparing the two groups",
+    "measurable variable (e.g. km per week)"
+   ]
+  },
+  {
+   "q": "Explain the difference between a laboratory experiment and a field experiment. [2]",
+   "model": "A laboratory experiment is carried out in controlled conditions where other variables are kept the same. A field experiment is carried out in a real-world setting where not all other variables can be controlled.",
+   "points": [
+    "laboratory: controlled conditions",
+    "field: real setting, less control"
+   ]
+  },
+  {
+   "q": "400 people use the random response technique (heads → Yes; tails → truthful). 236 say Yes. Estimate the proportion who would truthfully say Yes. [3]",
+   "model": "About 200 say Yes because of heads. 236 − 200 = 36 Yes answers from about 200 truthful people. 36 ÷ 200 = 0.18.",
+   "points": [
+    "200 automatic Yes",
+    "36 from the truthful half",
+    "0.18"
+   ]
+  },
+  {
+   "q": "A drug company tests a new pill on volunteers. Explain why it should use matched pairs. [2]",
+   "model": "Each volunteer taking the pill is matched with a similar volunteer (same age, gender, health) who takes a placebo, so any difference in results is likely to be due to the pill and not to extraneous variables.",
+   "points": [
+    "pair similar people, one in each group",
+    "controls extraneous variables so differences are due to the pill"
+   ]
+  },
+  {
+   "q": "A data set of ages contains '17 yrs', '230' and a blank. Explain how to clean it. [3]",
+   "model": "Remove the text 'yrs' so 17 is stored as a number; check 230 against the original record (impossible) and correct or remove it; leave out or follow up the missing value and note it.",
+   "points": [
+    "remove units/symbols",
+    "impossible value checked and corrected/removed",
+    "missing value dealt with"
+   ]
+  }
+ ]
+}

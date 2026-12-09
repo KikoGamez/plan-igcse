@@ -57,22 +57,20 @@
     {
       "lvl": 3,
       "marks": 6,
-      "q": "Lisez le texte de Malik et répondez aux questions en français.\n« L'année prochaine, j'irai au lycée technique, c'est décidé. J'aimerais devenir mécanicien, mais mes parents préféreraient que je fasse des études longues. Si j'avais de meilleures notes en maths, je pourrais peut-être devenir ingénieur. Cet été, je vais travailler dans le garage de mon oncle ; il me paiera dix euros de l'heure. Un jour, je voudrais ouvrir mon propre garage au Maroc, où habitent mes grands-parents. »\n(a) Où ira Malik l'année prochaine ? [1]\n(b) Quel métier aimerait-il faire ? [1]\n(c) Qu'est-ce que ses parents préféreraient ? [1]\n(d) À quelle condition pourrait-il devenir ingénieur ? [1]\n(e) Combien gagnera-t-il cet été ? [1]\n(f) Pourquoi voudrait-il ouvrir un garage au Maroc ? [1]",
+      "q": "Compréhension orale (transcription — demandez à quelqu'un de vous la lire deux fois). Vous entendez Malik.\n« L'année prochaine, j'irai au lycée technique, c'est décidé. J'aimerais devenir mécanicien, mais mes parents préféreraient que je fasse des études longues. Si j'avais de meilleures notes en maths, je pourrais peut-être devenir ingénieur. Cet été, je vais travailler dans le garage de mon oncle ; il me paiera dix euros de l'heure. Un jour, je voudrais ouvrir mon propre garage au Maroc, où habitent mes grands-parents. »\nCochez les deux bonnes affirmations pour chaque question.\n(a) A Malik ira au lycée technique l'année prochaine. B Malik veut devenir ingénieur. C Ses parents voudraient qu'il fasse de longues études. D Malik a de très bonnes notes en maths. E Malik ne sait pas encore où il ira. [2]\n(b) A Cet été, Malik travaillera pour son oncle. B Il gagnera dix euros par jour. C Il a déjà son propre garage. D Il voudrait travailler au Maroc plus tard. E Ses parents habitent au Maroc. [2]\n(c) Pour chaque phrase, futur (F) ou conditionnel (C) ? « j'irai » / « je pourrais » [2]",
       "ms": [
-        "(a) au lycée technique",
-        "(b) mécanicien",
-        "(c) qu'il fasse des études longues",
-        "(d) s'il avait de meilleures notes en maths",
-        "(e) dix euros de l'heure (de l'heure needed)",
-        "(f) ses grands-parents y habitent / habitent au Maroc"
+        "(a) A, C",
+        "(b) A, D",
+        "(b) B is wrong: dix euros de l'heure (per hour); E is wrong: his grandparents live there",
+        "(c) j'irai = F (1); je pourrais = C (1)"
       ],
-      "model": "(a) Au lycée technique.\n(b) Mécanicien.\n(c) Qu'il fasse des études longues.\n(d) S'il avait de meilleures notes en maths.\n(e) Dix euros de l'heure.\n(f) Parce que ses grands-parents y habitent.",
-      "tip": "The futur (j'irai) is a definite plan; the conditionnel (j'aimerais, je pourrais) is a wish or possibility."
+      "model": "(a) A, C\n(b) A, D\n(c) j'irai: futur; je pourrais: conditionnel",
+      "tip": "The futur (j'irai, il me paiera) is a definite plan; the conditionnel (j'aimerais, je pourrais) is a wish or possibility — wrong statements often turn a wish into a fact."
     },
     {
       "lvl": 3,
       "marks": 8,
-      "q": "Écriture. Écrivez 80–100 mots en français : « Ma vie dans dix ans ».\nMentionnez :\n• où vous habiterez et avec qui\n• le travail que vous ferez\n• ce que vous feriez si vous gagniez beaucoup d'argent\n• une chose que vous avez déjà décidée pour l'année prochaine",
+      "q": "Écriture. Écrivez 80–90 mots en français : « Ma vie dans dix ans ».\nMentionnez :\n• où vous habiterez et avec qui\n• le travail que vous ferez\n• ce que vous feriez si vous gagniez beaucoup d'argent\n• une chose que vous avez déjà décidée pour l'année prochaine",
       "ms": [
         "where and with whom, in the futur simple",
         "future job in the futur simple",

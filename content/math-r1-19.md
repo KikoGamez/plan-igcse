@@ -4,7 +4,7 @@
 
 ## What you need to know
 
-- Understand and use set language, notation and Venn diagrams to describe sets and represent relationships between sets (up to three sets): n(A), ∈, ∉, A′, ∪, ∩, ⊆, ⊄, ξ, ∅.
+- Understand and use set language, notation and Venn diagrams to describe sets and represent relationships between sets (up to three sets): n(A), ∈, ∉, A′, ∪, ∩, ⊆, ⊈, ξ, ∅; sets defined by a rule, e.g. {x: x is a natural number}, {x: 2 ≤ x ≤ 7}.
 - Understand and use the probability scale from 0 to 1; calculate the probability of a single event; know P(not A) = 1 − P(A).
 - Understand relative frequency as an estimate of probability; calculate expected frequencies.
 - Calculate the probability of combined events using, where appropriate: sample space diagrams, Venn diagrams, tree diagrams.
@@ -23,10 +23,16 @@
 | A ∩ B | intersection: in A **and** B | {3, 6, 12} |
 | A ∪ B | union: in A **or** B (or both) | {1, 2, 3, 4, 6, 9, 12} |
 | ⊆ | is a subset of | {3, 6} ⊆ A |
-| ⊄ | is not a subset of | {1, 3} ⊄ A |
+| ⊈ | is not a subset of | {1, 3} ⊈ A |
 | ∅ | the empty set | A ∩ {5, 7} = ∅ |
 
 Shading regions: A ∩ B′ = in A but not in B; (A ∪ B)′ = outside both circles; A′ ∪ B = everything except "A only".
+
+Sets can be described by a rule: {x: x is a prime number less than 10} = {2, 3, 5, 7}; {x: 1 ≤ x < 4, x an integer} = {1, 2, 3}; {(x, y): y = 2x + 1} is the set of points on a line.
+
+<svg viewBox="0 0 600 300" role="img" aria-label="Venn diagram regions for two sets A and B inside the universal set, and the regions of a three-set Venn diagram" style="max-width:100%;height:auto" xmlns="http://www.w3.org/2000/svg" font-family="sans-serif"><polygon points="20.0,20.0 290.0,20.0 290.0,290.0 20.0,290.0" stroke="currentColor" fill="none" stroke-width="1.5"/><text x="30.0" y="42.0" text-anchor="start" font-size="15" fill="currentColor" stroke="none">ξ</text><path d="M155,79.4 A70,70 0 0 1 155,200.6 A70,70 0 0 1 155,79.4 Z" fill="#2a7ab0" fill-opacity="0.25" stroke="none"/><circle cx="120.0" cy="140.0" r="70.0" stroke="currentColor" fill="none" stroke-width="1.5"/><circle cx="190.0" cy="140.0" r="70.0" stroke="currentColor" fill="none" stroke-width="1.5"/><text x="55.0" y="70.0" text-anchor="middle" font-size="15" fill="currentColor" stroke="none" font-weight="bold">A</text><text x="255.0" y="70.0" text-anchor="middle" font-size="15" fill="currentColor" stroke="none" font-weight="bold">B</text><text x="88.0" y="145.0" text-anchor="middle" font-size="13" fill="currentColor" stroke="none">A ∩ B′</text><text x="155.0" y="145.0" text-anchor="middle" font-size="13" fill="#2a7ab0" stroke="none">A ∩ B</text><text x="222.0" y="145.0" text-anchor="middle" font-size="13" fill="currentColor" stroke="none">A′ ∩ B</text><text x="155.0" y="255.0" text-anchor="middle" font-size="13" fill="currentColor" stroke="none">(A ∪ B)′ = outside both</text><polygon points="320.0,20.0 590.0,20.0 590.0,290.0 320.0,290.0" stroke="currentColor" fill="none" stroke-width="1.5"/><text x="330.0" y="42.0" text-anchor="start" font-size="15" fill="currentColor" stroke="none">ξ</text><circle cx="410.0" cy="105.0" r="70.0" stroke="currentColor" fill="none" stroke-width="1.5"/><circle cx="500.0" cy="105.0" r="70.0" stroke="currentColor" fill="none" stroke-width="1.5"/><circle cx="455.0" cy="180.0" r="70.0" stroke="currentColor" fill="none" stroke-width="1.5"/><text x="350.0" y="45.0" text-anchor="middle" font-size="15" fill="currentColor" stroke="none" font-weight="bold">A</text><text x="560.0" y="45.0" text-anchor="middle" font-size="15" fill="currentColor" stroke="none" font-weight="bold">B</text><text x="455.0" y="278.0" text-anchor="middle" font-size="15" fill="currentColor" stroke="none" font-weight="bold">C</text><text x="455.0" y="84.0" text-anchor="middle" font-size="12" fill="currentColor" stroke="none">A∩B</text><text x="455.0" y="139.0" text-anchor="middle" font-size="12" fill="#2a7ab0" stroke="none">all 3</text><text x="410.0" y="170.0" text-anchor="middle" font-size="12" fill="currentColor" stroke="none">A∩C</text><text x="500.0" y="170.0" text-anchor="middle" font-size="12" fill="currentColor" stroke="none">B∩C</text><text x="372.0" y="95.0" text-anchor="middle" font-size="12" fill="currentColor" stroke="none">A only</text><text x="538.0" y="95.0" text-anchor="middle" font-size="12" fill="currentColor" stroke="none">B only</text><text x="455.0" y="232.0" text-anchor="middle" font-size="12" fill="currentColor" stroke="none">C only</text></svg>
+
+*The four regions of a two-set Venn diagram (A ∩ B shaded) and the regions of a three-set diagram. ξ is the universal set: everything inside the rectangle.*
 
 ### Venn diagrams with numbers
 
@@ -41,6 +47,7 @@ Shading regions: A ∩ B′ = in A but not in B; (A ∪ B)′ = outside both cir
 - P(not A) = 1 − P(A). Probabilities of all possible outcomes add up to 1.
 - Relative frequency = number of times event happens ÷ number of trials. More trials → better estimate.
 - Expected frequency = probability × number of trials.
+- **Fair** means every outcome is equally likely (a fair dice: each score has probability 1/6). **Biased** means some outcomes are more likely than others — compare the relative frequency from many trials with the theoretical probability; a large difference suggests bias. **At random** means every item has the same chance of being chosen.
 
 ### Combined events
 
@@ -51,11 +58,17 @@ Shading regions: A ∩ B′ = in A but not in B; (A ∪ B)′ = outside both cir
 - **Without replacement:** the second-stage denominators go down by 1, and the numerator of the colour already taken goes down by 1.
 - "At least one" = 1 − P(none).
 
+<svg viewBox="0 0 600 270" role="img" aria-label="Tree diagram for taking two counters without replacement from 5 red and 3 blue" style="max-width:100%;height:auto" xmlns="http://www.w3.org/2000/svg" font-family="sans-serif"><text x="110.0" y="60.0" text-anchor="middle" font-size="13" fill="currentColor" stroke="none">First</text><text x="330.0" y="20.0" text-anchor="middle" font-size="13" fill="currentColor" stroke="none">Second</text><text x="510.0" y="20.0" text-anchor="middle" font-size="13" fill="currentColor" stroke="none">Outcome</text><line x1="40.0" y1="135.0" x2="178.0" y2="70.0" stroke="currentColor" stroke-width="1.5"/><text x="190.0" y="75.0" text-anchor="middle" font-size="15" fill="currentColor" stroke="none" font-weight="bold">R</text><text x="109.0" y="90.5" text-anchor="middle" font-size="14" fill="#2a7ab0" stroke="none">5/8</text><line x1="40.0" y1="135.0" x2="178.0" y2="200.0" stroke="currentColor" stroke-width="1.5"/><text x="190.0" y="205.0" text-anchor="middle" font-size="15" fill="currentColor" stroke="none" font-weight="bold">B</text><text x="109.0" y="187.5" text-anchor="middle" font-size="14" fill="#2a7ab0" stroke="none">3/8</text><line x1="202.0" y1="70.0" x2="358.0" y2="40.0" stroke="currentColor" stroke-width="1.5"/><text x="370.0" y="45.0" text-anchor="middle" font-size="15" fill="currentColor" stroke="none" font-weight="bold">R</text><text x="280.0" y="45.0" text-anchor="middle" font-size="14" fill="#2a7ab0" stroke="none">4/7</text><text x="400.0" y="45.0" text-anchor="start" font-size="13" fill="currentColor" stroke="none">RR  5/8 × 4/7 = 20/56</text><line x1="202.0" y1="70.0" x2="358.0" y2="100.0" stroke="currentColor" stroke-width="1.5"/><text x="370.0" y="105.0" text-anchor="middle" font-size="15" fill="currentColor" stroke="none" font-weight="bold">B</text><text x="280.0" y="105.0" text-anchor="middle" font-size="14" fill="#2a7ab0" stroke="none">3/7</text><text x="400.0" y="105.0" text-anchor="start" font-size="13" fill="currentColor" stroke="none">RB  5/8 × 3/7 = 15/56</text><line x1="202.0" y1="200.0" x2="358.0" y2="170.0" stroke="currentColor" stroke-width="1.5"/><text x="370.0" y="175.0" text-anchor="middle" font-size="15" fill="currentColor" stroke="none" font-weight="bold">R</text><text x="280.0" y="175.0" text-anchor="middle" font-size="14" fill="#2a7ab0" stroke="none">5/7</text><text x="400.0" y="175.0" text-anchor="start" font-size="13" fill="currentColor" stroke="none">BR  3/8 × 5/7 = 15/56</text><line x1="202.0" y1="200.0" x2="358.0" y2="230.0" stroke="currentColor" stroke-width="1.5"/><text x="370.0" y="235.0" text-anchor="middle" font-size="15" fill="currentColor" stroke="none" font-weight="bold">B</text><text x="280.0" y="235.0" text-anchor="middle" font-size="14" fill="#2a7ab0" stroke="none">2/7</text><text x="400.0" y="235.0" text-anchor="start" font-size="13" fill="currentColor" stroke="none">BB  3/8 × 2/7 = 6/56</text><text x="300.0" y="262.0" text-anchor="middle" font-size="13" fill="currentColor" stroke="none">multiply along branches; add the ends you need</text></svg>
+
+*Tree diagram for two counters taken without replacement from 5 red and 3 blue (see Worked example 1). Outcomes at the ends, probabilities on the branches.*
+
 ### Conditional probability
 
 "The probability of A **given** B" — restrict to the outcomes where B happened:
 
 P(A given B) = P(A and B) ÷ P(B) = n(A ∩ B) ÷ n(B)
+
+You do not need the notation P(A|B) or a formula: work directly from the diagram or table.
 
 - From a Venn diagram: the denominator is the whole of circle B, not the total.
 - From a tree diagram: find P(B) by adding all paths that give B; find P(A and B) from the relevant path; divide.

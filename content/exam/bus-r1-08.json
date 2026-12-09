@@ -69,32 +69,18 @@
     },
     {
       "lvl": 3,
-      "marks": 6,
-      "q": "BrightLamps has fixed costs of $24 000 per month, a selling price of $15 and variable costs of $9 per lamp. It sells 5 500 lamps a month, making a profit of $9 000. The marketing manager wants to raise the price to $18. She forecasts that monthly sales would fall to 4 200 lamps.\n\nShould BrightLamps raise its price to $18? Justify your answer, using calculations to support your answer. [6]",
+      "marks": 8,
+      "q": "BrightLamps has fixed costs of $24 000 per month, a selling price of $15 and variable costs of $9 per lamp. It sells 5 500 lamps a month, making a profit of $9 000. The marketing manager wants to raise the price to $18. She forecasts that monthly sales would fall to 4 200 lamps.\n\nShould BrightLamps raise its price to $18? Justify your answer, using calculations to support your answer. [8]",
       "ms": [
-        "Indicative content — K/App (up to 2), An (up to 2), Ev (up to 2):",
+        "Award up to 2 marks for each of: K — relevant points identified (2); App — points applied to BrightLamps (2); An — developed consequences for the business (2); Ev — a justified decision that does not just repeat earlier points (2). [Cambridge 2027 Paper 1 part (d) format]",
         "Calculation: new contribution = 18 − 9 = $9; new profit = 9 × 4 200 − 24 000 = 37 800 − 24 000 = $13 800 (up $4 800 from $9 000)",
         "New break-even = 24 000 ÷ 9 = 2 667 lamps (2 666.7) — lower than 4 000; margin of safety 4 200 − 2 667 = 1 533 (about 1 533)",
         "For: higher profit; lower break-even → less risky",
-        "Against: forecast may be wrong (demand may be more price-elastic); competitors may keep lower prices → market share falls; fewer customers may affect brand awareness/long-term sales; staff/capacity under-used",
+        "Against: forecast may be wrong (customers may be more sensitive to price than expected); competitors may keep lower prices → market share falls; fewer customers may affect brand awareness/long-term sales; staff/capacity under-used",
         "Ev: justified decision using the figures and recognising uncertainty, e.g. raise price because profit rises by $4 800 even with fewer sales, but only if the forecast is reliable / test the price first"
       ],
-      "levels": [
-        {
-          "m": "5–6",
-          "d": "Accurate calculations used to analyse the effects on profit and break-even, with a justified decision that considers the reliability of the forecast or other factors."
-        },
-        {
-          "m": "3–4",
-          "d": "Some correct calculation or developed analysis of effects of the price rise; decision weakly justified."
-        },
-        {
-          "m": "1–2",
-          "d": "Knowledge of effects of price changes with little or no calculation."
-        }
-      ],
       "model": "At $18, contribution per lamp = $18 − $9 = $9. Profit = $9 × 4 200 − $24 000 = $37 800 − $24 000 = $13 800. This is $4 800 more than the current $9 000.\nThe new break-even output would be $24 000 ÷ $9 = 2 667 lamps (rounded up), much lower than the current 4 000, so the margin of safety is 1 533 lamps and the business is less likely to make a loss.\nHowever, the 4 200 sales figure is only a forecast. If customers are more price-sensitive than expected and switch to cheaper competitors, sales could fall further. Lower sales may also reduce market share and brand awareness in the long term.\nI recommend raising the price, because even if sales fell to about 3 600 lamps the profit would still be about $8 400, close to today’s level, so the risk is limited, while the forecast shows a 53% increase in profit. BrightLamps should test the new price for a short period and check what competitors charge before committing.",
-      "tip": "Calculate profit at BOTH prices — the decision should rest on the comparison."
+      "tip": "Calculate profit at BOTH prices — the decision should rest on the comparison. 2027 format: this 8-mark question is point-marked — 2 K + 2 App + 2 An + 2 Ev — so you need at least two developed points AND a justified decision."
     }
   ]
 }

@@ -7,7 +7,7 @@
       "options": [
         "Text A says uniforms save families money.",
         "Text B thinks uniforms are uncomfortable.",
-        "Text A's claim that uniforms save money rests on one shop's prices, so the evidence is weak.",
+        "Text A’s claim that uniforms save money rests on one shop’s prices, so the evidence is weak.",
         "I agree with Text B."
       ],
       "answer": 2,
@@ -15,27 +15,27 @@
     },
     {
       "type": "mcq",
-      "q": "What register suits a directed writing letter to your headteacher?",
+      "q": "In a past-paper Section A, what does ‘up to 15 marks for the content of your answer’ refer to?",
       "options": [
-        "Formal and polite, ending \"Yours sincerely\"",
-        "Chatty, with slang to sound friendly",
-        "Report style with subheadings",
-        "Note form with bullet points"
+        "The number of paragraphs",
+        "The reading mark: selecting and evaluating ideas from the texts",
+        "Spelling and punctuation",
+        "The word count"
       ],
-      "answer": 0,
-      "why": "Register must match the audience: a headteacher needs a formal, respectful letter."
+      "answer": 1,
+      "why": "Content = reading (R1, R2, R3, R5); quality of writing = the 25 writing marks."
     },
     {
       "type": "mcq",
-      "q": "A student summarises Text A, then Text B, with no judgement. What is the likely result?",
+      "q": "A student summarises Text A, then Text B, with no judgement. What is the likely reading mark out of 15?",
       "options": [
-        "Full reading marks if every idea is included",
-        "Only writing marks are lost",
-        "No effect if the summary is accurate",
-        "The reading mark is capped in the middle levels"
+        "13–15",
+        "10–12",
+        "Around 5–9",
+        "0"
       ],
-      "answer": 3,
-      "why": "Top reading marks need evaluation of both texts, not just reporting."
+      "answer": 2,
+      "why": "Reporting explicit ideas without evaluation stays in the middle-lower levels."
     },
     {
       "type": "short",
@@ -43,7 +43,7 @@
       "model": "Any two: What evidence supports it, and is it enough? Could the writer be biased? Is it exaggerated or one-sided? Does it apply to everyone? Does the other text support or contradict it?",
       "points": [
         "evidence / reliability",
-        "bias, exaggeration, limits, or comparison with the other text"
+        "bias, exaggeration, scope or comparison with the other text"
       ]
     }
   ]

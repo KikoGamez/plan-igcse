@@ -4,25 +4,26 @@
     {
       "lvl": 1,
       "marks": 3,
-      "q": "Complete el texto con el pretérito imperfecto o el pretérito indefinido del verbo entre paréntesis.\n\nCuando (1) ___ (ser, yo) pequeña, mi abuela me (2) ___ (llevar) cada domingo al mercado. Un día, (3) ___ (perderse, yo) entre los puestos.",
+      "q": "Lea este título de la Sección B:\n\n«Está en un mercado al aire libre un sábado por la mañana. Describa el ambiente, a las personas, lo que oye y lo que huele.»\n\n(a) ¿Es un título descriptivo o narrativo? [1]\n(b) Enumere los elementos que la composición debe incluir según el título. [2]",
       "ms": [
-        "(1) era",
-        "(2) llevaba",
-        "(3) me perdí (con tilde)"
+        "(a) descriptivo (pide «Describa…», no una historia)",
+        "(b) el ambiente y las personas",
+        "(b) lo que oye y lo que huele (sonidos y olores)"
       ],
-      "model": "Cuando era pequeña, mi abuela me llevaba cada domingo al mercado. Un día, me perdí entre los puestos.",
-      "tip": "Imperfecto para el fondo y las costumbres (cada domingo); indefinido para una acción concreta que hace avanzar la historia (un día)."
+      "model": "(a) Descriptivo.\n(b) El ambiente del mercado, las personas, los sonidos y los olores.",
+      "tip": "Subraye cada elemento del título: si olvida uno (por ejemplo, los olores), la visión de conjunto queda incompleta."
     },
     {
       "lvl": 1,
-      "marks": 2,
-      "q": "Corrija la puntuación de este diálogo según las normas del español.\n\n\"No pienso ir\", dijo Lucas, \"estoy cansado\".\n\"Como quieras\", contestó su hermana.",
+      "marks": 3,
+      "q": "Sustituya las palabras vagas subrayadas por vocabulario más preciso.\n\n«En la playa había (1) muchas cosas en la arena, el mar hacía (2) un ruido y el agua estaba (3) muy fría.»",
       "ms": [
-        "raya de apertura y rayas para el inciso del narrador: —No pienso ir —dijo Lucas—. Estoy cansado.",
-        "—Como quieras —contestó su hermana. (sin comillas; raya al inicio de cada intervención)"
+        "(1) sustantivos precisos (p. ej. conchas, algas, colillas, toallas)",
+        "(2) sustantivo o verbo sonoro preciso (p. ej. rugía, murmuraba, un estruendo sordo)",
+        "(3) adjetivo preciso (p. ej. gélida, helada)"
       ],
-      "model": "—No pienso ir —dijo Lucas—. Estoy cansado.\n—Como quieras —contestó su hermana.",
-      "tip": "Si el personaje sigue hablando tras el inciso, cierre el inciso con raya y punto: «—dijo Lucas—.»"
+      "model": "En la arena se mezclaban conchas rotas, algas secas y alguna toalla olvidada; el mar rugía contra las rocas y el agua estaba gélida.",
+      "tip": "«Cosa», «ruido» y «muy» + adjetivo son señales de vocabulario vago: cámbielos por la palabra exacta."
     },
     {
       "lvl": 2,
@@ -54,7 +55,7 @@
     {
       "lvl": 3,
       "marks": 8,
-      "q": "Escriba una composición descriptiva con el título:\n\n«La cocina de una casa el día de una gran celebración familiar»\n\nEscriba unas 250–300 palabras (versión breve para práctica).",
+      "q": "Escriba una composición descriptiva con el título:\n\n«La cocina de una casa el día de una gran celebración familiar»\n\nEscriba entre 350 y 450 palabras.",
       "ms": [
         "se mantiene descriptiva: se centra en el lugar, el ambiente y las personas, sin una trama desarrollada",
         "uso de varios sentidos (olores, sonidos, texturas, sabores, además de la vista)",
@@ -64,36 +65,59 @@
         "control de los tiempos (imperfecto o presente) y corrección: tildes, puntuación, concordancias"
       ],
       "levels": [
-        {"m": "7–8", "d": "Contenido y estructura: descripción muy evocadora y coherente, detalles originales y sensoriales que crean una atmósfera clara; estructura cuidadosamente diseñada. Estilo y corrección: vocabulario rico y preciso, frases variadas para lograr efectos, muy pocos errores."},
-        {"m": "5–6", "d": "Contenido y estructura: descripción clara con algunos detalles eficaces y uso de varios sentidos; organización adecuada. Estilo y corrección: vocabulario apropiado con cierta variedad; algunos errores que no dificultan la lectura."},
-        {"m": "3–4", "d": "Contenido y estructura: descripción sencilla, con tendencia a enumerar o a narrar; detalles generales. Estilo y corrección: vocabulario limitado o repetitivo, frases poco variadas, errores frecuentes de tildes y puntuación."},
-        {"m": "1–2", "d": "Contenido y estructura: poco descriptiva o muy breve; organización confusa. Estilo y corrección: vocabulario básico y errores que dificultan la comprensión."}
+        {
+          "m": "7–8",
+          "d": "Contenido y estructura: muchas ideas e imágenes bien desarrolladas crean una visión de conjunto convincente, con variedad de enfoque (panorama, detalle, cambio en el tiempo). Estilo y precisión: vocabulario preciso y bien elegido, estructuras variadas siempre al servicio del efecto, casi sin errores."
+        },
+        {
+          "m": "5–6",
+          "d": "Contenido y estructura: imágenes y detalles frecuentes y bien elegidos; visión mayormente convincente; organización clara. Estilo y precisión: vocabulario generalmente bien elegido, cierta variedad de frases, errores menores ocasionales."
+        },
+        {
+          "m": "3–4",
+          "d": "Contenido y estructura: detalles relevantes pero sencillos, con tendencia a narrar o enumerar. Estilo y precisión: vocabulario sencillo, frases poco variadas, errores frecuentes de tildes y puntuación."
+        },
+        {
+          "m": "1–2",
+          "d": "Contenido y estructura: descripción básica o poco clara, con pocos detalles. Estilo y precisión: vocabulario limitado o impreciso y errores persistentes que dificultan la comprensión."
+        }
       ],
-      "model": "A las once de la mañana, la cocina de la abuela ya era un pequeño volcán. Por la ventana empañada apenas se adivinaba el patio, y el aire, espeso y dulce, olía a cebolla dorada, a laurel y a la canela del arroz con leche que se enfriaba en la repisa.\n\nSobre los fogones, cuatro ollas murmuraban a la vez, como vecinas que se cuentan secretos. La tapa de la más grande temblaba con un tintineo nervioso. En la mesa de madera, cubierta de harina, se alineaban las empanadillas recién cerradas, con sus bordes rizados como encajes, esperando su turno junto a una montaña de servilletas planchadas.\n\nEn medio de aquel desorden, la abuela se movía con la calma de un director de orquesta. Probaba el caldo con la cuchara de palo, entrecerraba los ojos y añadía una pizca de sal sin decir palabra. Mis tías entraban y salían, rozándose en el pasillo estrecho, con fuentes que humeaban y bandejas que tintineaban. Alguien reía en el salón. Alguien pedía más hielo.\n\nA mediodía, la luz cambió. Un rayo de sol atravesó el vapor y convirtió el aire en un velo dorado en el que flotaban motas de harina. Por un instante, todo pareció detenerse: el chisporroteo del aceite, el roce de los cuchillos, el reloj de la pared.\n\nDespués, la puerta se abrió de golpe y el ruido de la familia invadió la cocina. La abuela se secó las manos en el delantal, miró las ollas una última vez y sonrió. Todo estaba listo.",
+      "model": "A las once de la mañana, la cocina de la abuela ya era un pequeño volcán. Por la ventana empañada apenas se adivinaba el patio, y el aire, espeso y dulce, olía a cebolla dorada, a laurel y a la canela del arroz con leche que se enfriaba en la repisa.\n\nSobre los fogones, cuatro ollas murmuraban a la vez, como vecinas que se cuentan secretos. La tapa de la más grande temblaba con un tintineo nervioso. En la mesa de madera, cubierta de harina, se alineaban las empanadillas recién cerradas, con sus bordes rizados como encajes, esperando su turno junto a una montaña de servilletas planchadas.\n\nEn medio de aquel desorden, la abuela se movía con la calma de un director de orquesta. Probaba el caldo con la cuchara de palo, entrecerraba los ojos y añadía una pizca de sal sin decir palabra. Mis tías entraban y salían, rozándose en el pasillo estrecho, con fuentes que humeaban y bandejas que tintineaban. Alguien reía en el salón. Alguien pedía más hielo.\n\nJunto a la nevera, mi primo pequeño vigilaba la tarta de chocolate como un centinela. Tenía la nariz casi pegada a la quesera de cristal y los dedos, sospechosamente brillantes, escondidos detrás de la espalda. Cada vez que alguien pasaba, se erguía con aire inocente. Del horno salía un calor seco que enrojecía las mejillas, y el cordero, dorado y crujiente, chisporroteaba en su fuente de barro y perfumaba la casa entera de romero.\n\nA mediodía, la luz cambió. Un rayo de sol atravesó el vapor y convirtió el aire en un velo dorado en el que flotaban motas de harina. Por un instante, todo pareció detenerse: el chisporroteo del aceite, el roce de los cuchillos, el reloj de la pared.\n\nLas ventanas seguían cerradas, pero el olor ya se había escapado por el hueco de la escalera: los vecinos del segundo, al pasar, se detenían un segundo en el rellano y respiraban hondo, como quien reconoce una canción antigua.\n\nDespués, la puerta se abrió de golpe y el ruido de la familia invadió la cocina. La abuela se secó las manos en el delantal, miró las ollas una última vez y sonrió. Todo estaba listo.",
       "tip": "Organice la descripción en el tiempo o en el espacio (de lo general al detalle) y cierre con una imagen que resuma el ambiente."
     },
     {
       "lvl": 3,
       "marks": 8,
-      "q": "Escriba una composición narrativa que termine con estas palabras:\n\n«…y entonces comprendí por qué mi hermano nunca hablaba de aquel verano.»\n\nEscriba unas 250–300 palabras (versión breve para práctica).",
+      "q": "Escriba una composición descriptiva con el título:\n\n«Describa a una persona que trabaja en su barrio: su apariencia y su personalidad.»\n\nEscriba entre 350 y 450 palabras.",
       "ms": [
-        "historia con estructura clara: planteamiento, nudo (complicación), clímax y desenlace",
-        "el final dado se integra con sentido / da significado a la historia, no se añade de forma forzada",
-        "creación de tensión o misterio (revelación aplazada, frases cortas en momentos clave)",
-        "personajes convincentes: emociones mostradas mediante acciones y detalles",
-        "comienzo eficaz (in medias res, diálogo o imagen llamativa)",
-        "diálogo, si lo hay, puntuado con raya",
-        "uso correcto de indefinido (acciones) e imperfecto (fondo); tildes en los pasados",
-        "vocabulario variado y preciso; frases de distinta longitud"
+        "cubre las dos partes del título: apariencia y personalidad",
+        "la personalidad se muestra con hábitos, gestos, objetos o anécdotas breves, no solo con adjetivos",
+        "sigue siendo descriptiva: no desarrolla una trama con clímax",
+        "estructura clara (primera imagen → apariencia → gestos y voz → personalidad mostrada → imagen final)",
+        "detalles precisos y alguna imagen original; uso de varios sentidos",
+        "variedad de frases y de vocabulario; presente o imperfecto usado con coherencia",
+        "corrección: tildes, puntuación, concordancias"
       ],
       "levels": [
-        {"m": "7–8", "d": "Contenido y estructura: narración muy bien construida, con tensión creciente y un final que da sentido pleno a las palabras dadas; personajes creíbles. Estilo y corrección: lenguaje preciso y variado, tiempos verbales bien controlados, diálogo correcto, muy pocos errores."},
-        {"m": "5–6", "d": "Contenido y estructura: historia clara y coherente con cierto interés; el final encaja razonablemente. Estilo y corrección: vocabulario adecuado, algunos errores de tiempos, tildes o puntuación."},
-        {"m": "3–4", "d": "Contenido y estructura: historia sencilla o con demasiados sucesos; el final dado parece añadido. Estilo y corrección: vocabulario limitado, mezcla de tiempos sin control, errores frecuentes."},
-        {"m": "1–2", "d": "Contenido y estructura: narración confusa o muy breve, sin relación clara con el final. Estilo y corrección: errores que dificultan la comprensión."}
+        {
+          "m": "7–8",
+          "d": "Contenido y estructura: muchas ideas e imágenes bien desarrolladas crean una visión de conjunto convincente, con variedad de enfoque (panorama, detalle, cambio en el tiempo). Estilo y precisión: vocabulario preciso y bien elegido, estructuras variadas siempre al servicio del efecto, casi sin errores."
+        },
+        {
+          "m": "5–6",
+          "d": "Contenido y estructura: imágenes y detalles frecuentes y bien elegidos; visión mayormente convincente; organización clara. Estilo y precisión: vocabulario generalmente bien elegido, cierta variedad de frases, errores menores ocasionales."
+        },
+        {
+          "m": "3–4",
+          "d": "Contenido y estructura: detalles relevantes pero sencillos, con tendencia a narrar o enumerar. Estilo y precisión: vocabulario sencillo, frases poco variadas, errores frecuentes de tildes y puntuación."
+        },
+        {
+          "m": "1–2",
+          "d": "Contenido y estructura: descripción básica o poco clara, con pocos detalles. Estilo y precisión: vocabulario limitado o impreciso y errores persistentes que dificultan la comprensión."
+        }
       ],
-      "model": "La caja apareció detrás del calentador, envuelta en una bolsa de plástico y cubierta de polvo. Yo solo buscaba el cable de la bicicleta.\n\n—¿Qué haces ahí arriba? —gritó mamá desde la cocina.\n—Nada —mentí, y bajé la caja al suelo del trastero.\n\nDentro había una camiseta del campamento de verano de Pedrosa, con el logo descolorido, una linterna sin pilas y un cuaderno con la letra de mi hermano Álex. Tenía doce años entonces; ahora tiene veinte y vive en otra ciudad. Abrí el cuaderno por la mitad.\n\n«Día 9. Hoy Rubén no ha vuelto al refugio. Los monitores dicen que se ha ido a casa, pero su mochila sigue aquí».\n\nSentí un frío extraño en la nuca. Pasé las páginas deprisa. Las frases se volvían cada vez más cortas, la letra más torcida.\n\n«Día 10. Nadie habla de él. Yo sé lo que vi en el lago».\n\nY después, nada. Diez páginas en blanco.\n\nEsa noche busqué en internet el nombre del campamento. Apareció una noticia antigua: un niño de once años se había perdido en el bosque y lo encontraron dos días después, con hipotermia, junto a la orilla. Lo había descubierto un chico del campamento que salió solo a buscarlo de madrugada, contra las normas. La noticia no daba su nombre, pero mostraba una foto borrosa: un niño delgado, envuelto en una manta, con la misma camiseta que yo tenía en las manos.\n\nRecordé cómo Álex cambiaba de tema cada vez que alguien mencionaba los campamentos, cómo dormía siempre con la luz del pasillo encendida. Guardé el cuaderno, cerré la caja y la devolví a su sitio, detrás del calentador, y entonces comprendí por qué mi hermano nunca hablaba de aquel verano.",
-      "tip": "Planifique el final antes de empezar: la historia debe conducir de forma natural a las palabras dadas."
+      "model": "Cada mañana, a las siete en punto, la persiana metálica del quiosco de Ramón sube con un chirrido que despierta a media calle. Detrás aparece él, envuelto en un anorak azul marino que ya era viejo cuando yo empecé el colegio, con un gorro de lana calado hasta las cejas y una bufanda que le da dos vueltas al cuello.\n\nRamón es pequeño y ancho, como un armario de pueblo. Tiene la cara curtida por tantos inviernos al aire libre, surcada de arrugas que se le juntan alrededor de los ojos cuando sonríe, y eso ocurre a menudo. Sus manos, grandes y agrietadas, se mueven entre los periódicos con una rapidez sorprendente: dobla, cuenta, entrega y devuelve el cambio sin mirar, mientras sigue hablando.\n\nPorque Ramón habla. Habla del tiempo, del fútbol, del precio de las cosas y, sobre todo, de la gente. Sabe quién se ha mudado, quién está enfermo y quién ha aprobado el carné de conducir. Pero nunca cuenta un secreto: escucha, asiente con la cabeza y guarda lo que le dicen en algún lugar detrás de esa bufanda eterna.\n\nSu generosidad no hace ruido. A la señora Encarna, que apenas camina, le sube la revista de crucigramas hasta el portal cada jueves. A los niños que esperan el autobús escolar les presta tebeos viejos «para que no se aburran», y nunca pregunta cuándo se los van a devolver. Una vez, cuando a mi hermana se le olvidó el almuerzo, le dio el bocadillo que tenía preparado para él y dijo que no tenía hambre.\n\nA mediodía, cuando el sol por fin llega a su esquina, Ramón se quita el gorro y deja ver un pelo blanco y escaso, peinado con esmero hacia atrás. Se sienta en su taburete, abre el periódico por la página de deportes y, durante diez minutos, el barrio parece detenerse con él.\n\nPor la tarde, cuando recoge, cuenta las monedas en voz baja, apila los periódicos que no ha vendido y los ata con una cuerda que guarda desde hace años en el mismo cajón. Antes de bajar la persiana, mira la calle de un extremo a otro, como un capitán que revisa su barco.\n\nSi un día el quiosco no abriera, creo que la calle entera se quedaría sin saber qué hora es.",
+      "tip": "En un retrato, no diga «es generoso» o «es discreto»: elija dos o tres hábitos o anécdotas breves que lo demuestren."
     }
   ]
 }

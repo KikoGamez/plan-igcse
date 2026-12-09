@@ -1,0 +1,32 @@
+{"id":"bio-r1-14",
+"cards":[
+{"f":"Continuous versus discontinuous variation","b":"Continuous: range between extremes (body length), histogram. Discontinuous: limited categories (ABO blood groups), bar chart."},
+{"f":"What is mutation?","b":"A genetic change; the way new alleles are formed."},
+{"f":"Five steps of natural selection","b":"Variation; many offspring; struggle for survival/competition; better-adapted survive and reproduce more; they pass on their alleles."},
+{"f":"Steps of selective breeding","b":"Humans select individuals with desirable features, cross them, select the best offspring, repeat over many generations."},
+{"f":"How do antibiotic-resistant bacteria arise?","b":"A mutation gives resistance; the antibiotic kills non-resistant bacteria; resistant ones survive, reproduce and pass on the allele (e.g. MRSA)."},
+{"f":"Define variation","b":"Differences between individuals of the same species."},
+{"f":"Which graph for continuous / discontinuous data?","b":"Continuous (measured, e.g. hand span): histogram, bars touching. Discontinuous (categories, e.g. blood group): bar chart with gaps."},
+{"f":"Natural selection vs selective breeding","b":"Natural: the environment decides who survives and reproduces. Selective breeding: humans choose which individuals breed, for features useful to humans."},
+{"f":"Peppered moth in one line","b":"Dark moths camouflaged on sooty trunks → fewer eaten → survive and reproduce more → pass on dark allele → most moths dark after many generations."},
+{"f":"Why can bacteria become resistant so quickly?","b":"They reproduce very fast, so many generations pass in a short time; each generation the antibiotic selects the resistant ones."},
+{"f":"Continuous variation: syllabus example","b":"Body length — a range of phenotypes between two extremes."},
+{"f":"Discontinuous variation: syllabus example","b":"ABO blood groups — a limited number of phenotypes (A, B, AB, O) with no intermediates."},
+{"f":"Why must selective breeding be repeated over many generations?","b":"Each generation only some offspring show the desirable feature; repeated selection increases the proportion until (almost) all do."},
+{"f":"Does an antibiotic cause resistance?","b":"No. The resistance allele already exists (from a random mutation); the antibiotic selects the bacteria that have it."},
+{"f":"Paper 6: tallying measured data","b":"Choose equal class widths (e.g. 40–49 mm, 50–59 mm), tally, then draw a histogram with bars touching."}
+],
+"gaps":[
+{"s":"ABO blood groups are an example of ___ variation.","a":["discontinuous"]},
+{"s":"In selective breeding, humans choose which individuals ___ .","a":["breed","reproduce","mate"]},
+{"s":"Body length is an example of ___ variation.","a":["continuous"]},
+{"s":"Mutation is the way in which new ___ are formed.","a":["alleles","allele"]},
+{"s":"In natural selection, better adapted individuals have a greater chance of ___ .","a":["reproduction","reproducing","survival and reproduction"]},
+{"s":"Selective breeding is repeated over many ___ .","a":["generations"]}
+],
+"short":[
+{"q":"Explain how a population of bacteria becomes resistant to an antibiotic. [4]","model":"A mutation gives a few bacteria resistance; the antibiotic kills the others; the resistant bacteria survive and reproduce, passing on the allele so a resistant strain develops.","points":["mutation gives resistance","non-resistant bacteria killed","resistant bacteria survive and reproduce","pass on the resistance allele"]},
+{"q":"Describe how selective breeding could be used to produce cows with a high milk yield. [3]","model":"Select cows and bulls with high milk yield, breed them together, select the best offspring and repeat over many generations.","points":["select individuals with desirable feature","breed them / select best offspring","repeat over many generations"]},
+{"q":"Describe the difference between continuous and discontinuous variation, giving one example of each. [4]","model":"Continuous variation gives a range of phenotypes between two extremes, e.g. body length. Discontinuous variation gives a limited number of phenotypes with no intermediates, e.g. ABO blood groups.","points":["continuous: range between two extremes","example: body length / height / mass","discontinuous: limited number of phenotypes, no intermediates","example: ABO blood group"]},
+{"q":"Explain how natural selection leads to rabbits with thicker fur in a cold climate. [4]","model":"There is variation in fur thickness. Rabbits with thin fur are more likely to die in the cold; thick-furred rabbits are better adapted, so more survive and reproduce, passing on their alleles. Over many generations most rabbits have thick fur.","points":["variation in fur thickness","thick-furred better adapted / more survive","survive and reproduce","pass on alleles, over many generations"]}
+]}

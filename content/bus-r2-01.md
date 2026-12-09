@@ -1,71 +1,64 @@
-# Past paper · Paper 1 timed (1/2)
+# Specimen paper · Paper 1 timed (1/2)
 
-> **Goal:** Sit a full Paper 1 (short answer and data response) in 1 h 30 under exam conditions, without notes, so you know your real mark and timing before the mock.
+> **Goal:** Sit the new-format Paper 1 (short answer and data response) in exam conditions, without notes, so you know your real mark and timing before the mock. The mock covers **Units 1–4 + sources of finance (5.1)** only.
 
 ## Before you start
 
-- **Paper:** a Cambridge IGCSE Business Studies 0450 **Paper 1** (variant 11, 12 or 13) from the most recent series available — e.g. May/June or October/November 2024 or 2025 — that you have **not** done before. Papers from 2023 onwards follow the current syllabus format; if you use an older paper, skip any question on topics no longer in the syllabus.
-- **Mark scheme** for the same paper and variant — keep it in another room or closed; you will use it in session 2/2.
-- **Timer** set for 1 h 30 (no extra time).
-- **Calculator** — allowed in both Business Studies papers. Check it works.
-- Black pen, pencil, ruler; spare paper for rough working.
-- Phone away, notes closed, quiet desk.
+- **Paper:** the **Cambridge IGCSE (9–1) Business 0774 / IGCSE Business 0264 Specimen Paper 1, for examination from 2027** (the two syllabuses share the same papers; ask your teacher or download it from the Cambridge syllabus page). It is the only official paper in the new 2/4/6/8 format so far.
+- **Skip the parts outside the mock list:** Question 1(b) (exchange rates) and 1(c) (environmental effects of business — Unit 6), Question 2(b) (cash flow forecast — 5.2) and Question 4(a) (multinationals — Unit 6). That is 16 marks, so the paper becomes **64 marks in about 72 minutes**.
+- **Replace them** (optional, to reach 80 marks): take Questions 1–4 parts (a)–(c) from one **0450 past paper from 2023–2025** on topics in Units 1–4 and answer them in the new style.
+- **Mark scheme** — keep it closed; you will use it in session 2/2.
+- **Timer**, **calculator** (allowed), black pen, pencil, ruler, rough paper. Phone away, notes closed.
 
 ## Exam format reminder
 
-- **Duration:** 1 hour 30 minutes. **Marks:** 80. **Weighting:** 50% of the IGCSE.
-- **Four compulsory questions, 20 marks each**, each based on a short piece of stimulus material (a few lines about a business, sometimes a table or chart).
-- Each question usually builds from short to long answers, typically:
-  - (a) Define… [2]
-  - (b) Identify / State / Calculate… [2]
-  - (c) Outline… [4]
-  - (d) Explain… (usually two points applied to the business) [6]
-  - (e) "Do you think…? / Which option should…? Justify your answer." [6]
-- The exact split can vary — always follow the marks shown in brackets.
-- **Timing:** about 22 minutes per question. Rough guide: 2-mark parts ≈ 2 min, 4-mark ≈ 4–5 min, 6-mark ≈ 7–8 min.
+- **Duration:** 1 hour 30 minutes. **Marks:** 80. **Weighting:** 50%.
+- **Four compulsory questions, 20 marks each**, each with a short stimulus (a few lines about a business, sometimes a table).
+- From 2027 each question has **four parts**:
+  - (a) Define… / Calculate… / Identify… [2]
+  - (b) Outline two… [4] — point + application, twice
+  - (c) Explain two… / Explain one advantage and one disadvantage… [6] — K + App + An, twice
+  - (d) "Do you think…? / Which…? / Which factor is most important? **Justify your answer.**" [8] — up to 2 K + 2 App + 2 An + 2 Ev
+- **Timing:** about 22 minutes per question: ≈ 2 / 4 / 7 / 9 minutes.
 
 ## How to do it
 
 | Time | What to do |
 |---|---|
-| 0:00–0:03 | Skim all four questions. Note any stimulus data you must use. Do not start writing yet. |
-| 0:03–0:25 | Question 1. Read the stimulus, underline the business name, product, size, problem. |
-| 0:25–0:47 | Question 2. |
-| 0:47–1:09 | Question 3. |
-| 1:09–1:28 | Question 4. If behind, write the (e) decision first, then go back. |
-| 1:28–1:30 | Check calculations have units and every part has an answer. |
+| 0:00–0:03 | Skim all four questions; cross out the skipped parts; underline the data you must use. |
+| 0:03–0:20 | Question 1 (parts (a) and (d) only if you skip (b)–(c)). |
+| 0:20–0:40 | Question 2 (skip (b)). |
+| 0:40–1:02 | Question 3. |
+| 1:02–1:15 | Question 4 (skip (a)). If behind, write the (d) decision first. |
+| 1:15–1:30 | Extra 0450 questions if you added them; check units on calculations. |
 
-Rules: stop exactly at 1 h 30 — draw a line under what you wrote and, if you continue, use a different colour pen so you can see what you would have scored in time. Do not check notes or the mark scheme. Spend the rest of the hour (about 25–30 minutes, or start of next session) on a quick self-review: list the questions you found hard and any terms you could not define.
+Stop at the end and draw a line; if you continue, use another colour so you can see what you would have scored in time.
 
 ## Exam technique for this paper
 
-- **Define [2]:** learn exact definitions. Two parts usually needed (e.g. "the next best alternative" + "given up when making a choice"). Examples alone rarely get full marks.
-- **Identify / State [2]:** one word or short phrase each; no explanation needed. Do not give more than asked — only the first answers are marked.
-- **Calculate [2]:** write the formula, substitute, answer with units (€, %, units). The method mark can save you if the arithmetic slips.
-- **Outline [4]:** typically 2 points × (identify + brief development or application).
-- **Explain [6]:** usually two points, each with **knowledge** (the point), **application** (linked to the business in the stimulus), **analysis** (the consequence — on sales, costs, profit, cash, motivation). Write one paragraph per point.
-- **Justify / Do you think…? [6]:** discuss both sides (or both options), apply to the business, analyse, then end with a clear decision and *why* — this final judgement is the evaluation mark. "It depends" without a decision does not score the top mark.
-- **Use the stimulus:** examiners' reports often say many answers were generic. Use the business's name, product and figures in every 4- and 6-mark answer.
-- Answer the question set: "advantages to the **business**" is different from "advantages to **customers**".
+- **Define [2]:** exact definitions; an example alone does not get the marks.
+- **Calculate [2]:** formula → substitution → answer **with units**. Labour productivity is in *units per employee*, not $ (an answer in $ loses a mark).
+- **Outline [4]:** two points, each with one piece of application (a fact from the stimulus).
+- **Explain [6]:** one paragraph per point: **K → App → An** (consequence for sales, costs, profit, motivation).
+- **Justify [8]:** one developed point on each side (or two factors), each applied and analysed, then a decision **that adds a new reason** — the specimen mark scheme says the justification "should not repeat earlier points".
+- Use the business's name, product and numbers in every (b), (c) and (d) answer.
 
 ## Checklist while marking
 
-(Full marking is in session 2/2 — note these now so you are ready.)
-- Did each 6-mark answer have K + App + An for each point, and a justified decision in (e)?
+(Full marking is in session 2/2 — note these now.)
+- Did each (c) have K + App + An for both points? Did each (d) end with a justified decision?
 - Did calculations show working and units?
 - Did you give the number of points asked for?
-- Record each lost mark in your error log as: **Q number · topic · type of error** (knowledge gap / no application / no analysis / no decision / calculation / misread command word / timing).
+- Error log format: **Q number · topic · type of error** (knowledge gap / no application / no analysis / no decision / calculation / misread command word / timing).
 
 ## Quick-fire revision
 
-Before you start, check you can recall in under 5 minutes:
-- Break-even = fixed costs ÷ (price − variable cost per unit); margin of safety = actual output − break-even output.
-- Gross profit margin, profit margin, ROCE, current ratio, acid test ratio formulae.
-- Net cash flow = inflows − outflows; closing balance = opening balance + net cash flow.
-- Labour productivity = output ÷ number of employees. Market share = firm's sales ÷ market sales × 100.
-- Maslow's five levels; Herzberg's hygiene factors vs motivators.
-- Job, batch, flow production; QC, QA, TQM.
-- Pricing methods: cost-plus, competitive, penetration, skimming, promotional, dynamic.
-- Limited vs unlimited liability; Ltd vs plc.
-- SPICED: strong currency → imports cheaper, exports dearer.
-- Horizontal, vertical (backward/forward), conglomerate integration.
+Check you can recall in under 5 minutes:
+- Labour productivity = output ÷ number of employees. Market share = business's sales ÷ total market sales × 100.
+- Break-even = fixed costs ÷ contribution per unit; contribution = price − variable cost per unit; margin of safety = actual sales − break-even sales.
+- Average cost = total cost ÷ number of units; total cost = fixed + total variable costs.
+- Working capital = current assets − current liabilities.
+- Maslow's five levels; Herzberg's hygiene factors vs motivators; **fringe benefits are financial**.
+- Job, batch, flow; JIT and Kaizen; quality control vs quality assurance.
+- Pricing: cost-plus, competitive, penetration, skimming, dynamic. PLC: introduction, growth, maturity, decline.
+- Horizontal vs vertical (backward/forward) integration.

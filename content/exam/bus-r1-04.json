@@ -81,32 +81,18 @@
     },
     {
       "lvl": 3,
-      "marks": 6,
-      "q": "Pixel & Co is a small graphic design agency. Its manager, Ines, supervises 8 highly skilled designers who work on creative projects for clients. Ines makes all decisions herself and checks every piece of work before it is sent. Two designers have recently resigned.\n\nShould Ines use an autocratic or a democratic leadership style? Justify your answer. [6]",
+      "marks": 8,
+      "q": "Pixel & Co is a small graphic design agency. Its manager, Ines, supervises 8 highly skilled designers who work on creative projects for clients. Ines makes all decisions herself and checks every piece of work before it is sent. Two designers have recently resigned.\n\nShould Ines use an autocratic or a democratic leadership style? Justify your answer. [8]",
       "ms": [
-        "Indicative content — K/App (up to 2), An (up to 2), Ev (up to 2):",
+        "Award up to 2 marks for each of: K — relevant points identified (2); App — points applied to the business in the question (2); An — developed consequences for the business (2); Ev — a justified decision that does not just repeat earlier points (2). [Cambridge 2027 Paper 1 part (d) format]",
         "Autocratic: manager makes all decisions, little communication/consultation; quick decisions; useful in emergencies or with unskilled workers; ensures quality control of client work",
         "Autocratic drawbacks for skilled designers: no use of their ideas/creativity, feel untrusted → demotivated, resignations (already 2 left) → recruitment costs, lost client knowledge",
         "Democratic: workers consulted and involved in decisions; two-way communication; uses designers’ expertise → better ideas for clients; meets esteem/self-actualisation needs → lower labour turnover",
         "Democratic drawbacks: slower decisions, possible conflict, deadlines may be missed; Ines must still take final responsibility",
         "Ev: justified decision, e.g. democratic because the staff are skilled creative professionals and resignations show current style is failing; but Ines should keep final say on urgent deadlines/client quality — or a reason why autocratic is better in the specific situation"
       ],
-      "levels": [
-        {
-          "m": "5–6",
-          "d": "Developed analysis of both styles applied to Pixel & Co, with a justified decision explaining why it is better than the alternative or what it depends on."
-        },
-        {
-          "m": "3–4",
-          "d": "Developed analysis of at least one style applied to Pixel & Co; decision weakly justified or one-sided."
-        },
-        {
-          "m": "1–2",
-          "d": "Knowledge of leadership styles with little application."
-        }
-      ],
       "model": "With an autocratic style Ines makes every decision and checks every design. This keeps tight control of quality and decisions are quick, which helps meet client deadlines. However, her designers are highly skilled and creative, so not being trusted is likely to demotivate them, which may explain why two have already resigned. Replacing them costs money and clients may lose confidence.\nA democratic style would involve the designers in decisions about projects. They could share creative ideas with clients, which may lead to better designs, and the extra responsibility meets their esteem needs, so they are more likely to stay. The drawback is that decisions take longer and there could be disagreements.\nI recommend a democratic style, because the agency’s success depends on the creativity of 8 skilled people, and the resignations show the autocratic approach is already harming the business. With a small team, consultation does not take long. Ines should still make the final decision when a deadline is very close, so that clients are not let down.",
-      "tip": "Link the style to the type of worker: skilled/creative staff usually suit a democratic style."
+      "tip": "Link the style to the type of worker: skilled/creative staff usually suit a democratic style. 2027 format: this 8-mark question is point-marked — 2 K + 2 App + 2 An + 2 Ev — so you need at least two developed points AND a justified decision."
     }
   ]
 }

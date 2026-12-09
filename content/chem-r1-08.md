@@ -1,6 +1,6 @@
 # Physical and chemical change; redox
 
-> **In the exam:** Important for 0654: **reversible reactions, equilibrium, the Haber process and the Contact process are not in the Co-ordinated Sciences 0654 syllabus** (they are in separate Chemistry 0620). This session therefore covers what 0654 does include from topic C6 *Chemical reactions*: **physical and chemical changes** and **redox**, plus the hydrated/anhydrous colour changes used as tests for water. On **Paper 4** (Theory, 2 h, 120 marks across biology, chemistry and physics), redox usually appears as 1–3 marks inside another chemistry question ("identify the substance that is oxidised", "explain in terms of electrons"). **Paper 2** (Multiple Choice, 45 min, 40 questions) may have one redox or physical/chemical change question. **Paper 6** (Alternative to Practical, 1 h 30 min, 60 marks) lists "tests for oxidising and reducing agents" and "chemical tests for water" among its practical contexts.
+> **In the exam:** Important for 0973: **reversible reactions, equilibrium, the Haber process and the Contact process are not in the Co-ordinated Sciences 0973 syllabus** (they are in separate Chemistry 0620). This session therefore covers what 0973 does include from topic C6 *Chemical reactions*: **physical and chemical changes** and **redox**, plus the hydrated/anhydrous colour changes used as tests for water. On **Paper 4** (Theory, 2 h, 120 marks across biology, chemistry and physics), redox usually appears as 1–3 marks inside another chemistry question ("identify the substance that is oxidised", "explain in terms of electrons"). **Paper 2** (Multiple Choice, 45 min, 40 questions) may have one redox or physical/chemical change question. **Paper 6** (Alternative to Practical, 1 h 30 min, 60 marks) lists "tests for oxidising and reducing agents" and "chemical tests for water" among its practical contexts.
 
 ## What you need to know
 
@@ -19,7 +19,7 @@
 - Define a hydrated substance as a substance that is chemically combined with water and an anhydrous substance as a substance containing no water.
 - Describe chemical tests for the presence of water using anhydrous cobalt(II) chloride and anhydrous copper(II) sulfate.
 
-*Not in 0654:* the ⇌ symbol and reversible reactions, dynamic equilibrium and shifts in its position, the Haber and Contact processes, calculating oxidation numbers, and the definitions of oxidising and reducing agents. If your notes are from Chemistry 0620, skip those parts.
+*Not in 0973:* the ⇌ symbol and reversible reactions, dynamic equilibrium and shifts in its position, the Haber and Contact processes, calculating oxidation numbers, and the definitions of oxidising and reducing agents. If your notes are from Chemistry 0620, skip those parts.
 
 ## Notes
 

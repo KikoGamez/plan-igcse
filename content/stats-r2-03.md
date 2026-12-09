@@ -1,18 +1,19 @@
 # Mark with the mark scheme
 
-> **Goal:** Mark your timed Paper 1 strictly with the official mark scheme, find out exactly why each mark was lost, and record every mistake in your error log so you can fix it before the mock.
+> **Goal:** Mark your timed Paper 1H strictly with the official mark scheme, find out exactly why each mark was lost, and record every mistake in your error log so you can fix it before the mock.
 
 ## Before you start
 
-- Your completed **Paper 1** from the last two sessions.
-- The official **mark scheme** for the same series (Pearson Qualifications website). If available, also download the **examiner's report** for that series — it explains common errors question by question.
+- Your completed **Paper 1H** (1ST0/1H) from the last two sessions.
+- The official **mark scheme** for the same series (Pearson Qualifications website). If available, also download the **examiner's report** for that series — it explains common errors question by question — and the **grade boundaries**.
 - A **red or green pen** (a different colour from your answers).
 - Your **error log** (a notebook page or spreadsheet with columns: Question | Topic | Marks lost | Type of error | What I should have done | Fixed?).
 - Calculator and ruler (to check plotted points and lines).
 
 ## Exam format reminder
 
-- 4ST1 has two papers, each **1 hour 45 minutes**, each **50%** of the grade. Calculator allowed. All questions compulsory.
+- 1ST0 Higher has two papers, each **1 hour 30 minutes**, **80 marks**, **50%** of the grade (grades 4–9 available on Higher tier). Calculator allowed. All questions compulsory.
+- Do not mark the parts on index numbers or rates of change — they are not in your mock. Take their marks off the total before working out your percentage.
 - Mark schemes use:
  - **M** – method mark: for a correct method, even with a wrong final answer.
  - **A** – accuracy mark: for a correct answer, only if the related M mark has been earned.
@@ -29,7 +30,7 @@
  - For answers outside the time limit (written in a different colour), mark them separately — do not include them in your timed score.
  - Write the marks for each part in the margin, then total each page.
 3. **35–50 min** – Error log. For every part where you dropped a mark, write one line in the log (see checklist below). Read the examiner's report for those questions if you have it.
-4. **50–55 min** – Calculate your percentage. Compare with your self-estimate from last session. Find the boundary for a grade on the grade boundaries document for that series (Pearson publishes them) to see roughly where you are.
+4. **50–55 min** – Calculate your percentage of the adjusted total. Compare with your self-estimate from last session. Look up the 1ST0 Higher grade boundaries for that series (Pearson publishes them) to see roughly where you are — the boundaries are for both papers together, so treat it as a guide only.
 5. **55–60 min** – Choose your **three** most costly topics (most marks lost). These are your targets for session 4 (*Weak topics and formulae*) and later revision.
 
 ## Exam technique for this paper
@@ -37,11 +38,13 @@
 What examiners' reports for this qualification repeatedly comment on:
 - **Context missing** in interpretations and comparisons — this is the single most common way to lose easy marks.
 - **Comparisons with no figures**, or comparing two measures of location without a measure of spread.
-- **Rounding too early**, especially in standard deviation, standardised scores and Spearman's.
+- **Rounding too early**, especially in standard deviation, skew, standardised scores, Spearman's and binomial probabilities.
 - **Plotting errors**: cumulative frequency at midpoints, moving averages in the wrong place, line of best fit not through the mean point.
 - **Vague sampling descriptions**: "pick people randomly" instead of using a sampling frame and random numbers.
 - **Confusing correlation with causation** in explanation questions.
-- **Probability**: adding instead of multiplying on tree diagrams; forgetting "without replacement".
+- **Probability**: adding instead of multiplying on tree diagrams; forgetting "without replacement"; forgetting the ⁿCᵣ factor in binomial probabilities.
+- **Quality assurance**: wrong action for a sample between the warning and action lines (take another sample — don't stop straight away).
+- **Planning questions**: hypotheses written as questions; constraints with no link to the context.
 
 ## Checklist while marking
 
@@ -49,7 +52,7 @@ For each lost mark, classify the error type:
 
 | Code | Error type | Example |
 |---|---|---|
-| K | Knowledge – didn't know the fact or method | didn't know the standardised rate method |
+| K | Knowledge – didn't know the fact or method | didn't know the 68% / 95% / 99.7% facts |
 | R | Reading – misread the question | used 3-point instead of 4-point moving averages |
 | C | Calculation slip | squared d wrongly in Spearman's |
 | W | Working not shown | right answer, no method, lost M marks |
@@ -73,4 +76,6 @@ Then:
 - Line of best fit passes through (x̄, ȳ).
 - Outlier test: 1.5 × IQR beyond the quartiles; state the conclusion.
 - Random sample: number the sampling frame, generate random numbers, ignore repeats.
-- Chain base index below 100 = a fall since the previous year; above 100 = a rise.
+- Binomial: X ~ B(n, p); P(X ≥ 1) = 1 − (1 − p)ⁿ; mean np.
+- Normal: 68% within 1σ, 95% within 2σ, almost all within 3σ; beyond 3σ is very unusual.
+- Control chart: outside warning → another sample; outside action → stop and adjust.

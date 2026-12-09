@@ -22,6 +22,8 @@
 
 Use brackets for negatives: if g(x) = x² + 2, g(−3) = (−3)² + 2 = 11.
 
+**Mapping diagrams:** a function can be shown as two columns of numbers (inputs on the left, outputs on the right) joined by arrows. For f(x) = 3x − 5 the arrows go 1 → −2, 2 → 1, 3 → 4. Each input has exactly one arrow; to find the inverse, reverse the arrows.
+
 ### Composite functions
 
 **fg(x) means f(g(x)): do g first, then f.** Work from the inside (right) outwards.

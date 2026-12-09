@@ -24,7 +24,7 @@
 - Supplement: Explain that bile is an alkaline mixture that neutralises the acidic mixture of food and gastric juices entering the duodenum from the stomach, to provide a suitable pH for enzyme action in the small intestine.
 - Supplement: Outline the role of bile in emulsifying fats and oils to increase the surface area for chemical digestion.
 
-(Not in 0654: teeth, villi and absorption detail, cholera, named enzymes such as maltase, pepsin and trypsin.)
+(Not in 0973: teeth, villi and absorption detail, cholera, named enzymes such as maltase, pepsin and trypsin.)
 
 ## Notes
 
@@ -63,6 +63,35 @@ Alimentary canal: mouth → oesophagus → stomach → small intestine (**duoden
 | Large intestine (colon) | absorbs water |
 | Rectum | stores faeces |
 | Anus | egestion of faeces |
+
+<svg viewBox="0 0 640 475" role="img" aria-label="Labelled diagram of the human digestive system" style="max-width:100%;height:auto" xmlns="http://www.w3.org/2000/svg" font-family="sans-serif" font-size="13" fill="none" stroke="currentColor" stroke-width="1.5">
+<ellipse cx="310" cy="40" rx="18" ry="8"/>
+<ellipse cx="260" cy="58" rx="14" ry="9" fill="#888" fill-opacity="0.25"/>
+<line x1="274" y1="56" x2="294" y2="46" stroke-width="1"/>
+<path d="M310,48 L312,168" stroke="#2a7ab0" stroke-width="12" stroke-opacity="0.35" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M160,175 C180,150 290,148 306,165 C308,185 280,205 245,215 C205,225 165,212 160,195 Z" fill="#a0522d" fill-opacity="0.2"/>
+<ellipse cx="255" cy="222" rx="10" ry="7" fill="#3a9d5d" fill-opacity="0.35"/>
+<path d="M312,165 C320,150 380,150 400,175 C420,205 400,250 365,255 C345,257 335,245 342,232 C350,220 370,215 365,195 C360,180 330,185 318,180 Z" fill="#d1495b" fill-opacity="0.15"/>
+<path d="M338,262 C360,255 400,258 418,266 C405,276 360,276 338,270 Z" fill="#e0a030" fill-opacity="0.35"/>
+<path d="M342,240 C320,245 305,255 308,272 C310,288 330,292 342,288 L342,318" stroke="#2a7ab0" stroke-width="9" stroke-opacity="0.35" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M230,405 L230,300 L420,300 L420,400 C420,415 380,418 335,420 L325,450" stroke="#8a6d3b" stroke-width="16" stroke-opacity="0.35" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M342,318 L260,318 C250,318 250,338 260,338 L385,338 C395,338 395,358 385,358 L260,358 C250,358 250,378 260,378 L385,378 C395,378 395,398 385,398 L260,398 C245,398 240,405 230,405" stroke="#2a7ab0" stroke-width="8" stroke-opacity="0.35" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="325" cy="455" rx="7" ry="3" fill="currentColor" stroke="none"/>
+<line x1="246" y1="56" x2="140" y2="50" stroke-width="1"/><text x="136" y="54" text-anchor="end" fill="currentColor" stroke="none">salivary gland</text>
+<line x1="172" y1="190" x2="140" y2="185" stroke-width="1"/><text x="136" y="189" text-anchor="end" fill="currentColor" stroke="none">liver</text>
+<line x1="246" y1="224" x2="140" y2="225" stroke-width="1"/><text x="136" y="229" text-anchor="end" fill="currentColor" stroke="none">gall bladder</text>
+<line x1="308" y1="272" x2="140" y2="265" stroke-width="1"/><text x="136" y="269" text-anchor="end" fill="currentColor" stroke="none">duodenum</text>
+<line x1="230" y1="350" x2="140" y2="350" stroke-width="1"/><text x="136" y="354" text-anchor="end" fill="currentColor" stroke="none">large intestine (colon)</text>
+<line x1="325" y1="436" x2="140" y2="436" stroke-width="1"/><text x="136" y="440" text-anchor="end" fill="currentColor" stroke="none">rectum</text>
+<line x1="328" y1="40" x2="450" y2="40" stroke-width="1"/><text x="454" y="44" fill="currentColor" stroke="none">mouth</text>
+<line x1="317" y1="110" x2="450" y2="100" stroke-width="1"/><text x="454" y="104" fill="currentColor" stroke="none">oesophagus</text>
+<line x1="398" y1="200" x2="450" y2="180" stroke-width="1"/><text x="454" y="184" fill="currentColor" stroke="none">stomach</text>
+<line x1="416" y1="268" x2="450" y2="262" stroke-width="1"/><text x="454" y="266" fill="currentColor" stroke="none">pancreas</text>
+<line x1="398" y1="368" x2="450" y2="350" stroke-width="1"/><text x="454" y="354" fill="currentColor" stroke="none">small intestine (ileum)</text>
+<line x1="332" y1="455" x2="450" y2="455" stroke-width="1"/><text x="454" y="459" fill="currentColor" stroke="none">anus</text>
+</svg>
+
+*Figure: the human digestive system. Food passes mouth → oesophagus → stomach → duodenum → ileum → colon → rectum → anus; the salivary glands, liver (with gall bladder) and pancreas are associated organs that add secretions.*
 
 ### The five processes (syllabus wording)
 

@@ -10,11 +10,11 @@
 {"f":"Dominant versus recessive allele","b":"Dominant: expressed if present. Recessive: only expressed when no dominant allele is present."},
 {"f":"Ratio from Tt × Tt and from Tt × tt","b":"Tt × Tt: 3 dominant : 1 recessive phenotype (1 TT : 2 Tt : 1 tt). Tt × tt: 1 : 1."},
 {"f":"Pedigree clue: unaffected parents have an affected child","b":"The condition is caused by a recessive allele, and both parents must be heterozygous."},
-{"f":"Continuous versus discontinuous variation","b":"Continuous: range between extremes (body length), histogram. Discontinuous: limited categories (ABO blood groups), bar chart."},
-{"f":"What is mutation?","b":"A genetic change; the way new alleles are formed."},
-{"f":"Five steps of natural selection","b":"Variation; many offspring; struggle for survival/competition; better-adapted survive and reproduce more; they pass on their alleles."},
-{"f":"Steps of selective breeding","b":"Humans select individuals with desirable features, cross them, select the best offspring, repeat over many generations."},
-{"f":"How do antibiotic-resistant bacteria arise?","b":"A mutation gives resistance; the antibiotic kills non-resistant bacteria; resistant ones survive, reproduce and pass on the allele (e.g. MRSA)."}
+{"f":"Inheritance","b":"The transmission of genetic information from generation to generation."},
+{"f":"Pure-breeding","b":"Two identical homozygous individuals that breed together are pure-breeding. A heterozygous individual is not pure-breeding."},
+{"f":"Steps of a genetic diagram","b":"Parental phenotypes → parental genotypes → gametes (one allele each, circled) → offspring genotypes (Punnett square) → offspring phenotypes → ratio."},
+{"f":"What happens to chromosomes before and during mitosis?","b":"Exact replication before mitosis; the copies separate during mitosis, so each daughter cell keeps the chromosome number."},
+{"f":"Chromosome numbers: human body cell, gamete, zygote","b":"Body cell 46 (23 pairs, diploid); gamete 23 (haploid); zygote 46 (diploid)."}
 ],
 "gaps":[
 {"s":"Chromosomes are made of ___ .","a":["DNA"]},
@@ -22,14 +22,14 @@
 {"s":"The sex chromosomes of a human male are X and ___ .","a":["Y"]},
 {"s":"An individual with two identical alleles of a gene is described as ___ .","a":["homozygous"]},
 {"s":"A cross between Tt and tt gives a phenotype ratio of 1 : ___ .","a":["1"]},
-{"s":"ABO blood groups are an example of ___ variation.","a":["discontinuous"]},
 {"s":"Mitosis produces cells that are genetically ___ .","a":["identical"]},
-{"s":"In selective breeding, humans choose which individuals ___ .","a":["breed","reproduce","mate"]}
+{"s":"Meiosis is involved in the production of ___ .","a":["gametes","gamete"]},
+{"s":"A cross between Tt and Tt gives a phenotype ratio of ___ : 1.","a":["3"]}
 ],
 "short":[
 {"q":"Tall (T) is dominant to short (t). Two heterozygous plants are crossed. Give the genotypes and phenotypic ratio of the offspring. [3]","model":"Gametes T or t from each parent give 1 TT : 2 Tt : 1 tt, which is 3 tall : 1 short.","points":["gametes T and t from each parent","genotypes 1 TT : 2 Tt : 1 tt","3 tall : 1 short"]},
 {"q":"Two unaffected parents have a child with a recessive condition. Explain how this is possible. [2]","model":"Both parents are heterozygous carriers; each passes on the recessive allele to the child, who is homozygous recessive.","points":["both parents heterozygous (carriers)","child inherits a recessive allele from each"]},
-{"q":"Explain how a population of bacteria becomes resistant to an antibiotic. [4]","model":"A mutation gives a few bacteria resistance; the antibiotic kills the others; the resistant bacteria survive and reproduce, passing on the allele so a resistant strain develops.","points":["mutation gives resistance","non-resistant bacteria killed","resistant bacteria survive and reproduce","pass on the resistance allele"]},
 {"q":"State two differences between mitosis and meiosis. [2]","model":"Mitosis gives genetically identical cells and keeps the chromosome number; meiosis gives genetically different cells and halves the chromosome number.","points":["identical versus different cells","chromosome number kept versus halved"]},
-{"q":"Describe how selective breeding could be used to produce cows with a high milk yield. [3]","model":"Select cows and bulls with high milk yield, breed them together, select the best offspring and repeat over many generations.","points":["select individuals with desirable feature","breed them / select best offspring","repeat over many generations"]}
+{"q":"Use a genetic diagram to show that there is an equal chance of a child being a boy or a girl. [3]","model":"Mother XX, father XY. Gametes: X, X from the mother; X, Y from the father. Offspring: XX, XX, XY, XY, so 1 girl : 1 boy (50 %).","points":["parents XX and XY","gametes X and X / X and Y","offspring 2 XX : 2 XY = 1 : 1"]},
+{"q":"Explain why two pure-breeding plants with the same phenotype always produce offspring with that phenotype. [2]","model":"Pure-breeding plants are homozygous, so they can only pass on one type of allele; all offspring get the same alleles and the same phenotype.","points":["homozygous / two identical alleles","only one type of allele in gametes so offspring identical"]}
 ]}

@@ -2,6 +2,42 @@
  "id": "chem-r1-12",
  "cards": [
   {
+   "f": "Displayed formula",
+   "b": "Shows all the atoms and all the bonds in a molecule (every C–H and the O–H in ethanol)."
+  },
+  {
+   "f": "Molecular formula",
+   "b": "The number and type of atoms in one molecule, e.g. C₂H₆."
+  },
+  {
+   "f": "Structural formula (Supp)",
+   "b": "Shows the arrangement without every bond, e.g. CH₃CH₂CH₃; keep the C=C, e.g. CH₂=CHCH₃."
+  },
+  {
+   "f": "Saturated compound",
+   "b": "Molecules in which all carbon–carbon bonds are single bonds."
+  },
+  {
+   "f": "Unsaturated compound",
+   "b": "Molecules in which one or more carbon–carbon bonds are not single bonds (C=C)."
+  },
+  {
+   "f": "Endings -ane, -ene, -ol",
+   "b": "-ane: alkane. -ene: alkene. -ol: alcohol (contains –OH)."
+  },
+  {
+   "f": "meth-, eth-, prop-, but-",
+   "b": "1, 2, 3 and 4 carbon atoms."
+  },
+  {
+   "f": "But-1-ene vs but-2-ene (Supp)",
+   "b": "CH₂=CHCH₂CH₃ (C=C at carbon 1) vs CH₃CH=CHCH₃ (C=C at carbon 2); both C₄H₈."
+  },
+  {
+   "f": "Homologous series (Supp)",
+   "b": "A family of similar compounds with similar chemical properties; same general formula; trend in physical properties."
+  },
+  {
    "f": "Hydrocarbon",
    "b": "A compound containing hydrogen and carbon only."
   },
@@ -15,58 +51,22 @@
   },
   {
    "f": "Fractional distillation of petroleum",
-   "b": "Heated, vapours rise up a column that is hotter at the bottom; fractions condense at different heights by boiling point."
+   "b": "Heated and vaporised; vapour rises up a column that is hotter at the bottom and cooler at the top; fractions condense at different heights by boiling point."
   },
   {
    "f": "Fractions: uses",
-   "b": "Refinery gas: heating/cooking. Petrol: cars. Naphtha: chemical feedstock. Diesel: diesel engines. Bitumen: roads."
+   "b": "Refinery gas: heating/cooking. Gasoline/petrol: cars. Naphtha: chemical feedstock. Diesel oil/gas oil: diesel engines. Bitumen: roads."
   },
   {
-   "f": "Trend from bottom to top of column",
-   "b": "Chain length decreases, boiling point decreases."
-  },
-  {
-   "f": "Saturated vs unsaturated",
-   "b": "Saturated: only C–C single bonds. Unsaturated: at least one C=C double bond."
-  },
-  {
-   "f": "Alkanes",
-   "b": "Saturated hydrocarbons, single covalent bonds; unreactive except for combustion. Names end -ane."
-  },
-  {
-   "f": "Alkenes",
-   "b": "Unsaturated hydrocarbons with a C=C double bond. Names end -ene."
-  },
-  {
-   "f": "Test for unsaturation",
-   "b": "Shake with aqueous bromine: alkene decolourises it (orange to colourless); alkane does not."
-  },
-  {
-   "f": "Cracking",
-   "b": "Large alkane molecules broken down with high temperature and a catalyst to give alkenes and hydrogen."
-  },
-  {
-   "f": "Addition reactions of ethene",
-   "b": "With bromine; with hydrogen (nickel catalyst) to give ethane; with steam (acid catalyst) to give ethanol."
-  },
-  {
-   "f": "Complete combustion of ethanol",
-   "b": "C₂H₅OH + 3O₂ → 2CO₂ + 3H₂O. Ethanol used as a solvent and as a fuel."
-  },
-  {
-   "f": "Polymer and monomer",
-   "b": "Polymer: large molecule built from many small monomers."
-  },
-  {
-   "f": "Addition vs condensation polymerisation",
-   "b": "Addition: monomers contain C=C, polymer only product. Condensation: two functional groups per monomer; small molecule (water) also formed."
+   "f": "Trend from bottom to top of column (Supp)",
+   "b": "Chain length decreases, boiling points lower."
   }
  ],
  "gaps": [
   {
-   "s": "Hydrocarbons contain only hydrogen and ___ .",
+   "s": "Hydrocarbons contain hydrogen and carbon ___ .",
    "a": [
-    "carbon"
+    "only"
    ]
   },
   {
@@ -84,29 +84,21 @@
    ]
   },
   {
-   "s": "Alkenes contain a carbon–carbon ___ bond.",
+   "s": "An alkene has a carbon–carbon ___ bond.",
    "a": [
     "double"
    ]
   },
   {
-   "s": "Alkenes turn aqueous bromine from orange to ___ .",
+   "s": "A compound whose name ends in -ol is an ___ .",
    "a": [
-    "colourless",
-    "colorless"
+    "alcohol"
    ]
   },
   {
-   "s": "Poly(ethene) is made from ___ monomers.",
+   "s": "Petroleum is a ___ of hydrocarbons.",
    "a": [
-    "ethene",
-    "ethylene"
-   ]
-  },
-  {
-   "s": "The alcohol with formula C₂H₅OH is called ___ .",
-   "a": [
-    "ethanol"
+    "mixture"
    ]
   },
   {
@@ -114,12 +106,18 @@
    "a": [
     "top"
    ]
+  },
+  {
+   "s": "The fractionating column is hotter at the ___ .",
+   "a": [
+    "bottom"
+   ]
   }
  ],
  "short": [
   {
    "q": "Describe how petroleum is separated into fractions. [3]",
-   "model": "Petroleum is heated and vaporised; vapours rise up a column that is hotter at the bottom; each fraction condenses at a level where its boiling point matches.",
+   "model": "Petroleum is heated and vaporised; the vapour rises up a column that is hotter at the bottom and cooler at the top; each fraction condenses at a different height according to its boiling point.",
    "points": [
     "heated and vaporised",
     "temperature gradient in column",
@@ -127,37 +125,35 @@
    ]
   },
   {
-   "q": "Describe a test to distinguish ethane from ethene. [2]",
-   "model": "Shake each with aqueous bromine; ethene turns it from orange to colourless; ethane does not.",
+   "q": "Explain why ethene is unsaturated but ethane is saturated. [2]",
+   "model": "Ethene has a carbon–carbon double bond, so not all its C–C bonds are single; in ethane the only carbon–carbon bond is single.",
    "points": [
-    "add aqueous bromine",
-    "ethene decolourises, ethane no change"
+    "ethene: C=C double bond",
+    "ethane: all C–C bonds single"
    ]
   },
   {
-   "q": "Describe cracking and give one reason it is carried out. [3]",
-   "model": "Long alkane molecules are broken into shorter alkanes and alkenes using high temperature and a catalyst; used to make alkenes for polymers or petrol.",
+   "q": "Draw the displayed formula of ethanol. [2]",
+   "model": "H–C–C–O–H chain with three H on the first carbon, two H on the second carbon, and the O–H bond drawn.",
    "points": [
-    "high temperature and catalyst",
-    "gives alkenes and hydrogen/shorter molecules",
-    "reason: alkenes needed/more useful fuels"
+    "all 6 H atoms and the O atom shown",
+    "every bond drawn, including O–H"
    ]
   },
   {
-   "q": "Draw or describe the formation of poly(ethene) from ethene. [3]",
-   "model": "Many ethene molecules join as the C=C double bond opens; n CH₂=CH₂ → (–CH₂–CH₂–)n.",
+   "q": "(Supp) Give the structural formulas of but-1-ene and but-2-ene. [2]",
+   "model": "But-1-ene: CH₂=CHCH₂CH₃. But-2-ene: CH₃CH=CHCH₃.",
    "points": [
-    "monomer is ethene",
-    "double bond opens/addition",
-    "repeat unit –CH₂–CH₂–"
+    "CH₂=CHCH₂CH₃",
+    "CH₃CH=CHCH₃"
    ]
   },
   {
-   "q": "State two differences between addition and condensation polymerisation. [2]",
-   "model": "Addition monomers contain C=C and only the polymer forms; condensation monomers have two functional groups and a small molecule such as water is also formed.",
+   "q": "(Supp) Describe two characteristics of a homologous series. [2]",
+   "model": "Members have the same general formula and show a trend in physical properties, such as boiling point increasing as the chain gets longer; they also have similar chemical properties.",
    "points": [
-    "C=C vs two functional groups",
-    "only polymer vs polymer plus small molecule"
+    "same general formula",
+    "trend in physical properties / similar chemical properties"
    ]
   }
  ]

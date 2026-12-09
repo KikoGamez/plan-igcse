@@ -4,13 +4,13 @@
     {
       "lvl": 1,
       "marks": 2,
-      "q": "Define “market-orientated business”. [2]",
+      "q": "Define “niche market”. [2]",
       "ms": [
-        "A business that carries out market research to find out what customers want (1)",
-        "before developing/producing products that meet those wants (1)"
+        "A small / specialised (1)",
+        "segment of a much larger market (1)"
       ],
-      "model": "A market-orientated business finds out what customers want through market research and then develops products to meet those wants.",
-      "tip": "Contrast: a product-orientated business makes the product first and then tries to sell it."
+      "model": "A niche market is a small, usually specialised, segment of a much larger market.",
+      "tip": "Contrast: a mass market sells the same product to a very large number of customers without targeting groups."
     },
     {
       "lvl": 1,
@@ -81,32 +81,18 @@
     },
     {
       "lvl": 3,
-      "marks": 6,
-      "q": "The owner of Bean There café wants to add a vegan menu. She asked 50 customers on a Monday morning. Results:\n• Would buy vegan food: 31 customers (62%)\n• Would not buy vegan food: 14 customers (28%)\n• Not sure: 5 customers (10%)\nThe café has about 2 000 customers a week, with its busiest times on Saturdays, when many families visit.\n\nDo you think the owner should use these results to decide whether to introduce the vegan menu? Justify your answer. [6]",
+      "marks": 8,
+      "q": "The owner of Bean There café wants to add a vegan menu. She asked 50 customers on a Monday morning. Results:\n• Would buy vegan food: 31 customers (62%)\n• Would not buy vegan food: 14 customers (28%)\n• Not sure: 5 customers (10%)\nThe café has about 2 000 customers a week, with its busiest times on Saturdays, when many families visit.\n\nDo you think the owner should use these results to decide whether to introduce the vegan menu? Justify your answer. [8]",
       "ms": [
-        "Indicative content — K/App (up to 2), An (up to 2), Ev (up to 2):",
+        "Award up to 2 marks for each of: K — relevant points identified (2); App — points applied to the restaurant (2); An — developed consequences for the business (2); Ev — a justified decision that does not just repeat earlier points (2). [Cambridge 2027 Paper 1 part (d) format]",
         "Strengths: primary research, up to date and specific to the café’s own customers; 62% is a clear majority in favour; cheap and quick",
         "Weaknesses: sample of 50 is small (2.5% of 2 000 weekly customers); taken at one time only — Monday morning customers (e.g. office workers) may differ from Saturday families → not representative / biased",
         "Saying they ‘would buy’ is not the same as actually buying; price not asked",
-        "Could improve: larger sample at different times (quota sample), test the menu with a few dishes / test marketing, use secondary data on vegan trends",
+        "Could improve: larger sample at different times that represents all types of customer, test the menu with a few dishes on special offer / a focus group tasting, use secondary data on vegan trends",
         "Ev: justified judgement, e.g. results are encouraging but not reliable enough alone; owner should test a small vegan range first, because the cost of a full menu is a risk if Saturday customers do not buy"
       ],
-      "levels": [
-        {
-          "m": "5–6",
-          "d": "Developed analysis of the strengths and weaknesses of the survey using the data, with a justified judgement about whether to rely on it (and what else to do)."
-        },
-        {
-          "m": "3–4",
-          "d": "Developed analysis of at least one strength or weakness applied to the café; judgement weakly supported."
-        },
-        {
-          "m": "1–2",
-          "d": "Knowledge of factors affecting accuracy, with little use of the data."
-        }
-      ],
       "model": "The survey is useful because it is primary research on the café’s own customers, so it is up to date and relevant, and 62% saying they would buy vegan food is a strong majority.\nHowever, only 50 people were asked, which is just 2.5% of the 2 000 weekly customers. They were all asked on a Monday morning, when customers may be mainly office workers, while the busiest day is Saturday, when families visit. Families may have different preferences, so the sample is not representative. Also, customers who say they would buy vegan food may not actually do so, especially if the price is higher.\nI do not think the owner should rely on these results alone. They show there is probably some demand, but the sample is too small and biased towards one type of customer. She should survey customers at different times, including Saturdays, or introduce two or three vegan dishes as a trial and look at actual sales before launching a full menu. This reduces the risk of wasted food and stock if demand is lower than the survey suggests.",
-      "tip": "Use the numbers: compare the sample size with the 2 000 weekly customers."
+      "tip": "Use the numbers: compare the sample size with the 2 000 weekly customers. 2027 format: this 8-mark question is point-marked — 2 K + 2 App + 2 An + 2 Ev — so you need at least two developed points AND a justified decision."
     }
   ]
 }

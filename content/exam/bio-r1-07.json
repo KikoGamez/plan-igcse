@@ -73,16 +73,16 @@
     {
       "lvl": 3,
       "marks": 6,
-      "q": "An outbreak of a diarrhoeal disease spreads through a large temporary camp.\n(a) Explain how each of these measures would reduce the spread of the disease: sewage treatment; hygienic food preparation; good personal hygiene; waste disposal. [4]\n(b) Some of the bacteria causing the disease are resistant to the antibiotic that doctors use. State what this means and explain why it is a problem. [2]",
+      "q": "An outbreak of a diarrhoeal disease spreads through a large temporary camp.\n(a) Explain how each of these measures would reduce the spread of the disease: sewage treatment; hygienic food preparation; good personal hygiene; waste disposal. [4]\n(b) The disease is caused by a bacterium. Two other diseases in the camp are caused by viruses. State two structural features that all viruses have. [2]",
       "ms": [
         "(a) sewage treatment: removes / kills pathogens in faeces so they do not contaminate drinking water",
         "(a) hygienic food preparation: stops pathogens getting onto / growing in food (e.g. washing hands, cooking thoroughly, keeping raw and cooked food apart)",
         "(a) personal hygiene: washing hands (after using the toilet) removes pathogens so they are not passed on by touch",
         "(a) waste disposal: removes places where pathogens grow / where flies and rats breed (which carry pathogens)",
-        "(b) resistant: the antibiotic does not kill these bacteria",
-        "(b) infection cannot be treated with that antibiotic / resistant bacteria survive and reproduce and spread"
+        "(b) protein coat",
+        "(b) genetic material"
       ],
-      "model": "(a) Sewage treatment kills or removes the pathogens in faeces, so they do not get into the drinking water. Hygienic food preparation, such as washing hands and cooking food thoroughly, stops pathogens contaminating food. Good personal hygiene, especially washing hands after using the toilet, removes pathogens so they are not passed to other people or surfaces. Proper waste disposal removes rubbish where pathogens grow and where flies and rats, which carry pathogens, breed.\n(b) It means the antibiotic does not kill these bacteria. Patients infected with them cannot be treated with that antibiotic, and the resistant bacteria survive, reproduce and spread to other people.",
+      "model": "(a) Sewage treatment kills or removes the pathogens in faeces, so they do not get into the drinking water. Hygienic food preparation, such as washing hands and cooking food thoroughly, stops pathogens contaminating food. Good personal hygiene, especially washing hands after using the toilet, removes pathogens so they are not passed to other people or surfaces. Proper waste disposal removes rubbish where pathogens grow and where flies and rats, which carry pathogens, breed.\n(b) A virus has a protein coat surrounding its genetic material.",
       "tip": "For each control measure say HOW it stops the pathogen reaching a new host."
     }
   ]

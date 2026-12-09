@@ -1,15 +1,14 @@
 # Motivation
 
-> **In the exam:** Comes up in most series. Paper 1: "Define motivation" [2], "Identify two non-financial rewards" [2], "Outline two needs in Maslow's hierarchy" [4], "Explain two ways to motivate workers" [6], "Should the business use bonuses or job enrichment? Justify your answer" [6]. Paper 2 often has a 12-mark question asking you to evaluate methods of motivating a specific group of workers in the case study (e.g. factory workers, sales staff, nurses).
+> **In the exam:** Comes up in most series. Paper 1: "Define motivation" [2], "Outline two needs in Maslow's hierarchy" [4], "Explain two benefits of a well-motivated workforce" [6], "Should the business use bonuses or job enrichment? Justify your answer" [8]. In the 2027 specimen Paper 2 the 12-mark question is: "Consider the advantages and disadvantages of employee of the month and job enrichment. Which method should [the business] use? Justify your answer." Remember: **fringe benefits are a financial method** in the Cambridge syllabus.
 
 ## What you need to know
 
-- Why people work and what motivation means; the importance of a well-motivated workforce (labour productivity, low absenteeism, low labour turnover, high quality).
-- Motivation theories: Taylor, Maslow (hierarchy of needs) and Herzberg (two-factor theory: hygiene factors and motivators).
-- Methods of motivation:
-  - Financial rewards: wage (time-rate, piece-rate), salary, bonus, commission, profit sharing.
-  - Non-financial rewards: fringe benefits; job satisfaction through job rotation, job enlargement, job enrichment, teamworking, training, opportunities for promotion.
-- Recommending and justifying appropriate methods of motivation in given circumstances.
+- Why people work; the benefits of a well-motivated workforce: improved labour productivity, reduced absenteeism, lower labour turnover and greater willingness to accept change / new methods of working (2.4.1).
+- The main motivational theories: Maslow, Taylor, Herzberg (2.4.1).
+- **Financial** methods of motivation: time-based pay, piece-rate, salary, bonus, commission, profit sharing, **fringe benefits** (2.4.2).
+- **Non-financial** methods of motivation: job enrichment, job rotation, training, opportunities for promotion, praise, employee of the month (2.4.2).
+- Recommending and justifying an appropriate method of motivation for a given situation (2.4.2).
 
 ## Notes
 
@@ -19,12 +18,12 @@
 
 People work to earn money for needs and wants, but also for security, social contact, status and job satisfaction.
 
-| Signs of a well-motivated workforce | Signs of poor motivation |
+| Benefits of a well-motivated workforce | Signs of poor motivation |
 |---|---|
-| High labour productivity | Low output, poor quality |
-| Low absenteeism | High absenteeism |
-| Low labour turnover (fewer leave) → lower recruitment and training costs | High labour turnover |
-| Good ideas, cooperation, fewer disputes | Complaints, conflict, strikes |
+| Improved labour productivity (more output per worker → lower unit costs) | Low output, poor quality |
+| Reduced absenteeism | High absenteeism |
+| Lower labour turnover (fewer leave) → lower recruitment and training costs | High labour turnover |
+| Greater willingness to accept change / new methods of working (e.g. new technology) | Resistance to change, complaints, disputes |
 
 ### Taylor — scientific management
 
@@ -36,6 +35,30 @@ People work to earn money for needs and wants, but also for security, social con
 ### Maslow — hierarchy of needs
 
 From the bottom (must be met first) to the top:
+
+<svg viewBox="0 0 600 330" role="img" aria-label="Maslow's hierarchy of needs drawn as a pyramid with five levels. From the bottom: 1 physiological, 2 security, 3 social, 4 esteem, 5 self-actualisation at the top, with examples of how a business can meet each level. Lower needs must be met first." style="max-width:100%;height:auto">
+<polygon points="300,20 520,300 80,300" fill="none" stroke="currentColor" stroke-width="2"/>
+<line x1="124" y1="244" x2="476" y2="244" stroke="currentColor" stroke-width="1.5"/>
+<line x1="168" y1="188" x2="432" y2="188" stroke="currentColor" stroke-width="1.5"/>
+<line x1="212" y1="132" x2="388" y2="132" stroke="currentColor" stroke-width="1.5"/>
+<line x1="256" y1="76" x2="344" y2="76" stroke="currentColor" stroke-width="1.5"/>
+<text x="300" y="278" text-anchor="middle" font-size="14" fill="currentColor">1 Physiological</text>
+<text x="300" y="222" text-anchor="middle" font-size="14" fill="currentColor">2 Security / safety</text>
+<text x="300" y="166" text-anchor="middle" font-size="14" fill="currentColor">3 Social</text>
+<text x="300" y="110" text-anchor="middle" font-size="14" fill="currentColor">4 Esteem</text>
+<text x="300" y="66" text-anchor="middle" font-size="14" fill="#2a7ab0">5</text>
+<text x="350" y="46" font-size="13" fill="#2a7ab0">5 Self-actualisation:</text>
+<text x="350" y="62" font-size="12" fill="currentColor">challenge, promotion</text>
+<text x="400" y="110" font-size="12" fill="currentColor">praise, status</text>
+<text x="10" y="166" font-size="12" fill="currentColor">teams, colleagues</text>
+<text x="10" y="222" font-size="12" fill="currentColor">contract, safety</text>
+<text x="10" y="278" font-size="12" fill="currentColor">pay, breaks</text>
+<line x1="575" y1="300" x2="575" y2="95" stroke="currentColor" stroke-width="1.5"/>
+<polygon points="575,85 569,99 581,99" fill="currentColor"/>
+<text x="595" y="320" text-anchor="end" font-size="12" fill="currentColor">met in order</text>
+</svg>
+
+*Maslow's hierarchy: a need only motivates once the level below it is satisfied. Left/right: how a business can meet each level.*
 
 | Level | Need | How a business can meet it |
 |---|---|---|
@@ -62,27 +85,28 @@ From the bottom (must be met first) to the top:
 
 | Method | How it works | Advantage | Disadvantage |
 |---|---|---|---|
-| Wage – time rate | Paid per hour worked, usually weekly | Easy to calculate; worker knows pay | No reward for extra effort |
+| Time-based pay (wage) | Paid per hour worked, usually weekly | Easy to calculate; worker knows pay | No reward for extra effort |
 | Wage – piece rate | Paid per unit produced | Encourages higher output | Quality may fall; pay varies (insecure) |
 | Salary | Fixed annual amount, paid monthly | Security; status | Not linked to performance |
 | Bonus | Extra lump sum for meeting targets | Rewards good performance | Targets may cause stress; resentment if missed |
 | Commission | % of the value of sales made, often on top of a basic salary | Encourages sales staff to sell more | Pushy selling; unstable income |
 | Profit sharing | Part of profit shared among workers | Workers feel part of business, support cost-cutting | Small amount each; not linked to individual effort |
+| Fringe benefits | Extra benefits with a money value given on top of pay: company car, health insurance, discounts on products, free meals, pension contributions, gym membership | Attract and keep staff; meet security needs (health insurance, pension) | Cost the business money; not linked to effort; may be taken for granted |
 
 Example: a sales worker earns a basic salary of €1,200 per month plus 5% commission on sales. Sales in March are €30,000. Commission = 5% × €30,000 = €1,500. Total pay = €1,200 + €1,500 = €2,700.
 
-### Non-financial rewards
+**Fringe benefits are a FINANCIAL method** in the Cambridge syllabus (2.4.2): they cost the business money and have a money value to the employee, even though they are not paid as cash.
 
-**Fringe benefits:** extra benefits on top of pay — company car, health insurance, discounts on products, free meals, pension, gym membership.
+### Non-financial methods
 
-| Method | Meaning | Theory link |
+| Method | Meaning | Theory link / evaluation |
 |---|---|---|
 | Job rotation | Workers swap between tasks at the same level of difficulty | Reduces boredom; workers multi-skilled (flexible cover for absence) — but tasks still simple |
-| Job enlargement | Extra tasks of a similar level added to the job | Variety; but may be seen as "more work for the same pay" |
-| Job enrichment | Giving workers more challenging tasks and responsibility, using more of their skills | Herzberg's motivators; Maslow esteem / self-actualisation. Needs training; not all workers want it |
-| Teamworking | Workers grouped in teams, often with some decision-making power | Maslow social needs; workers share ideas |
+| Job enrichment | Giving workers more challenging tasks and responsibility, using more of their skills | Herzberg's motivators; Maslow esteem / self-actualisation. Needs training; employees may ask for higher pay; not all workers want it |
 | Training | Developing skills | Esteem and self-actualisation; better quality — but costly, trained staff may leave |
-| Opportunities for promotion | Chance to move to a higher position | Esteem, self-actualisation; motivates ambitious staff |
+| Opportunities for promotion | Chance to move to a higher position | Esteem, self-actualisation; motivates ambitious staff — but only a few can be promoted |
+| Praise | Managers recognise good work, in person or publicly | Free and quick; Herzberg's recognition; Maslow esteem — loses value if overused or not sincere |
+| Employee of the month | One employee recognised each month, often with a small reward (e.g. a voucher) | Low cost; staff work hard to be noticed — but others may feel jealous or ignored; small reward may not interest staff |
 
 ### Choosing methods — application tips
 
@@ -104,10 +128,10 @@ Example: a sales worker earns a basic salary of €1,200 per month plus 5% commi
 | Commission | Payment relating to the number of sales made, usually a percentage of the value of sales |
 | Bonus | A lump sum paid to workers in addition to normal pay, usually for good work or reaching a target |
 | Profit sharing | A system in which a proportion of the company's profits is paid to employees |
-| Fringe benefits | Non-financial rewards given to employees in addition to pay, e.g. company car, health insurance |
+| Fringe benefits | Benefits given in addition to pay, e.g. company car, health insurance, discounts — a **financial** method of motivation |
 | Job rotation | Workers swap around doing each specific task at the same level of difficulty |
-| Job enlargement | Extra tasks of a similar level of difficulty are added to a worker's job description |
 | Job enrichment | Adding tasks that require more skill and/or responsibility to a job |
+| Absenteeism | Employees being absent from work without a good reason |
 
 ## Worked examples
 
@@ -122,7 +146,7 @@ High labour turnover (35% a year) (1); high absenteeism (1).
 - Higher recruitment and training costs (K): with 35% of 60 workers leaving each year, about 21 new workers must be recruited and trained (App), which raises costs and reduces profit (An).
 - Lower productivity and quality (K): new packers are slower and less experienced on the salad line (App), so output falls and more mistakes may lead to supermarket orders being rejected, damaging PackFresh's reputation (An).
 
-**Q3. PackFresh is considering two methods: (A) a piece-rate payment system; (B) job rotation with teamworking. Which should it choose? Justify your answer. [6]**
+**Q3. PackFresh is considering two methods: (A) a piece-rate payment system; (B) job rotation with teamworking. Which should it choose? Justify your answer. [8]** *(Paper 1 part (d): 2 K + 2 App + 2 An + 2 Ev)*
 
 - (A) Piece rate pays per salad packed (K). It could raise output because, as Taylor argued, money motivates and pay is only just above the minimum wage (App/An). But workers may rush, so packing quality falls — risky because supermarkets reject faulty packs (An).
 - (B) Job rotation means workers move between tasks such as washing, packing and labelling (K). This reduces the boredom of "repetitive and dull" work, and teamworking meets social needs (Maslow), which may reduce turnover (App/An). However, tasks are still simple, so the effect may be limited (An).
@@ -131,8 +155,8 @@ High labour turnover (35% a year) (1); high absenteeism (1).
 ## Common mistakes
 
 - Saying Herzberg believed money motivates — pay is a **hygiene factor**.
-- Mixing up job **enlargement** (more tasks at the same level) and job **enrichment** (more responsibility/challenge).
-- Calling commission a "non-financial reward", or a company car a "financial reward" (it is a fringe benefit).
+- Mixing up job **rotation** (swapping tasks at the same level) and job **enrichment** (more responsibility/challenge).
+- Calling **fringe benefits** "non-financial". In the Cambridge syllabus fringe benefits (company car, health insurance, discounts) are listed as a **financial** method of motivation.
 - Listing Maslow's levels without linking them to a practical method the business could use.
 - Recommending expensive methods for a business with cash-flow problems, or piece rate where quality is critical, without addressing the risk.
 - Not using the case facts (type of worker, finance available, current pay) when justifying a choice.
@@ -144,7 +168,7 @@ High labour turnover (35% a year) (1); high absenteeism (1).
 3. A salesperson earns €1,500 a month plus 4% commission on sales. In June she sells €42,000 of products. Calculate her total pay for June. [2]
 4. Outline two needs in Maslow's hierarchy and how a hotel could meet them for its receptionists. [4]
 5. Explain two disadvantages of using piece rate for workers making hand-made jewellery. [6]
-6. A hospital wants to improve the motivation of its nurses. Should it use financial or non-financial methods? Justify your answer. [6]
+6. A hospital wants to improve the motivation of its nurses. Should it use financial or non-financial methods? Justify your answer. [8]
 
 <details><summary>Answers</summary>
 

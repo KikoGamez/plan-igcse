@@ -16,27 +16,27 @@
     {
       "lvl": 1,
       "marks": 3,
-      "q": "Lisez le menu. Pour chaque personne, écrivez la bonne lettre.\nA soupe à l'oignon\nB steak-frites\nC omelette aux champignons\nD tarte aux pommes\nE chocolat chaud\nF jus d'orange\n(a) Paul a froid et veut une boisson chaude. [1]\n(b) Sara est végétarienne et veut un plat principal. [1]\n(c) Max veut un dessert. [1]",
+      "q": "Compréhension orale (transcription — demandez à quelqu'un de vous la lire deux fois). Au café, vous entendez trois clients.\nPaul : « J'ai très froid, je voudrais quelque chose de chaud à boire. »\nSara : « Je ne mange pas de viande. Pour le plat principal, je vais prendre… »\nMax : « Moi, j'ai déjà mangé, je veux juste quelque chose de sucré pour finir. »\nPour chaque personne, écrivez la bonne lettre (A–F).\nA soupe à l'oignon B steak-frites C omelette aux champignons D tarte aux pommes E chocolat chaud F jus d'orange\n(a) Paul [1] (b) Sara [1] (c) Max [1]",
       "ms": [
         "(a) E",
-        "(b) C",
+        "(b) C (vegetarian main course; the soup is a starter)",
         "(c) D"
       ],
       "model": "(a) E (b) C (c) D",
-      "tip": "Check every detail: Sara wants a MAIN course and no meat — the soup is a starter."
+      "tip": "Matching tasks have extra options. Check every detail: Sara wants a MAIN course and no meat."
     },
     {
       "lvl": 2,
       "marks": 5,
-      "q": "Lisez le texte d'Ethan et répondez aux questions en français.\n« Depuis janvier, j'essaie de mener une vie plus saine. Avant, je mangeais beaucoup de chips et je buvais des sodas tous les jours. Maintenant, je prends un petit-déjeuner complet. Je vais au collège à vélo au lieu de prendre le bus, et le mardi, je fais de la natation. Le problème, c'est le sommeil : je me couche souvent après minuit à cause de mon portable. Mon médecin m'a conseillé de l'éteindre une heure avant de dormir. »\n(a) Qu'est-ce qu'Ethan mangeait avant ? [1]\n(b) Comment va-t-il au collège maintenant ? [1]\n(c) Que fait-il le mardi ? [1]\n(d) Quel est son problème ? [1]\n(e) Qu'est-ce que le médecin lui a conseillé ? [1]",
+      "q": "Compréhension orale (transcription — demandez à quelqu'un de vous la lire deux fois). Vous entendez Ethan.\n« Depuis janvier, j'essaie de mener une vie plus saine. Avant, je mangeais beaucoup de chips et je buvais des sodas tous les jours. Maintenant, je prends un petit-déjeuner complet. Je vais au collège à vélo au lieu de prendre le bus, et le mardi, je fais de la natation. Le problème, c'est le sommeil : je me couche souvent après minuit à cause de mon portable. Mon médecin m'a conseillé de l'éteindre une heure avant de dormir. »\nPour chaque question, cochez la bonne case.\n(a) Avant, Ethan mangeait… A des fruits B des chips C des gâteaux D des sandwichs [1]\n(b) Maintenant, il va au collège… A en bus B à pied C à vélo D en voiture [1]\n(c) Le mardi, il… A nage B court C joue au foot D fait du vélo [1]\n(d) Son problème, c'est qu'il… A mange trop B se couche trop tard C se lève trop tôt D a mal au dos [1]\n(e) Le médecin lui a conseillé… A de faire plus de sport B de boire de l'eau C d'éteindre son portable plus tôt D de manger moins [1]",
       "ms": [
-        "(a) (beaucoup de) chips",
-        "(b) à vélo (reject en bus)",
-        "(c) de la natation / il nage",
-        "(d) il se couche (trop) tard / après minuit (à cause de son portable)",
-        "(e) d'éteindre son portable une heure avant de dormir (both portable and timing needed)"
+        "(a) B",
+        "(b) C (bus = distractor: au lieu de)",
+        "(c) A (faire de la natation = nager)",
+        "(d) B",
+        "(e) C"
       ],
-      "model": "(a) Beaucoup de chips.\n(b) À vélo.\n(c) Il fait de la natation.\n(d) Il se couche souvent après minuit à cause de son portable.\n(e) D'éteindre son portable une heure avant de dormir.",
+      "model": "(a) B (b) C (c) A (d) B (e) C",
       "tip": "'au lieu de prendre le bus' means 'instead of' — the bus is the distractor."
     },
     {
@@ -55,22 +55,20 @@
     {
       "lvl": 3,
       "marks": 6,
-      "q": "Lisez le blog de Yasmine et répondez aux questions en français.\n« Chez nous, la fête la plus importante, c'est l'Aïd. Le matin, on se lève très tôt et on met de nouveaux vêtements. Ensuite, toute la famille va chez ma tante, qui prépare un énorme repas avec du couscous et beaucoup de gâteaux. Ce que je préfère, c'est retrouver mes cousins, que je ne vois pas souvent parce qu'ils habitent à Marseille. L'année dernière, mon grand-père était malade et il n'a pas pu venir ; c'était un peu triste. Cette année, la fête aura lieu chez nous, parce que notre nouvel appartement est plus grand. Je devrai aider ma mère à décorer le salon. »\n(a) Que fait-on le matin de la fête ? (un détail) [1]\n(b) Qui prépare le repas d'habitude ? [1]\n(c) Pourquoi Yasmine ne voit-elle pas souvent ses cousins ? [1]\n(d) Pourquoi la fête était-elle un peu triste l'année dernière ? [1]\n(e) Où la fête aura-t-elle lieu cette année ? Pourquoi ? [2]",
+      "q": "Compréhension orale (transcription — demandez à quelqu'un de vous la lire deux fois). Vous entendez Yasmine.\n« Chez nous, la fête la plus importante, c'est l'Aïd. Le matin, on se lève très tôt et on met de nouveaux vêtements. Ensuite, toute la famille va chez ma tante, qui prépare un énorme repas avec du couscous et beaucoup de gâteaux. Ce que je préfère, c'est retrouver mes cousins, que je ne vois pas souvent parce qu'ils habitent à Marseille. L'année dernière, mon grand-père était malade et il n'a pas pu venir ; c'était un peu triste. Cette année, la fête aura lieu chez nous, parce que notre nouvel appartement est plus grand. Je devrai aider ma mère à décorer le salon. »\nCochez les deux bonnes affirmations pour chaque question.\n(a) A Le matin, on met de nouveaux vêtements. B C'est la mère de Yasmine qui prépare le repas d'habitude. C Yasmine voit ses cousins tous les week-ends. D Les cousins habitent à Marseille. E On se lève tard le jour de la fête. [2]\n(b) A L'année dernière, le grand-père n'est pas venu. B L'année dernière, tout le monde était très content. C Cette année, la fête sera chez la tante. D Le nouvel appartement est plus grand. E Yasmine va décorer la cuisine. [2]\n(c) A La fête préférée de Yasmine est Noël. B Il y a du couscous au repas. C Yasmine aime retrouver ses cousins. D Yasmine habite dans une maison. E Le grand-père est cuisinier. [2]",
       "ms": [
-        "(a) on se lève (très) tôt / on met de nouveaux vêtements",
-        "(b) sa tante",
-        "(c) ils habitent à Marseille",
-        "(d) son grand-père était malade / n'a pas pu venir",
-        "(e) chez Yasmine / chez eux",
-        "(e) leur (nouvel) appartement est plus grand"
+        "(a) A, D",
+        "(b) A, D",
+        "(c) B, C",
+        "1 mark per correct statement; if more than two are ticked, mark only the first two"
       ],
-      "model": "(a) On met de nouveaux vêtements.\n(b) Sa tante.\n(c) Parce qu'ils habitent à Marseille.\n(d) Son grand-père était malade et n'a pas pu venir.\n(e) Chez Yasmine, parce que leur nouvel appartement est plus grand.",
-      "tip": "Notice the change of time: 'L'année dernière… Cette année…' — answer about the right year."
+      "model": "(a) A, D\n(b) A, D\n(c) B, C",
+      "tip": "Notice the change of time: 'L'année dernière… Cette année…' — a statement that mixes up the two years is false."
     },
     {
       "lvl": 3,
       "marks": 8,
-      "q": "Écriture. Votre correspondant(e) vous demande de parler de votre famille et de vos loisirs. Écrivez 80–100 mots en français.\nMentionnez :\n• une personne de votre famille (description physique et caractère)\n• avec qui vous vous entendez bien ou mal, et pourquoi\n• ce que vous avez fait pendant votre temps libre le week-end dernier\n• un nouveau loisir que vous voudriez essayer",
+      "q": "Écriture. Votre correspondant(e) vous demande de parler de votre famille et de vos loisirs. Écrivez 80–90 mots en français.\nMentionnez :\n• une personne de votre famille (description physique et caractère)\n• avec qui vous vous entendez bien ou mal, et pourquoi\n• ce que vous avez fait pendant votre temps libre le week-end dernier\n• un nouveau loisir que vous voudriez essayer",
       "ms": [
         "family member described physically (cheveux, yeux, grand…)",
         "personality adjectives with correct agreement",
@@ -82,10 +80,22 @@
         "all four points covered"
       ],
       "levels": [
-        {"m": "7–8", "d": "All four points communicated clearly and developed. Wide range of family and leisure vocabulary, correct agreements, three time frames and justified opinions. Very few errors."},
-        {"m": "5–6", "d": "All or most points communicated. Some variety of vocabulary and tenses; opinions given. Some errors but meaning is clear."},
-        {"m": "3–4", "d": "Two or three points communicated, simply. Limited vocabulary and mainly present tense. Errors sometimes obscure meaning."},
-        {"m": "1–2", "d": "Little relevant communication. Very limited language; frequent errors."}
+        {
+          "m": "7–8",
+          "d": "All four points communicated clearly and developed. Wide range of family and leisure vocabulary, correct agreements, three time frames and justified opinions. Very few errors."
+        },
+        {
+          "m": "5–6",
+          "d": "All or most points communicated. Some variety of vocabulary and tenses; opinions given. Some errors but meaning is clear."
+        },
+        {
+          "m": "3–4",
+          "d": "Two or three points communicated, simply. Limited vocabulary and mainly present tense. Errors sometimes obscure meaning."
+        },
+        {
+          "m": "1–2",
+          "d": "Little relevant communication. Very limited language; frequent errors."
+        }
       ],
       "model": "Ma sœur aînée s'appelle Lucía. Elle est grande et elle a les cheveux bruns et frisés. Elle est généreuse mais un peu bavarde ! Je m'entends bien avec elle parce qu'elle m'aide avec mes devoirs. Par contre, je me dispute parfois avec mon petit frère, qui est vraiment pénible. Le week-end dernier, j'ai joué au volley avec mon équipe et nous avons gagné. Ensuite, je suis allée au cinéma avec mes amies. À l'avenir, j'aimerais essayer l'escalade, car ça a l'air passionnant.",
       "tip": "Adjectives agree with the person: ma sœur est généreuse, mon frère est généreux."

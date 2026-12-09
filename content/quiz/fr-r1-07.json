@@ -1,51 +1,51 @@
 {
-  "id": "fr-r1-07",
-  "questions": [
-    {
-      "type": "mcq",
-      "q": "You hear: « Le bus de neuf heures quarante-cinq aura un quart d'heure de retard. » À quelle heure partira le bus ?",
-      "options": [
-        "9h45",
-        "9h30",
-        "10h00",
-        "10h15"
-      ],
-      "answer": 2,
-      "why": "9h45 + 15 minutes = 10h00; 9h45 alone ignores the delay."
-    },
-    {
-      "type": "mcq",
-      "q": "You hear: « Avant, je voulais devenir avocat, mais maintenant je pense plutôt devenir professeur. » Quel métier veut-il faire maintenant ?",
-      "options": [
-        "avocat",
-        "médecin",
-        "avocat et professeur",
-        "professeur"
-      ],
-      "answer": 3,
-      "why": "« Avant » marks the old plan; « maintenant… plutôt » gives the answer. Giving both scores 0."
-    },
-    {
-      "type": "mcq",
-      "q": "You hear: « L'entrée coûte six euros, mais c'est gratuit pour les moins de douze ans. » Combien paie un enfant de dix ans ?",
-      "options": [
-        "rien, c'est gratuit",
-        "six euros",
-        "douze euros",
-        "trois euros"
-      ],
-      "answer": 0,
-      "why": "Under twelve is free; six euros is the adult price."
-    },
-    {
-      "type": "short",
-      "q": "You hear: « Il n'y a pas de piscine dans mon village, alors je vais nager en ville. » Répondez en français : Pourquoi va-t-il nager en ville ?",
-      "model": "Il n'y a pas de piscine dans son village.",
-      "points": [
-        "keeps the negative (pas de piscine)",
-        "dans son/le village",
-        "answer in French"
-      ]
-    }
-  ]
+ "id": "fr-r1-07",
+ "questions": [
+  {
+   "type": "mcq",
+   "q": "In 7156 Paper 1 Listening, how do you answer the questions?",
+   "options": [
+    "Short answers in French",
+    "Short answers in English",
+    "Only by choosing letters or ticking boxes (multiple choice and matching)",
+    "A mix of true/false and written corrections"
+   ],
+   "answer": 2,
+   "why": "All 37 questions are multiple choice or matching; nothing is written in French."
+  },
+  {
+   "type": "mcq",
+   "q": "You hear: « Le bus de neuf heures quarante-cinq aura un quart d'heure de retard. » When will the bus leave?",
+   "options": [
+    "9h30",
+    "9h45",
+    "10h00",
+    "10h15"
+   ],
+   "answer": 2,
+   "why": "9h45 + un quart d'heure (15 min) = 10h00. 9h45 is the time you hear: the distractor."
+  },
+  {
+   "type": "mcq",
+   "q": "In Questions 35–37, what must you do?",
+   "options": [
+    "Tick one statement out of four",
+    "Tick the two true statements out of five",
+    "Write T or F next to each statement",
+    "Match five names to five statements"
+   ],
+   "answer": 1,
+   "why": "Each question has five statements; exactly two are true; 2 marks per question."
+  },
+  {
+   "type": "short",
+   "q": "Questions 15–19 give you six statements (A–F) for five names. Explain how to deal with the extra statement.",
+   "model": "One statement is not used. It is usually a trap: something mentioned but then denied or changed. Only cross out a letter when the second listening confirms it.",
+   "points": [
+    "one statement is extra / not used",
+    "it is usually mentioned but negated or changed (a distractor)",
+    "confirm on the second listening before crossing letters out"
+   ]
+  }
+ ]
 }

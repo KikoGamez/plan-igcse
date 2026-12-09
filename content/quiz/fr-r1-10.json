@@ -1,51 +1,52 @@
 {
-  "id": "fr-r1-10",
-  "questions": [
-    {
-      "type": "mcq",
-      "q": "In a role play you are at a hotel reception. How do you address the receptionist?",
-      "options": [
-        "tu, to sound friendly",
-        "on",
-        "either; it does not matter",
-        "vous"
-      ],
-      "answer": 3,
-      "why": "Use vous with adults you don't know (hotel, shop, tourist office)."
-    },
-    {
-      "type": "mcq",
-      "q": "You did not understand the examiner's question. What is the best thing to say?",
-      "options": [
-        "Je ne sais pas.",
-        "Quoi ?",
-        "Pouvez-vous répéter, s'il vous plaît ?",
-        "Répète !"
-      ],
-      "answer": 2,
-      "why": "Asking politely for a repetition is allowed and keeps the exchange going."
-    },
-    {
-      "type": "mcq",
-      "q": "« Qu'est-ce que tu fais pendant ton temps libre ? » Which answer would score highest?",
-      "options": [
-        "Je joue au foot.",
-        "Je joue au foot parce que c'est amusant. Samedi dernier, j'ai marqué un but et l'année prochaine, je voudrais jouer dans un club.",
-        "J'aime le foot. J'aime le tennis. J'aime le basket.",
-        "Le foot."
-      ],
-      "answer": 1,
-      "why": "Opinion + reason + past + future gives development and range."
-    },
-    {
-      "type": "short",
-      "q": "Role play: ask the receptionist (a) the price per night and (b) whether breakfast is included.",
-      "model": "C'est combien par nuit ? Le petit-déjeuner est compris ?",
-      "points": [
-        "combien … par nuit",
-        "petit-déjeuner … compris",
-        "a question form (intonation, est-ce que or inversion)"
-      ]
-    }
-  ]
+ "id": "fr-r1-10",
+ "questions": [
+  {
+   "type": "mcq",
+   "q": "What can you do during the 10 minutes of preparation before the speaking test?",
+   "options": [
+    "Write notes on the role play and take them in",
+    "Study the role-play scenario on the candidate card, without writing anything",
+    "Prepare the two conversation topics, which are printed on the card",
+    "Practise with the teacher"
+   ],
+   "answer": 1,
+   "why": "The card shows only the role-play scenario; notes are not allowed; the conversation topics are not revealed in advance."
+  },
+  {
+   "type": "mcq",
+   "q": "How are the two topic conversations marked?",
+   "options": [
+    "Each conversation out of 15",
+    "Together: Communication /15 + Quality of Language /15",
+    "Each question 0–2",
+    "Together out of 20"
+   ],
+   "answer": 1,
+   "why": "One Communication mark and one Quality of Language mark cover both conversations (30 marks); the role play gives the other 10."
+  },
+  {
+   "type": "mcq",
+   "q": "Role play at a pharmacy: « Vous préférez des comprimés ou un sirop ? [pause] Pourquoi ? » Which answer scores 2?",
+   "options": [
+    "Un sirop.",
+    "Je préfère un sirop, parce que c'est plus facile à prendre.",
+    "Parce que c'est facile.",
+    "Je préfère un sirop parce que tu es gentil."
+   ],
+   "answer": 1,
+   "why": "Both parts answered (choice + reason), accurate, and polite register; the others miss a part or the reason does not make sense."
+  },
+  {
+   "type": "short",
+   "q": "Topic conversation: « Parle-moi d'un repas spécial que tu as mangé récemment. » Give a developed answer (3–4 sentences).",
+   "model": "Le mois dernier, pour l'anniversaire de mon père, nous sommes allés dans un restaurant italien. J'ai pris des pâtes aux champignons et un tiramisu. C'était délicieux et l'ambiance était très sympa.",
+   "points": [
+    "passé composé for events (nous sommes allés, j'ai pris)",
+    "imparfait for description/opinion (c'était)",
+    "detail: when, where, what",
+    "opinion with a reason or description"
+   ]
+  }
+ ]
 }

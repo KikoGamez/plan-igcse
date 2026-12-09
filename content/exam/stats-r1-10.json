@@ -1,0 +1,82 @@
+{
+ "id": "stats-r1-10",
+ "questions": [
+  {
+   "lvl": 1,
+   "marks": 2,
+   "q": "Ellie wants to investigate whether taller students have longer arm spans.\n(a) Write down a suitable hypothesis. [1]\n(b) State the explanatory variable. [1]",
+   "ms": [
+    "(a) B1: a statement, e.g. 'Taller students have longer arm spans' (not a question)",
+    "(b) B1: height"
+   ],
+   "model": "(a) The taller a student is, the longer their arm span.\n(b) Height (it goes on the x-axis).",
+   "tip": "A hypothesis written as a question gets no mark."
+  },
+  {
+   "lvl": 1,
+   "marks": 2,
+   "q": "Explain what is meant by (a) reliability and (b) validity of data. [2]",
+   "ms": [
+    "(a) B1: repeated measurements/surveys give similar results (oe)",
+    "(b) B1: the data measure what they are intended to measure (oe)"
+   ],
+   "model": "(a) Data are reliable if repeating the measurement gives similar results.\n(b) Data are valid if they actually measure what the investigation intended to measure.",
+   "tip": "Learn the two definitions word for word — they are easy marks."
+  },
+  {
+   "lvl": 2,
+   "marks": 4,
+   "q": "Ravi is planning an investigation into the incomes of families in his town.\n(a) Give two constraints he may face. [2]\n(b) For one of your constraints, describe a strategy to deal with it. [1]\n(c) Ravi will use secondary data from a government website. State what he must do with the source. [1]",
+   "ms": [
+    "(a) B1 B1: any two of: confidentiality/sensitive topic; time; cost; difficulty getting a sampling frame/access; non-response",
+    "(b) B1: a matching strategy, e.g. anonymous questionnaire; use a sample; use secondary data; follow up non-responders",
+    "(c) B1: acknowledge/reference the source"
+   ],
+   "model": "(a) Income is a sensitive, confidential topic, so families may refuse to answer; collecting data from every family would take too long.\n(b) Use an anonymous questionnaire so families are more willing to answer honestly.\n(c) He must acknowledge (reference) the website as the source.",
+   "tip": "Each constraint should fit this context — income is a classic sensitive topic."
+  },
+  {
+   "lvl": 2,
+   "marks": 4,
+   "q": "A teacher wants to know how many students have copied homework from the internet. She uses the random response technique with 240 students: each tosses a coin in private; heads → tick 'Yes'; tails → answer truthfully. There are 156 'Yes' answers.\n(a) Explain why this technique is used. [1]\n(b) Estimate the percentage of students who have copied homework. [3]",
+   "ms": [
+    "(a) B1: it is a sensitive question; students can answer honestly because nobody knows if their Yes is true",
+    "(b) M1: 240 ÷ 2 = 120 automatic Yes answers",
+    "M1: (156 − 120) ÷ 120",
+    "A1: 30%"
+   ],
+   "model": "(a) Copying is embarrassing to admit; because nobody knows whether a 'Yes' came from the coin, students are more likely to answer honestly.\n(b) About 120 students get heads and tick Yes. 156 − 120 = 36 'Yes' answers come from the 120 who answered truthfully. 36 ÷ 120 = 0.3, so about 30%.",
+   "tip": "Divide by the number who answered truthfully (about half), not by the total."
+  },
+  {
+   "lvl": 3,
+   "marks": 6,
+   "q": "A sports scientist wants to test the hypothesis 'A new training programme improves 5 km running times'. She has 40 volunteers.\n(a) Describe how she should design the experiment, including a control group. [3]\n(b) Explain how using matched pairs would improve the experiment. [2]\n(c) Give one ethical issue she should consider. [1]",
+   "ms": [
+    "(a) B1: split the volunteers into two groups (ideally at random); one group follows the new programme",
+    "B1: control group follows the usual training/no new programme",
+    "B1: measure 5 km times before and after (same course, same conditions) and compare the improvement of the two groups",
+    "(b) B1: pair volunteers with similar age/gender/fitness/previous times, one in each group",
+    "B1: so differences are due to the programme, not extraneous variables",
+    "(c) B1: e.g. informed consent / risk of injury / right to withdraw / confidentiality of results"
+   ],
+   "model": "(a) Allocate the 40 volunteers at random to two groups of 20. One group follows the new training programme; the control group continues with their normal training. Time every volunteer over the same 5 km course, in similar weather, before and after 8 weeks, and compare the mean improvement of the two groups.\n(b) Pair volunteers with similar age, gender and previous 5 km times, putting one of each pair in each group. Then any difference in improvement is more likely to be caused by the programme rather than by extraneous variables such as fitness.\n(c) Volunteers must give informed consent and be free to withdraw if the training causes injury.",
+   "tip": "Say what the control group does and what is kept the same for both groups."
+  },
+  {
+   "lvl": 3,
+   "marks": 6,
+   "q": "A student collects data on the time (minutes) 10 friends spend on social media each day and enters it in a spreadsheet:\n45, 1.5 hours, 60, 30, (blank), 75, 600, 50, 40 min, 55\n(a) Identify three problems with the data. [3]\n(b) Describe how to clean the data before calculating the mean. [2]\n(c) After cleaning, give one reason why her results may not be reliable. [1]",
+   "ms": [
+    "(a) B1: inconsistent units/formats ('1.5 hours', '40 min')",
+    "B1: missing value (blank)",
+    "B1: 600 is an impossible/extreme value (10 hours) — likely an error/outlier",
+    "(b) B1: convert all values to minutes as numbers (1.5 hours → 90, '40 min' → 40)",
+    "B1: remove the blank (or follow up) and check 600 — correct it or remove it if it is an error",
+    "(c) B1: very small sample (10 friends) / friends are not a random sample / self-reported times may be inaccurate"
+   ],
+   "model": "(a) Some values are in different formats (1.5 hours, 40 min); one value is missing; 600 minutes (10 hours) is probably an error.\n(b) Convert everything to minutes and remove the text: 90 and 40. Leave out the blank (n becomes 9) or ask that friend again. Check 600 with the friend — if it should be 60, correct it; otherwise remove it as an error.\n(c) Only 10 friends were asked and they are not a random sample, so repeating the survey could give quite different results.",
+   "tip": "'Cleaning' means making every entry a usable number in the same unit before any calculation."
+  }
+ ]
+}

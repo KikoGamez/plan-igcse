@@ -60,6 +60,10 @@
   {
    "f": "Accuracy for scale drawings",
    "b": "±2 mm for lengths and ±2° for angles."
+  },
+  {
+   "f": "Shortest distance from a point to a line",
+   "b": "The perpendicular distance (the line meeting it at 90°)."
   }
  ],
  "gaps": [

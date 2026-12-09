@@ -66,8 +66,8 @@ const S=()=>(window.DATA&&window.DATA.S)||{};
 function subjects(){const s=S();let p=null;try{p=VIEW()?VIEW()[PROFK]:JSON.parse(localStorage.getItem(PROFK)||'null')}catch(e){}
   if(window.PLAN&&window.PLAN.ORDER)return window.PLAN.ORDER.filter(k=>s[k]);
   const all=Object.keys(s);return (p&&Array.isArray(p.subj)?all.filter(k=>p.subj.includes(k)):BASE9).filter(k=>s[k])}
-const tid=(k,i)=>`${k}-r1-${String(i+1).padStart(2,'0')}`;
-const title=id=>{const m=id.match(/^([a-z]+)-r1-(\d\d)$/);const s=m&&S()[m[1]];if(s&&s.r1[+m[2]-1])return s.r1[+m[2]-1][0];const h=document.querySelector('article h1');return h&&qs.get('id')===id?h.textContent:id};
+const tid=(k,i)=>{const e=(S()[k]||{r1:[]}).r1[i];return (e&&e[2])||`${k}-r1-${String(i+1).padStart(2,'0')}`};
+const title=id=>{const m=id.match(/^([a-z]+)-r1-(\d\d)$/);const s=m&&S()[m[1]];if(s){const i=s.r1.findIndex((e,j)=>tid(m[1],j)===id);if(i>=0)return s.r1[i][0];const x=(s.x||[]).find(e=>e[2]===id);if(x)return x[0]}const h=document.querySelector('article h1');return h&&qs.get('id')===id?h.textContent:id};
 const sname=k=>(S()[k]||{}).es||k;
 
 /* Topic score 0–100 from every signal we have (null = no data). */

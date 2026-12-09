@@ -2,16 +2,16 @@
  "id": "spa-r1-01",
  "cards": [
   {
-   "f": "¿Cuáles son los dos exámenes del IGCSE Spanish First Language (0502)?",
-   "b": "Paper 1 Reading y Paper 2 Writing."
+   "f": "¿Qué examen es el mock de Español (0502)?",
+   "b": "El examen de escritura: Directed Writing and Composition, 2 horas, 80 puntos."
   },
   {
-   "f": "¿Qué se evalúa en el Paper 1?",
-   "b": "Lectura: comprensión, resumen, análisis del lenguaje del autor y respuesta extensa a la lectura."
+   "f": "Sección A del examen de escritura",
+   "b": "Redacción dirigida: discurso, carta o artículo a partir de dos textos; 250–350 palabras; 40 puntos (15 lectura + 25 redacción)."
   },
   {
-   "f": "¿Qué se evalúa en el Paper 2?",
-   "b": "Escritura: escritura dirigida (a partir de textos) y una composición descriptiva o narrativa."
+   "f": "Sección B del examen de escritura",
+   "b": "Composición: 1 de 4 títulos (2 descriptivos, 2 narrativos); 350–450 palabras; 40 puntos (16 contenido y estructura + 24 estilo y precisión)."
   },
   {
    "f": "Significado explícito",
@@ -60,14 +60,17 @@
   {
    "f": "Error frecuente en comprensión",
    "b": "Copiar frases largas o dar tu opinión cuando no se pide."
+  },
+  {
+   "f": "Reparto del tiempo en el examen de escritura",
+   "b": "Unos 60 minutos por sección: 10 planificar, 40 escribir, 10 revisar."
   }
  ],
  "gaps": [
   {
-   "s": "El IGCSE Spanish First Language tiene dos exámenes: Reading y ___ .",
+   "s": "En la Sección A se escriben entre 250 y ___ palabras.",
    "a": [
-    "Writing",
-    "Escritura"
+    "350"
    ]
   },
   {
@@ -114,6 +117,13 @@
    "s": "La actitud es el ___ u opinión del autor.",
    "a": [
     "sentimiento"
+   ]
+  },
+  {
+   "s": "En la Sección B se elige ___ de los cuatro títulos.",
+   "a": [
+    "uno",
+    "1"
    ]
   }
  ],

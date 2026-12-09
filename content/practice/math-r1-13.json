@@ -60,6 +60,30 @@
   {
    "f": "How many different nets does a cube have?",
    "b": "11."
+  },
+  {
+   "f": "Order of rotational symmetry",
+   "b": "Number of times a shape looks the same in one full turn. No rotational symmetry = order 1."
+  },
+  {
+   "f": "Lines and order of symmetry: rectangle, rhombus, parallelogram, kite",
+   "b": "Rectangle 2, order 2; rhombus 2, order 2; parallelogram 0, order 2; kite 1, order 1."
+  },
+  {
+   "f": "Regular n-sided polygon: symmetry",
+   "b": "n lines of symmetry and rotational symmetry of order n."
+  },
+  {
+   "f": "Plane of symmetry vs axis of symmetry (solids)",
+   "b": "A plane cuts the solid into two mirror images; an axis is a line the solid can be rotated about and look the same."
+  },
+  {
+   "f": "Planes of symmetry of a cuboid, a square-based pyramid and a prism",
+   "b": "Cuboid 3; square-based pyramid 4; prism = lines of symmetry of the cross-section + 1."
+  },
+  {
+   "f": "Which constructions are NOT required?",
+   "b": "Perpendicular bisectors and angle bisectors. You must construct triangles from three sides with arcs showing."
   }
  ],
  "gaps": [
@@ -112,6 +136,19 @@
    "a": [
     "2",
     "two"
+   ]
+  },
+  {
+   "s": "A regular hexagon has rotational symmetry of order ___ .",
+   "a": [
+    "6"
+   ]
+  },
+  {
+   "s": "A kite has ___ line(s) of symmetry.",
+   "a": [
+    "1",
+    "one"
    ]
   }
  ],

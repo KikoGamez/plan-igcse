@@ -3,47 +3,47 @@
   "questions": [
     {
       "type": "mcq",
-      "q": "What is the maximum length of the Paper 1 summary?",
+      "q": "What does the January English mock cover?",
       "options": [
-        "100 words",
-        "120 words",
-        "150 words",
-        "250 words"
+        "Paper 1 only",
+        "The whole of Paper 2: directed writing and composition",
+        "Section B composition only",
+        "Both papers, one hour each"
       ],
       "answer": 1,
-      "why": "The summary must be no more than 120 words of continuous prose."
+      "why": "The school list says: whole Paper 2 – Directed Writing and Composition."
     },
     {
       "type": "mcq",
-      "q": "How are the 40 marks for Paper 2 Section A (directed writing) split?",
+      "q": "In a past-paper Section A task, how are the 40 marks split?",
       "options": [
-        "15 reading + 25 writing",
-        "25 reading + 15 writing",
         "20 reading + 20 writing",
-        "16 content + 24 style"
+        "10 reading + 30 writing",
+        "15 reading + 25 writing",
+        "5 + 10 + 25"
       ],
-      "answer": 0,
-      "why": "Directed writing: 15 for reading, 25 for writing; 16 + 24 is the composition split."
+      "answer": 2,
+      "why": "Past papers (2020–2026): 15 for reading, 25 for writing. The 5 + 10 + 25 split is June 2027."
     },
     {
       "type": "mcq",
-      "q": "In Paper 2 Section B, the composition titles offered are:",
+      "q": "Which change arrives in June 2027 but is NOT in the past papers you practise with?",
       "options": [
-        "two argumentative and two narrative",
-        "one descriptive and one narrative",
-        "four narrative",
-        "two descriptive and two narrative"
+        "A choice of four composition titles",
+        "A 5-mark Question 1(a) asking you to evaluate a person’s attitude",
+        "Writing 250–350 words in Section A",
+        "Section B marked 16 + 24"
       ],
-      "answer": 3,
-      "why": "You choose one of four titles: two descriptive, two narrative."
+      "answer": 1,
+      "why": "Question 1(a) [5] is new from 2027; the other features are the same in both."
     },
     {
       "type": "short",
-      "q": "What is the difference between R1 and R2 in the reading objectives?",
-      "model": "R1 tests understanding of explicit meanings (what the text states directly); R2 tests implicit meanings and attitudes (what you must infer).",
+      "q": "Why are 0500 past papers valid practice for 0990?",
+      "model": "0990 sits the same question papers as 0500; only the grading scale (9–1) is different.",
       "points": [
-        "R1 = explicit / stated directly",
-        "R2 = implicit / inferred meanings and attitudes"
+        "same papers / same content",
+        "only grading differs (9–1)"
       ]
     }
   ]

@@ -4,83 +4,105 @@
     {
       "lvl": 1,
       "marks": 2,
-      "q": "The Paper 2 composition (Section B) is marked out of 40.\n\nState the two areas the marks are divided into and how many marks each is worth. [2]",
+      "q": "Paper 2 Section B (composition) is marked out of 40.\n\nState the two areas the marks are divided into and how many marks each is worth. [2]",
       "ms": [
         "Content and structure: 16 marks (1)",
         "Style and accuracy: 24 marks (1)"
       ],
       "model": "16 marks are for content and structure, and 24 marks are for style and accuracy.",
-      "tip": "Style and accuracy is worth more — vocabulary, sentence control and correct spelling and punctuation really matter."
+      "tip": "Style and accuracy is worth more – vocabulary, sentence control and correct spelling and punctuation really matter."
     },
     {
       "lvl": 1,
       "marks": 2,
-      "q": "For each task below, state which paper and which question (or section) it belongs to.\n(a) “Imagine you are the lighthouse keeper’s daughter. Write a letter to a friend about the night of the storm, based on Text C.” [1]\n(b) “Re-read paragraphs 3 and 6. Explain how the writer uses language to convey meaning and to create effect in these paragraphs.” [1]",
+      "q": "Past-paper Section A task (style of 0500/21–23):\n“Write a letter to your headteacher giving your views on whether students should be allowed to use phones at school. In your letter you should: • evaluate the ideas and opinions given in both texts • give your own views, based on what you have read. Write about 250 to 350 words. Up to 15 marks are available for the content of your answer and up to 25 marks for the quality of your writing.”\n\n(a) What form must the answer take? [1]\n(b) How many marks are for reading? [1]",
       "ms": [
-        "(a) Paper 1, Question 3 (extended response to reading, on Text C) (1)",
-        "(b) Paper 1, Question 2 — the final part (writer’s effect / language question on Text C) (1)"
+        "(a) A letter (to the headteacher) (1)",
+        "(b) 15 (1)"
       ],
-      "model": "(a) Paper 1, Question 3 – the extended response to reading based on Text C.\n(b) Paper 1, Question 2 – the writer’s effect question at the end of Question 2.",
-      "tip": "Both Question 2 and Question 3 of Paper 1 are based on Text C."
+      "model": "(a) A formal letter to the headteacher.\n(b) 15 marks for reading (the content taken from and evaluated in the texts).",
+      "tip": "‘Content of your answer’ in the rubric means the reading mark."
     },
     {
       "lvl": 2,
       "marks": 3,
-      "q": "State which assessment objective is mainly tested by each of these tasks.\n(a) “Give two reasons from paragraph 2 why the village was abandoned.” [1]\n(b) “Explain how the writer uses language to create a sense of danger in paragraph 4.” [1]\n(c) Writing a speech for an audience of 14-year-olds in a tone that suits them. [1]",
+      "q": "Past-paper Section A task (style of 0500/21–23):\n“Write a letter to your headteacher giving your views on whether students should be allowed to use phones at school. In your letter you should: • evaluate the ideas and opinions given in both texts • give your own views, based on what you have read. Write about 250 to 350 words. Up to 15 marks are available for the content of your answer and up to 25 marks for the quality of your writing.”\n\nIdentify the form, the audience and the purpose of this task, and explain how each affects how you write. [3]",
       "ms": [
-        "(a) R1 — understanding explicit meanings (1) (allow R5 select information for a specific purpose)",
-        "(b) R4 — how writers achieve effects and influence readers (1)",
-        "(c) W4 — register appropriate to context (1) (allow W3 if linked to vocabulary chosen for the audience)"
+        "Form: letter – needs greeting, sign-off, paragraphs (1)",
+        "Audience: headteacher – formal, respectful register (1)",
+        "Purpose: to argue/persuade and evaluate – clear position, judgements of the texts’ ideas (1)"
       ],
-      "model": "(a) R1 – explicit meaning.\n(b) R4 – how writers achieve effects.\n(c) W4 – using a register appropriate to the audience and context.",
-      "tip": "Knowing the AOs helps you see what the examiner is looking for in each answer."
+      "model": "Form: a letter, so I open with “Dear Mr/Ms…” and close with “Yours sincerely”. Audience: the headteacher, so the tone must be formal and polite even when I disagree. Purpose: to give and justify my view, so I need a clear position and must judge how convincing each text’s ideas are.",
+      "tip": "Underline form, audience and purpose before you read the texts."
     },
     {
       "lvl": 2,
       "marks": 4,
-      "q": "A student plans to spend the two hours of Paper 1 like this:\n• Question 1 short answers: 45 minutes\n• Summary: 15 minutes\n• Question 2 short answers: 15 minutes\n• Writer’s effect: 35 minutes\n• Question 3 extended response: 10 minutes\n\nIdentify two problems with this plan and explain why each would cost marks. [4]",
+      "q": "Compare the past-paper Section A with the June 2027 Section A. Give four differences or similarities. [4]",
       "ms": [
-        "Problem 1: far too long on Q1 short answers (45 min for about 15 marks; about 20 min is enough) (1)",
-        "Explanation: time taken from higher-value tasks; marks per minute very low (1)",
-        "Problem 2: only 10 minutes for Q3, which is worth 25 marks (1)",
-        "Explanation: cannot plan, cover all bullet points or reach 250–350 words; both reading and writing marks suffer (1)",
-        "Alternative: summary given only 15 minutes for 15 marks — rushed selection of ideas, no time to redraft into own words within 120 words (1)",
-        "Alternative: writer’s effect slightly over-timed (35 min for 15 marks) (1)"
+        "Past: one task [40]; 2027: 1(a) [5] + 1(b) [35] (1)",
+        "Reading: 15 → 5 + 10 (1)",
+        "Forms: speech/letter/article; 2027 adds report (1)",
+        "Same: 250–350 words, writing /25, one or two texts (texts shorter in 2027: 550–650 vs 650–750) (1)"
       ],
-      "model": "First, 45 minutes is far too long for the Question 1 short answers, which are worth only about 15 marks; about 20 minutes is enough. The extra time is wasted on low-value questions.\nSecond, only 10 minutes is left for Question 3, which is worth 25 marks. In that time the student cannot plan, cover all the bullet points or write 250–350 words, so both the reading and the writing marks would be low. Question 3 needs about 35 minutes.",
-      "tip": "Spend time in proportion to marks — roughly a mark a minute after reading."
-    },
-    {
-      "lvl": 3,
-      "marks": 5,
-      "q": "A student’s summary for Paper 1 is 180 words long. It includes almost every relevant idea from Text B, but most sentences are copied word for word from the text.\n\nExplain how this answer would be judged against the Reading (10 marks) and Writing (5 marks) criteria, and what the student should do differently. [5]",
-      "ms": [
-        "Reading: selecting most of the relevant ideas is rewarded, so the reading mark could be reasonable (1)",
-        "Reading: but copying does not clearly show understanding of the ideas, which can hold the mark back (1)",
-        "Writing: copied/lifted text is not ‘own words’, so the writing mark will be low (1)",
-        "Writing: going well over 120 words shows lack of concision/control, which is penalised (1)",
-        "Improvement: rewrite ideas in own words and generalise examples (1)",
-        "Improvement: combine related ideas into concise sentences and stay within 120 words (1)"
-      ],
-      "model": "For Reading, the student would get some credit because they have found almost all the relevant ideas. However, copying whole sentences does not show that they understand those ideas, so the mark may be limited.\nFor Writing, the mark would be low. The summary is mostly lifted from the text rather than in the student’s own words, and at 180 words it is well over the 120-word limit, so it is not concise.\nThe student should note the ideas first, then rewrite each one in their own words, combine related points and generalise examples, so the answer stays under 120 words.",
-      "tip": "The summary rewards WHAT you select (reading) and HOW concisely you express it (writing)."
+      "model": "In past papers Section A is a single 40-mark task; in 2027 it is split into 1(a) worth 5 and 1(b) worth 35. Reading marks change from 15 to 5 + 10, while writing stays at 25. The 2027 task may also ask for a report as well as a speech, letter or article. The word guidance (250–350) is the same, but the texts are shorter (550–650 words).",
+      "tip": "Your mock uses the past-paper format; June uses the new one. The skills are the same."
     },
     {
       "lvl": 3,
       "marks": 6,
-      "q": "Two students answer the Paper 2 directed writing task, which asks them to write a letter giving their views on two texts about school uniform.\n• Student X: summarises Text 1 in one paragraph, summarises Text 2 in the next, and ends “I agree with both texts.”\n• Student Y: picks out ideas from both texts, judges how convincing each one is, and builds a clear argument for a compromise.\n\nExplain which student is likely to gain the higher Reading mark and why. Then explain two things Student X should do to reach a higher level. [6]",
+      "q": "A student plans to spend 80 minutes on Section A because it has reading texts, and 40 minutes on the composition.\n\nEvaluate this plan and suggest a better one, with reasons. [6]",
       "ms": [
-        "Student Y gains the higher Reading mark (1)",
-        "Because Y evaluates ideas (judges how strong/convincing they are) rather than just repeating them (1)",
-        "Y combines ideas from both texts into a developed argument, which the top levels require (1)",
-        "X only reports/summarises the texts, which keeps the reading mark in a lower level (1)",
-        "X should evaluate ideas, e.g. question evidence, bias, or how far an idea applies (1)",
-        "X should take a clear position and organise the letter around an argument, not text-by-text (1)",
-        "X should read between the lines / comment on implicit attitudes in the texts (1)",
-        "X’s “agree with both” is contradictory/unconvincing — needs a reasoned own view (1)"
+        "Both sections are worth 40 – time should be roughly equal (1)",
+        "80 minutes leaves the composition rushed: weaker structure and no proofreading (1)",
+        "Proofreading matters: accuracy is part of 25 + 24 marks (1)",
+        "Better plan: ≈60 + 60 (1)",
+        "Breakdown for A: read/annotate ≈10, plan ≈10, write ≈32, check ≈8 (1)",
+        "Breakdown for B: choose/plan ≈7, write ≈43, proofread ≈10 (1)"
       ],
-      "model": "Student Y would gain the higher Reading mark. The top levels reward evaluating ideas from both texts – judging how convincing they are – and using them to build a clear argument, which is what Y does. Student X only reports what each text says, so the answer shows understanding but not evaluation, and it stays in a lower level.\nTo improve, Student X should first evaluate the ideas, for example by pointing out when a claim has little evidence or when the writer may be biased. Second, X should decide on a clear position and organise the letter around that argument, mixing ideas from both texts in each paragraph, instead of writing one paragraph per text and ending with a contradictory “I agree with both”.",
-      "tip": "In directed writing, reporting = middle level at best; evaluating = top level."
+      "levels": [
+        {
+          "m": "5–6",
+          "d": "Clear evaluation of the plan with reasons linked to marks; a complete, realistic alternative with timings for both sections."
+        },
+        {
+          "m": "3–4",
+          "d": "Recognises the imbalance and offers a better split, with some reasons or partial timings."
+        },
+        {
+          "m": "1–2",
+          "d": "States the plan is wrong or right with little reasoning."
+        }
+      ],
+      "model": "The plan is unwise because both sections carry 40 marks, so the extra 20 minutes on Section A buys few marks while the composition loses planning and checking time – and accuracy is a large part of its 24 style marks. A better plan is about 60 minutes each: in Section A, 10 minutes to read and annotate, 10 to plan, about 32 to write and 8 to check; in Section B, 7 minutes to choose and plan, about 43 to write and 10 to proofread.",
+      "tip": "Equal marks → roughly equal time."
+    },
+    {
+      "lvl": 3,
+      "marks": 8,
+      "q": "Explain what a top-level answer needs in each of the four marks of Paper 2 (Section A reading, Section A writing, Section B content and structure, Section B style and accuracy). [8]",
+      "ms": [
+        "Section A reading: evaluates explicit and implicit ideas; blends them into a developed own argument (2)",
+        "Section A writing: effective style, clear structure for the reader, precise vocabulary, register right for audience, almost no errors (2)",
+        "Section B content and structure: engaging, developed, deliberate structure; descriptive = convincing overall picture / narrative = developed plot, characterisation, climax (2)",
+        "Section B style and accuracy: precise vocabulary, varied sentences for effect, engages the reader, almost always accurate (2)"
+      ],
+      "levels": [
+        {
+          "m": "7–8",
+          "d": "All four marks explained accurately with specific top-level features, including evaluation and the descriptive/narrative distinction."
+        },
+        {
+          "m": "4–6",
+          "d": "Three or four marks addressed with some accurate features; some vague points."
+        },
+        {
+          "m": "1–3",
+          "d": "General comments (e.g. ‘write well’) or only one or two marks addressed."
+        }
+      ],
+      "model": "Section A reading: I must judge the ideas in the texts – their evidence, bias and limits – including what is only implied, and combine them into my own developed argument rather than repeating them. Section A writing: an effective style, paragraphs that build the argument, precise vocabulary, a register that suits the audience exactly, and almost no errors. Section B content and structure: an engaging, developed piece with a deliberate shape – a convincing overall picture for description, or a well-developed plot with characterisation and a climax for a story. Section B style and accuracy: precise, well-chosen words and varied sentences used for effect, language that holds the reader, and almost faultless spelling, punctuation and grammar.",
+      "tip": "Learn the four marks as four separate targets."
     }
   ]
 }

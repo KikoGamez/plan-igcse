@@ -7,7 +7,7 @@
 - W1: articulate experience and express what is thought, felt and imagined
 - W2: organise and structure ideas for deliberate effect
 - W3: use a range of vocabulary and sentence structures appropriate to context
-- W4: use register appropriate to context
+- W4: use register appropriate to context (2027 wording: use language to engage the audience)
 - W5: make accurate use of spelling, punctuation and grammar
 
 ## Notes
@@ -16,13 +16,24 @@
 
 "Write a story that begins: 'The letter had been under the door all week.'" · "Write a story called 'The Choice'." · "Write a story in which a character returns to a place after many years." If a title gives an opening line or a required event, you **must** use it.
 
-### Content and structure (16 marks) in plain words
+### Content and structure (16 marks): the narrative criteria
 
-Top level: a complex, engaging story with a **deliberate** structure; credible characters; tension built and released; a satisfying, well-prepared ending. Lower levels: simple chronological events, too many characters, plots that rush, endings that come from nowhere ("and then I woke up").
+The mark scheme has a general description for each level plus a **specific narrative** column (in plain words):
+
+| Level | Marks | What the examiner looks for in a story |
+|---|---|---|
+| 6 | 14–16 | Engaging, complex content; secure, balanced structure managed for effect; a **well-defined, strongly developed plot** with features of fiction – description, **characterisation**, an effective **climax**, convincing details |
+| 5 | 11–13 | Developed, engaging; well-managed structure; plot defined and developed with description, characterisation, climax and details |
+| 4 | 8–10 | Relevant, some development; competent structure; plot relevant and cohesive, with some characterisation and setting |
+| 3 | 5–7 | Straightforward; plot simple, with little use of narrative features |
+| 2 | 3–4 | Simple; events only partly linked or unclear |
+| 1 | 1–2 | Lacks coherence |
+
+Lower levels typically show simple chronological events, too many characters, plots that rush, or endings that come from nowhere ("and then I woke up").
 
 ### Style and accuracy (24 marks) in plain words
 
-As in descriptive writing: precise, ambitious vocabulary; varied sentences used for effect; accurate spelling, punctuation and grammar – including **correctly punctuated dialogue**.
+As in descriptive writing (top band 21–24): precise, well-chosen vocabulary; varied sentences used for effect; language that engages the reader; accurate spelling, punctuation and grammar – including **correctly punctuated dialogue**.
 
 ### Keep it small
 
@@ -43,6 +54,10 @@ Big plots (wars, alien invasions, murders with five suspects) collapse into summ
 | **Flashback frame** | Present moment → memory → back to present, changed |
 | **Circular** | Ending mirrors the opening with new meaning |
 | **Withheld information** | Reader knows less than the narrator; reveal at the end (must be prepared by clues) |
+
+<svg viewBox="0 0 640 290" role="img" aria-label="Narrative arc: tension rising from the opening to a crisis, then falling to the ending" style="max-width:100%;height:auto"><line x1="40" y1="20" x2="40" y2="250" stroke="currentColor"/><line x1="40" y1="250" x2="625" y2="250" stroke="currentColor"/><polygon points="40,16 35,26 45,26" fill="currentColor"/><polygon points="629,250 619,245 619,255" fill="currentColor"/><text x="24" y="140" text-anchor="middle" font-size="12" fill="currentColor" transform="rotate(-90 24 140)">Tension</text><text x="625" y="272" text-anchor="end" font-size="12" fill="currentColor">Story time</text><polyline points="60,220 180,175 330,115 430,50 520,140 600,160" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="60" cy="220" r="4" fill="currentColor"/><circle cx="180" cy="175" r="4" fill="currentColor"/><circle cx="330" cy="115" r="4" fill="currentColor"/><circle cx="430" cy="50" r="5" fill="#2a7ab0"/><circle cx="520" cy="140" r="4" fill="currentColor"/><circle cx="600" cy="160" r="4" fill="currentColor"/><text x="70" y="240" font-size="12" fill="currentColor">1 Opening hook</text><text x="190" y="197" font-size="12" fill="currentColor">2 Build-up:</text><text x="190" y="213" font-size="12" fill="currentColor">want + obstacle</text><text x="340" y="137" font-size="12" fill="currentColor">3 Complication</text><text x="430" y="36" text-anchor="middle" font-size="13" font-weight="bold" fill="#2a7ab0">4 Crisis / turn</text><text x="528" y="126" font-size="12" fill="currentColor">5 Resolution</text><text x="625" y="182" text-anchor="end" font-size="12" fill="currentColor">6 Ending</text><text x="625" y="198" text-anchor="end" font-size="12" fill="currentColor">echoes opening</text></svg>
+
+*A narrative arc for 350–450 words: hook (about 50 words), build-up (about 120), complication and crisis (about 150, slowed down), resolution and ending (about 80). The crisis is the climax the mark scheme rewards.*
 
 ### Building tension
 

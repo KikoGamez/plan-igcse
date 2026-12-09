@@ -1,50 +1,51 @@
 {
-  "id": "fr-r1-01",
-  "questions": [
-    {
-      "type": "mcq",
-      "q": "In a 0520 paper, what does the instruction « Cochez la bonne case » mean?",
-      "options": [
-        "Write the correct letter",
-        "Correct the false sentences",
-        "Tick the correct box",
-        "Complete the sentences"
-      ],
-      "answer": 2,
-      "why": "Cocher = to tick; la case = the box."
-    },
-    {
-      "type": "mcq",
-      "q": "You hear: « D'habitude, je vais à la piscine le samedi, mais ce samedi, je vais au cinéma. » Où va-t-il ce samedi ?",
-      "options": [
-        "à la piscine",
-        "au cinéma",
-        "au stade",
-        "chez lui"
-      ],
-      "answer": 1,
-      "why": "« D'habitude… à la piscine » is the distractor; « mais ce samedi » gives the answer."
-    },
-    {
-      "type": "mcq",
-      "q": "Under which topic area does a part-time job belong?",
-      "options": [
-        "A – Everyday activities",
-        "B – Personal and social life",
-        "C – The world around us",
-        "D – The world of work"
-      ],
-      "answer": 3,
-      "why": "Part-time work, careers and further education are all in area D."
-    },
-    {
-      "type": "short",
-      "q": "Name the four components of Cambridge IGCSE French 0520 and the weighting of each.",
-      "model": "Listening, Reading, Speaking and Writing — each worth 25%.",
-      "points": [
-        "all four skills named",
-        "25% each"
-      ]
-    }
-  ]
+ "id": "fr-r1-01",
+ "questions": [
+  {
+   "type": "mcq",
+   "q": "In the Listening paper, what does « Cochez les deux bonnes affirmations » mean?",
+   "options": [
+    "Write the correct letter",
+    "Tick the two correct statements",
+    "Correct the two false sentences",
+    "Answer the two questions in French"
+   ],
+   "answer": 1,
+   "why": "Cocher = to tick; une affirmation = a statement. Questions 35–37 ask for two true statements out of five."
+  },
+  {
+   "type": "mcq",
+   "q": "You hear: « D'habitude, je vais à la piscine le samedi, mais ce samedi, je vais au cinéma. » Où va-t-il ce samedi ?",
+   "options": [
+    "à la piscine",
+    "au cinéma",
+    "au stade",
+    "chez lui"
+   ],
+   "answer": 1,
+   "why": "« D'habitude… à la piscine » is the distractor; « mais ce samedi » gives the answer."
+  },
+  {
+   "type": "mcq",
+   "q": "How is each role-play answer in the Speaking test marked?",
+   "options": [
+    "0–1 mark each, 5 marks in total",
+    "0–2 marks each, 10 marks in total",
+    "0–3 marks each, 15 marks in total",
+    "One mark out of 15 for the whole role play"
+   ],
+   "answer": 1,
+   "why": "Five questions × up to 2 marks = 10. The two topic conversations give Communication /15 and Quality of Language /15."
+  },
+  {
+   "type": "short",
+   "q": "Name the three papers in your French mock and give the length (words) of Writing Questions 2 and 3.",
+   "model": "Paper 1 Listening, Paper 3 Speaking and Paper 4 Writing (no Reading). Q2 is about 80–90 words; Q3 is about 130–140 words.",
+   "points": [
+    "Listening, Speaking, Writing (no Reading)",
+    "Q2 80–90 words",
+    "Q3 130–140 words"
+   ]
+  }
+ ]
 }

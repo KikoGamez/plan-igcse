@@ -31,21 +31,16 @@
     {
       "lvl": 2,
       "marks": 4,
-      "q": "Bao opened a café three years ago. In its first year its main objective was survival. Bao now says the café’s main objective is growth.\n\nOutline two reasons why a business’s objectives may change over time. [4]",
+      "q": "Bao opened a café three years ago. In its first year its main objective was survival. Bao now wants to open two more cafés.\n\nOutline two reasons why it is important for Bao’s café to have business objectives. [4]",
       "ms": [
-        "First reason identified (1)",
-        "First reason developed/explained (1)",
-        "Second reason identified (1)",
-        "Second reason developed/explained (1)",
-        "e.g. The business has survived / become established (1) so it can now aim for growth, profit or market share (1)",
-        "e.g. Change in the economy, e.g. recession (1) means survival becomes the objective again (1)",
-        "e.g. New competitors enter the market (1) so the business may focus on market share or survival (1)",
-        "e.g. Change in ownership/legal form, e.g. becomes a plc (1) so shareholders expect profit/dividends (1)",
-        "e.g. The owner’s personal aims change, e.g. wants a higher income or retirement (1)",
-        "e.g. Success of the business means more finance is available (1) to fund expansion (1)"
+        "For each reason: 1 mark for identification [K], 1 mark for relevant application to Bao’s café [App]",
+        "e.g. Provides a clear target / direction to work towards [K] — e.g. opening two more cafés [App]",
+        "e.g. Helps provide a focus for decision-making [K] — e.g. whether to borrow to fund the new cafés [App]",
+        "e.g. Helps motivate employees [K] — café staff know what they are aiming for [App]",
+        "e.g. Allows success to be measured / progress to be tracked [K] — e.g. compare sales with last year’s survival target [App]"
       ],
-      "model": "First, once a business has survived the risky first year and built up loyal customers, the owner can set more ambitious objectives such as opening a second café to grow.\nSecond, changes in the external environment can change objectives. For example, if a large coffee chain opens nearby, Bao may have to change the objective to protecting market share or even survival.",
-      "tip": "Link each reason to what the new objective would be."
+      "model": "First, objectives give the business a clear target to work towards. Bao’s objective of opening two more cafés tells everyone where the business is going.\nSecond, objectives allow Bao to measure success. He can check whether the café has achieved enough sales and profit to afford the new cafés, and change plans if it has not.",
+      "tip": "This is the 2027 specimen wording. Outline [4] = point + application, twice."
     },
     {
       "lvl": 2,
@@ -87,10 +82,10 @@
     },
     {
       "lvl": 3,
-      "marks": 6,
-      "q": "Lumo plc makes paint in a factory in a small town, where it employs 600 people. The directors are considering closing the factory and moving production to another country where wages are 40% lower. Shareholders support the plan. The local council and the trade union are against it.\n\nDo you think Lumo plc should move production abroad? Justify your answer. [6]",
+      "marks": 8,
+      "q": "Lumo plc makes paint in a factory in a small town, where it employs 600 people. The directors are considering closing the factory and moving production to another country where wages are 40% lower. Shareholders support the plan. The local council and the trade union are against it.\n\nDo you think Lumo plc should move production abroad? Justify your answer. [8]",
       "ms": [
-        "Indicative content — K/App (up to 2), An (up to 2), Ev (up to 2):",
+        "Award up to 2 marks for each of: K — relevant points identified (2); App — points applied to Lumo plc (2); An — developed consequences for the business (2); Ev — a justified decision that does not just repeat earlier points (2). [Cambridge 2027 Paper 1 part (d) format]",
         "For moving: wages 40% lower reduce costs → higher profit/dividends, meets shareholders’ objectives; lower prices could increase market share",
         "For moving: may be nearer new markets / lower other costs (land, taxes)",
         "Against: 600 job losses → local unemployment, lower spending in the town; conflict with employees, trade union (strikes before closure) and local council",
@@ -98,22 +93,8 @@
         "Against: lower wages may come with lower productivity or skills",
         "Ev: a clear decision weighing shareholders’ objective (profit) against other stakeholders, with a reason why it outweighs the other side or a condition (e.g. depends on whether lower wages outweigh relocation and transport costs; long-term vs short-term)"
       ],
-      "levels": [
-        {
-          "m": "5–6",
-          "d": "Developed analysis of arguments for and against applied to Lumo and its stakeholders, with a justified decision explaining why one side outweighs the other or what the decision depends on."
-        },
-        {
-          "m": "3–4",
-          "d": "Developed analysis of at least one argument applied to Lumo; decision given but weakly justified or one-sided."
-        },
-        {
-          "m": "1–2",
-          "d": "Knowledge of stakeholders’ objectives or effects of relocation, with little application."
-        }
-      ],
       "model": "Moving abroad would cut wage costs by 40%, which would raise Lumo’s profit. Shareholders would receive higher dividends, and Lumo could also lower its prices to win market share from other paint makers.\nHowever, 600 workers would lose their jobs in a small town, so unemployment would rise and local shops would lose customers. The trade union may organise strikes before the closure, and the council and media could criticise Lumo, damaging its brand image and sales. There would also be redundancy payments, the cost of building or renting a new factory, and higher transport costs to bring heavy paint back to its customers.\nI do not think Lumo should move yet. The 40% saving is only on wages, while relocation, redundancy and transport costs are certain and the damage to its reputation could reduce sales. Lumo should first calculate whether the total saving is greater than these costs over several years. If it is much greater, moving would be justified to stay competitive, but Lumo should then help workers find new jobs to protect its image.",
-      "tip": "Name the stakeholders and their objectives; then say whose objectives matter most and why."
+      "tip": "Name the stakeholders and their objectives; then say whose objectives matter most and why. 2027 format: this 8-mark question is point-marked — 2 K + 2 App + 2 An + 2 Ev — so you need at least two developed points AND a justified decision."
     }
   ]
 }

@@ -1,0 +1,181 @@
+{
+ "id": "spa-r1-07",
+ "cards": [
+  {
+   "f": "Composición narrativa",
+   "b": "Cuenta una historia con estructura, personajes, tensión y final."
+  },
+  {
+   "f": "Estructura narrativa",
+   "b": "Planteamiento, nudo, clímax, desenlace."
+  },
+  {
+   "f": "In medias res",
+   "b": "Empezar con acción, diálogo o imagen impactante."
+  },
+  {
+   "f": "Mostrar, no decir",
+   "b": "Le temblaban las manos mejor que Estaba nervioso."
+  },
+  {
+   "f": "Raya (—)",
+   "b": "Signo que abre cada intervención en un diálogo en español."
+  },
+  {
+   "f": "Tiempos de la narración",
+   "b": "Indefinido para acciones (abrió); imperfecto para fondo (llovía)."
+  },
+  {
+   "f": "Final a evitar",
+   "b": "«Y entonces me desperté y todo era un sueño»."
+  },
+  {
+   "f": "Conectores narrativos",
+   "b": "De pronto, Mientras tanto, Al cabo de un rato, Poco después."
+  },
+  {
+   "f": "Acentos en pasados",
+   "b": "llegó, corrió, miró, salí."
+  },
+  {
+   "f": "«Continúe la historia»",
+   "b": "Empiece justo donde acaba el enunciado y use sus detalles; no lo repita."
+  },
+  {
+   "f": "Final dado («termine con las palabras…»)",
+   "b": "Planifique el final primero: toda la historia debe conducir a esas palabras."
+  },
+  {
+   "f": "Pluscuamperfecto",
+   "b": "Lo que había pasado antes: «alguien había estado allí»."
+  },
+  {
+   "f": "Cuántos personajes",
+   "b": "Uno o dos principales; tres como máximo."
+  },
+  {
+   "f": "Qué pide el nivel más alto (14–16) en narración",
+   "b": "Trama bien definida y desarrollada, con descripción, caracterización, clímax eficaz y detalles convincentes."
+  },
+  {
+   "f": "Clímax",
+   "b": "El momento decisivo: se narra despacio, con frases cortas y detalles sensoriales."
+  },
+  {
+   "f": "Punto de vista",
+   "b": "Primera o tercera persona, sin cambiar a mitad de la historia."
+  }
+ ],
+ "gaps": [
+  {
+   "s": "En español, el diálogo se marca con la ___ .",
+   "a": [
+    "raya"
+   ]
+  },
+  {
+   "s": "En narración, el pretérito ___ expresa acciones puntuales.",
+   "a": [
+    "indefinido",
+    "perfecto simple"
+   ]
+  },
+  {
+   "s": "El imperfecto describe el ___ de la historia.",
+   "a": [
+    "fondo",
+    "ambiente",
+    "escenario",
+    "contexto"
+   ]
+  },
+  {
+   "s": "Los cinco ___ ayudan a describir.",
+   "a": [
+    "sentidos"
+   ]
+  },
+  {
+   "s": "Nudo es la ___ de la historia.",
+   "a": [
+    "complicación",
+    "complicacion",
+    "problema"
+   ]
+  },
+  {
+   "s": "Empezar con acción se llama in ___ res.",
+   "a": [
+    "medias"
+   ]
+  },
+  {
+   "s": "Hay que evitar el final «todo era un ___ ».",
+   "a": [
+    "sueño",
+    "sueno"
+   ]
+  },
+  {
+   "s": "Lo que había ocurrido antes se cuenta en ___ .",
+   "a": [
+    "pluscuamperfecto"
+   ]
+  },
+  {
+   "s": "El momento de máxima tensión es el ___ .",
+   "a": [
+    "clímax",
+    "climax"
+   ]
+  },
+  {
+   "s": "El final de la historia se llama ___ .",
+   "a": [
+    "desenlace"
+   ]
+  }
+ ],
+ "short": [
+  {
+   "q": "Escriba dos frases de diálogo con raya. [2]",
+   "model": "—¿Has cerrado la puerta? —preguntó Clara. —Claro que sí —respondió él.",
+   "points": [
+    "Raya al inicio de cada intervención (1)",
+    "Verbo de habla correctamente enmarcado (1)"
+   ]
+  },
+  {
+   "q": "Explique por qué «y todo era un sueño» es un mal final. [2]",
+   "model": "Es un final poco original que no resuelve la historia.",
+   "points": [
+    "Poco original (1)",
+    "No resuelve la trama (1)"
+   ]
+  },
+  {
+   "q": "Dé dos ejemplos de «mostrar, no decir». [2]",
+   "model": "Le temblaban las manos. Apretó los puños.",
+   "points": [
+    "Ejemplo 1 (1)",
+    "Ejemplo 2 (1)"
+   ]
+  },
+  {
+   "q": "Escriba un comienzo in medias res de dos frases para «El último tren». [2]",
+   "model": "Las puertas empezaron a cerrarse justo cuando salté al vagón. Solo entonces me di cuenta de que no había nadie más a bordo.",
+   "points": [
+    "Empieza en plena acción (1)",
+    "Crea intriga o tensión (1)"
+   ]
+  },
+  {
+   "q": "Enumere las cuatro partes de la estructura narrativa. [2]",
+   "model": "Planteamiento, nudo, clímax y desenlace.",
+   "points": [
+    "Planteamiento y nudo (1)",
+    "Clímax y desenlace (1)"
+   ]
+  }
+ ]
+}

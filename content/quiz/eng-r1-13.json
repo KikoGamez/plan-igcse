@@ -1,0 +1,50 @@
+{
+  "id": "eng-r1-13",
+  "questions": [
+    {
+      "type": "mcq",
+      "q": "A letter begins “Dear Sir or Madam,”. How should it end?",
+      "options": [
+        "Yours sincerely",
+        "Yours faithfully",
+        "Best wishes",
+        "Thank you for listening"
+      ],
+      "answer": 1,
+      "why": "Name unknown → Yours faithfully; name known (Dear Mr X) → Yours sincerely."
+    },
+    {
+      "type": "mcq",
+      "q": "Which feature belongs in an article but not usually in a formal letter?",
+      "options": [
+        "A headline",
+        "Paragraphs",
+        "A clear position",
+        "Accurate punctuation"
+      ],
+      "answer": 0,
+      "why": "Articles have a headline (and sometimes a subheading)."
+    },
+    {
+      "type": "mcq",
+      "q": "Which form can appear in Section A from June 2027 but not in past papers?",
+      "options": [
+        "Speech",
+        "Article",
+        "Report",
+        "Letter"
+      ],
+      "answer": 2,
+      "why": "From 2027 the forms are speech, letter, article or report."
+    },
+    {
+      "type": "short",
+      "q": "Rewrite in a formal register: “Loads of kids reckon the canteen food is rubbish.”",
+      "model": "Many students consider the quality of the canteen food to be poor.",
+      "points": [
+        "formal vocabulary (many students / poor)",
+        "no slang"
+      ]
+    }
+  ]
+}

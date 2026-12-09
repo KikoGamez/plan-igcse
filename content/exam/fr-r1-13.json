@@ -1,0 +1,125 @@
+{
+  "id": "fr-r1-13",
+  "questions": [
+    {
+      "lvl": 1,
+      "marks": 3,
+      "q": "Compréhension orale (transcription — demandez à quelqu'un de vous la lire deux fois). Pour chaque question, choisissez la bonne réponse (A–D).\n(a) « Docteur, je suis tombé au foot. Maintenant, j'ai très mal à la cheville. » Où a-t-il mal ? A au genou B à la cheville C au dos D à l'épaule [1]\n(b) « Je cherche une écharpe. Pas en coton, je préfère la laine, c'est plus chaud. » Quelle écharpe veut-elle ? A en coton B en soie C en laine D en cuir [1]\n(c) « Dans ma chambre, j'ai un lit, une armoire et un bureau, mais pas de télévision. » Qu'est-ce qu'il n'a pas dans sa chambre ? A un lit B une armoire C un bureau D une télévision [1]",
+      "ms": [
+        "(a) B",
+        "(b) C",
+        "(c) D"
+      ],
+      "model": "(a) B (b) C (c) D",
+      "tip": "The first option you hear is often wrong: listen for pas, mais, préfère."
+    },
+    {
+      "lvl": 1,
+      "marks": 5,
+      "q": "Écriture — formulaire. Vous avez perdu une valise à l'aéroport. Complétez le formulaire en français (un mot ou une expression courte par case).\nCouleur de la valise : ______\nMatière : ______\nTaille : ______\nUn vêtement dans la valise : ______\nUn objet de valeur dans la valise : ______",
+      "ms": [
+        "any colour, e.g. noire / bleu foncé / rouge",
+        "any plausible material with or without en, e.g. (en) plastique / (en) cuir / (en) tissu",
+        "any size word, e.g. grande / petite / moyenne",
+        "any item of clothing, e.g. un pull / une robe / un jean",
+        "any valuable item, e.g. une montre / un collier en or / un ordinateur portable / des bijoux",
+        "1 mark per gap; tolerate spelling if the meaning is clear; refuse repetition or an answer that does not fit the gap (e.g. a place in the 'vêtement' gap)"
+      ],
+      "model": "Couleur : bleu foncé\nMatière : en plastique\nTaille : grande\nVêtement : un pull en laine\nObjet de valeur : une montre en argent",
+      "tip": "One word or a short phrase is enough; it must answer exactly what the box asks."
+    },
+    {
+      "lvl": 2,
+      "marks": 4,
+      "q": "Compréhension orale (transcription). Vous entendez Chloé qui parle de sa nouvelle chambre. Choisissez la bonne réponse (A, B ou C).\n« Avant, je partageais une chambre avec ma sœur, mais depuis septembre, j'ai ma propre chambre au grenier. Elle est petite et le plafond est bas, mais j'adore la vue. Mon père a fabriqué une grande étagère en bois pour mes livres. Les murs étaient gris ; maintenant ils sont jaune clair. Le seul problème, c'est qu'en hiver, il n'y a pas de chauffage, alors je mets deux pulls ! »\n(a) La chambre de Chloé est… A à la cave B au grenier C au rez-de-chaussée [1]\n(b) Qu'est-ce que son père a fait ? A une étagère B une armoire C un lit [1]\n(c) Les murs sont maintenant… A gris B blancs C jaune clair [1]\n(d) En hiver, Chloé… A a trop chaud B porte deux pulls C allume le chauffage [1]",
+      "ms": [
+        "(a) B",
+        "(b) A",
+        "(c) C",
+        "(d) B"
+      ],
+      "model": "(a) B (b) A (c) C (d) B",
+      "tip": "'Étaient gris… maintenant' — the imperfect describes the old situation, the present gives the answer."
+    },
+    {
+      "lvl": 2,
+      "marks": 4,
+      "q": "Jeu de rôle — chez le médecin. Vous êtes en vacances en France et vous êtes malade. Le professeur joue le rôle du médecin. Répondez à chaque question (une ou deux phrases).\n1. Qu'est-ce qui ne va pas ?\n2. Depuis quand êtes-vous malade ?\n3. Qu'est-ce que vous avez fait hier ?\n4. Vous avez une allergie à un médicament ?",
+      "ms": [
+        "1. symptom with avoir mal à + correct article, or être malade / enrhumé(e), avoir de la fièvre",
+        "2. time with depuis + present, e.g. depuis deux jours / depuis hier",
+        "3. a past activity in the passé composé, e.g. j'ai nagé / je suis tombé(e)",
+        "4. yes/no with detail, e.g. Non, je n'ai pas d'allergie / Oui, je suis allergique à la pénicilline",
+        "1 mark per answer here if the message is clear and the language appropriate (in the real role play each answer is marked 2/1/0)"
+      ],
+      "model": "1. J'ai mal à la gorge et j'ai de la fièvre.\n2. Je suis malade depuis deux jours.\n3. Hier, j'ai nagé dans la mer et j'ai eu très froid.\n4. Non, je n'ai pas d'allergie.",
+      "tip": "Answer the exact question in the tense it uses: depuis → present, hier → passé composé."
+    },
+    {
+      "lvl": 3,
+      "marks": 12,
+      "q": "Écriture (Question 2). Ma chambre. Écrivez 80–90 mots en français.\n• Où se trouve votre chambre dans la maison ?\n• Décrivez les meubles et les couleurs de votre chambre.\n• Qu'est-ce que vous faites dans votre chambre ?\n• Qu'est-ce que vous avez changé récemment dans votre chambre ?\n• Comment serait votre chambre idéale ?",
+      "ms": [
+        "location with a floor/room word (au premier étage, à côté de la salle de bains…)",
+        "furniture vocabulary with correctly agreeing colours",
+        "activities in the present",
+        "a recent change in the passé composé",
+        "ideal room in the conditional (serait, il y aurait, j'aimerais)",
+        "simple connectors (et, mais, parce que, alors)"
+      ],
+      "levels": [
+        {
+          "m": "10–12",
+          "d": "Completes all tasks in the required detail; consistently relevant information and opinions; meaning clear despite some inaccuracies; straightforward vocabulary and structures linked by a range of simple connectors."
+        },
+        {
+          "m": "7–9",
+          "d": "Completes most tasks; mostly relevant; meaning mostly clear; limited vocabulary with some repetition; some linking."
+        },
+        {
+          "m": "4–6",
+          "d": "Completes some tasks with some detail; meaning sometimes clear; basic, repetitive vocabulary; limited connectors."
+        },
+        {
+          "m": "1–3",
+          "d": "Little required detail; meaning rarely clear; isolated words and phrases."
+        }
+      ],
+      "model": "Ma chambre est au premier étage, à côté de la salle de bains. Il y a un lit, une armoire blanche et un bureau en bois. Les murs sont vert clair et j'ai un tapis gris. Dans ma chambre, je fais mes devoirs et j'écoute de la musique. Le mois dernier, j'ai mis une grande étagère au-dessus du lit pour mes livres. Ma chambre idéale serait plus grande, avec un balcon et un canapé, parce que j'aimerais inviter mes amis.",
+      "tip": "Five bullets in about 85 words: one or two sentences per bullet, in the tense the bullet asks for."
+    },
+    {
+      "lvl": 3,
+      "marks": 8,
+      "q": "Conversation (Topic conversation 1 — Thème : les vêtements). Préparez des réponses développées (30–45 secondes chacune) aux cinq questions, puis enregistrez-vous sans notes.\n1. Qu'est-ce que tu portes le week-end ?\n2. Quelle est ta couleur préférée pour les vêtements ?\n3. Parle-moi de la dernière fois que tu as acheté des vêtements. [PAUSE] C'était comment ?\n4. Est-ce que la mode est importante pour les jeunes ? [PAUSE] Pourquoi ?\n5. Qu'est-ce que tu vas porter pour la prochaine fête ?",
+      "ms": [
+        "Q1–2: clothes and colours in the present, colours agreeing (un jean bleu, des baskets blanches)",
+        "Q3: passé composé + imparfait (je suis allé(e), j'ai acheté, c'était, il y avait) with an opinion",
+        "Q4: justified opinion (à mon avis… parce que…; cependant…)",
+        "Q5: future (je vais mettre / je porterai) with detail (colour, material)",
+        "development in every answer: reasons, examples, extra detail",
+        "range of syllabus structures; accuracy of agreements; pronunciation"
+      ],
+      "levels": [
+        {
+          "m": "7–8",
+          "d": "Answers all five confidently and relevantly; frequently develops and justifies; wide range of structures and vocabulary (colours, clothes, materials, three time frames) with occasional errors; good pronunciation."
+        },
+        {
+          "m": "5–6",
+          "d": "Answers well; sometimes develops opinions and gives reasons; a range of vocabulary with some errors; past and future attempted."
+        },
+        {
+          "m": "3–4",
+          "d": "Answers most questions simply; simple opinions; frequent errors; mainly present tense."
+        },
+        {
+          "m": "1–2",
+          "d": "Short or incomplete answers; very limited range; errors impede meaning."
+        }
+      ],
+      "model": "1. Le week-end, je porte quelque chose de décontracté : un jean bleu, un sweat gris et mes baskets blanches. S'il fait froid, je mets un blouson.\n2. Ma couleur préférée, c'est le vert foncé, parce que ça me va bien et c'est facile à porter.\n3. Samedi dernier, je suis allée au centre commercial avec ma mère. J'ai essayé une veste en cuir, mais elle était trop large, alors j'ai acheté un pull noir en laine. C'était un peu fatigant, mais il y avait des soldes, donc ce n'était pas cher.\n4. À mon avis, la mode est importante pour beaucoup de jeunes, parce qu'ils veulent ressembler à leurs amis. Cependant, je pense que le confort est plus important, et les vêtements à la mode coûtent souvent trop cher.\n5. Pour l'anniversaire de ma cousine, je vais porter une robe bleu clair et des sandales, et je mettrai le collier en argent de ma grand-mère.",
+      "tip": "Questions 1–2 can be short; Questions 3–5 are where marks are won: past + opinion, reason, future."
+    }
+  ]
+}

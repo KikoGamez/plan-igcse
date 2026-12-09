@@ -20,22 +20,22 @@
         "penetration pricing",
         "competitive pricing",
         "price skimming",
-        "promotional pricing"
+        "dynamic pricing"
       ],
       "answer": 2,
-      "why": "Skimming = high launch price; penetration = low price to enter a market."
+      "why": "Skimming = high launch price; penetration = low price to enter a market; dynamic = price changes with demand."
     },
     {
       "type": "mcq",
-      "q": "Demand for a product is price-inelastic. If the price rises by 10%, quantity demanded will:",
+      "q": "Sales of a product have stopped rising and competitors are cutting prices. Which stage of the product life cycle is it in?",
       "options": [
-        "fall by more than 10%",
-        "fall by less than 10%",
-        "not change at all",
-        "rise"
+        "Introduction",
+        "Growth",
+        "Maturity",
+        "Decline"
       ],
-      "answer": 1,
-      "why": "Inelastic: % change in quantity demanded is smaller than the % change in price, so revenue rises."
+      "answer": 2,
+      "why": "In maturity sales are at their highest but stop growing; this is the time to plan an extension strategy. The syllabus has four stages only."
     },
     {
       "type": "short",

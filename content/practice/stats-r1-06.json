@@ -60,6 +60,22 @@
   {
    "f": "Interpreting rs in context",
    "b": "Say strength and direction with context, e.g. 'strong positive: students good at maths tend to be good at science'."
+  },
+  {
+   "f": "PMCC",
+   "b": "Pearson's product moment correlation coefficient: measures linear correlation, −1 to +1. Interpret only — never calculated in 1ST0."
+  },
+  {
+   "f": "Spearman's vs PMCC",
+   "b": "Spearman's uses ranks (consistent increase/decrease); PMCC uses values (closeness to a straight line). Curved but always increasing: rs = 1, PMCC < 1."
+  },
+  {
+   "f": "Spurious correlation",
+   "b": "Correlation with no causal link, usually because both variables depend on a third (e.g. car ownership and births both depend on city size)."
+  },
+  {
+   "f": "Which variable goes on the x-axis?",
+   "b": "The explanatory (independent) variable; the response (dependent) variable goes on the y-axis."
   }
  ],
  "gaps": [
@@ -115,6 +131,12 @@
     "opposite",
     "reverse",
     "inverted"
+   ]
+  },
+  {
+   "s": "The PMCC measures the strength of ___ correlation.",
+   "a": [
+    "linear"
    ]
   }
  ],

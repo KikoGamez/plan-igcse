@@ -1,6 +1,6 @@
 # Circuits and safety
 
-> **In the exam:** In Co-ordinated Sciences 0654 (Extended) Physics questions appear alongside Biology and Chemistry. Paper 2 (Multiple Choice, 45 min, 40 questions across all three sciences): typically 1–3 items here (series/parallel rules, combined resistance, fuses, earthing). Paper 4 (Theory, 2 h, 120 marks): a common Physics question of 5–9 marks (combined resistance, branch currents, P = IV and E = IVt, cost in kW h, choosing a fuse, explaining earthing). Paper 6 (Alternative to Practical, 1 h 30 min, 60 marks): "electric circuits, including the connection and reconnection of these circuits, and the measurement of current and potential difference" is a named practical context.
+> **In the exam:** In Co-ordinated Sciences 0973 (Extended) Physics questions appear alongside Biology and Chemistry. Paper 2 (Multiple Choice, 45 min, 40 questions across all three sciences): typically 1–3 items here (series/parallel rules, combined resistance, fuses, earthing). Paper 4 (Theory, 2 h, 120 marks): a common Physics question of 5–9 marks (combined resistance, branch currents, P = IV and E = IVt, cost in kW h, choosing a fuse, explaining earthing). Paper 6 (Alternative to Practical, 1 h 30 min, 60 marks): "electric circuits, including the connection and reconnection of these circuits, and the measurement of current and potential difference" is a named practical context.
 
 ## What you need to know
 
@@ -16,7 +16,7 @@ Syllabus sections P4.2.5, P4.3 and P4.4 (Core, then *Supplement* for Extended).
 - Explain the use and operation of trip switches and fuses and choose appropriate fuse ratings and trip switch settings (RCDs not required).
 - Explain why the outer casing of an electrical appliance must be either non-conducting (double-insulated) or earthed.
 
-**Not in 0654** (they are in Physics 0625): potential dividers, thermistors, LDRs, relays, diodes other than LEDs, and P = I²R in circuit work (P = I²R appears only with transformers and power cables). Skip them.
+**Not in 0973** (they are in Physics 0625): potential dividers, thermistors, LDRs, relays, diodes other than LEDs, and P = I²R in circuit work (P = I²R appears only with transformers and power cables). Skip them.
 
 ## Notes
 
@@ -47,6 +47,14 @@ Syllabus sections P4.2.5, P4.3 and P4.4 (Core, then *Supplement* for Extended).
 - Combined resistance is **less than the smallest** resistor. Adding another branch decreases the total resistance and increases the supply current.
 - **Advantages of lamps in parallel (house lighting):** each lamp gets the full supply p.d. (full brightness); each can be switched on and off independently; if one fails, the others stay on.
 
+<svg viewBox="0 0 600 260" role="img" aria-label="Left: two lamps in series with a cell. Right: two lamps in parallel with a cell; the supply current splits into I1 and I2" style="max-width:100%;height:auto">
+<g fill="none" stroke="currentColor" stroke-width="1.8"><path d="M145 50 H40 V180 H98 M122 180 H178 M202 180 H260 V50 H155"/><path d="M445 50 H340 V180 H438 M462 180 H560 V50 H455 M340 120 H438 M462 120 H560"/><circle cx="110" cy="180" r="12"/><circle cx="190" cy="180" r="12"/><circle cx="450" cy="120" r="12"/><circle cx="450" cy="180" r="12"/><path d="M101.5 171.5 L118.5 188.5 M101.5 188.5 L118.5 171.5 M181.5 171.5 L198.5 188.5 M181.5 188.5 L198.5 171.5 M441.5 111.5 L458.5 128.5 M441.5 128.5 L458.5 111.5 M441.5 171.5 L458.5 188.5 M441.5 188.5 L458.5 171.5"/><path d="M145 36 V64 M445 36 V64"/><path d="M155 43 V57 M455 43 V57" stroke-width="4"/></g>
+<circle cx="340" cy="120" r="3.5" fill="currentColor"/><circle cx="560" cy="120" r="3.5" fill="currentColor"/>
+<g fill="currentColor" font-family="sans-serif" font-size="13" text-anchor="middle"><text x="150" y="22" font-size="14">series</text><text x="450" y="22" font-size="14">parallel</text><text x="110" y="208">V₁</text><text x="190" y="208">V₂</text><text x="332" y="90" text-anchor="end">I</text><text x="395" y="112">I₁</text><text x="395" y="172">I₂</text><text x="150" y="232">same current everywhere</text><text x="150" y="250">V = V₁ + V₂ ;  R = R₁ + R₂</text><text x="450" y="232" fill="#2a7ab0">I = I₁ + I₂</text><text x="450" y="250">same p.d. across each branch</text></g>
+</svg>
+
+*Series: one path, current the same everywhere, p.d. shared. Parallel: each branch gets the full p.d.; the supply current is the sum of the branch currents.*
+
 ### Solving a combined circuit (Supplement method)
 
 1. Combine each parallel pair into one resistance.
@@ -70,6 +78,14 @@ Syllabus sections P4.2.5, P4.3 and P4.4 (Core, then *Supplement* for Extended).
 | Ammeter / voltmeter | measures current (in series) / p.d. (in parallel) |
 | Fuse | thin wire that melts if the current exceeds its rating |
 | LED *(S)* | lets current flow in one direction only and emits light when it does |
+
+<svg viewBox="0 0 600 250" role="img" aria-label="Circuit symbols: cell, battery, d.c. and a.c. power supplies, switch, fixed and variable resistors, heater, lamp, fuse, ammeter, voltmeter, motor, generator and LED" style="max-width:100%;height:auto">
+<defs><marker id="p9a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="currentColor"/></marker></defs>
+<g fill="none" stroke="currentColor" stroke-width="1.8"><path d="M15 40 H56 M64 40 H105"/><path d="M56 26 V54"/><path d="M64 33 V47" stroke-width="4"/><path d="M135 40 H166 M194 40 H225"/><path d="M166 26 V54 M188 26 V54"/><path d="M172 33 V47 M194 33 V47" stroke-width="4"/><path d="M174 40 H186" stroke-dasharray="2 2"/><path d="M255 40 H284 M316 40 H345"/><circle cx="288" cy="40" r="4"/><circle cx="312" cy="40" r="4"/><path d="M375 40 H404 M436 40 H465"/><circle cx="408" cy="40" r="4"/><circle cx="432" cy="40" r="4"/><path d="M414 40 q3 -6 6 0 t6 0"/><path d="M495 40 H525 M555 40 H585"/><circle cx="525" cy="40" r="2.5" fill="currentColor"/><circle cx="555" cy="40" r="2.5" fill="currentColor"/><path d="M525 40 L553 26"/><path d="M15 122 H40 M80 122 H105"/><rect x="40" y="115" width="40" height="14"/><path d="M135 122 H160 M200 122 H225"/><rect x="160" y="115" width="40" height="14"/><path d="M160 137 L198 109" marker-end="url(#p9a)"/><path d="M255 122 H272 M328 122 H345"/><rect x="272" y="115" width="56" height="14"/><path d="M286 115 V129 M300 115 V129 M314 115 V129"/><path d="M375 122 H408 M432 122 H465"/><circle cx="420" cy="122" r="12"/><path d="M411.5 113.5 L428.5 130.5 M411.5 130.5 L428.5 113.5"/><path d="M495 122 H585"/><rect x="522" y="116" width="36" height="12"/><path d="M15 204 H47 M73 204 H105"/><circle cx="60" cy="204" r="13"/><text x="60" y="209" stroke="none" fill="currentColor" text-anchor="middle" font-size="14" font-weight="bold" font-family="sans-serif">A</text><path d="M135 204 H167 M193 204 H225"/><circle cx="180" cy="204" r="13"/><text x="180" y="209" stroke="none" fill="currentColor" text-anchor="middle" font-size="14" font-weight="bold" font-family="sans-serif">V</text><path d="M255 204 H287 M313 204 H345"/><circle cx="300" cy="204" r="13"/><text x="300" y="209" stroke="none" fill="currentColor" text-anchor="middle" font-size="14" font-weight="bold" font-family="sans-serif">M</text><path d="M375 204 H407 M433 204 H465"/><circle cx="420" cy="204" r="13"/><text x="420" y="209" stroke="none" fill="currentColor" text-anchor="middle" font-size="14" font-weight="bold" font-family="sans-serif">G</text><path d="M495 204 H530 M548 204 H585"/><polygon points="530,194 530,214 548,204"/><path d="M548 194 V214"/><path d="M536 191 L546 180" marker-end="url(#p9a)"/><path d="M544 191 L554 180" marker-end="url(#p9a)"/></g>
+<g fill="currentColor" font-family="sans-serif" font-size="12" text-anchor="middle"><text x="60" y="78">cell</text><text x="180" y="78">battery</text><text x="300" y="78">power supply (d.c.)</text><text x="420" y="78">a.c. power supply</text><text x="540" y="78">switch (open)</text><text x="60" y="160">fixed resistor</text><text x="180" y="160">variable resistor</text><text x="300" y="160">heater</text><text x="420" y="160">lamp</text><text x="540" y="160">fuse</text><text x="60" y="242">ammeter</text><text x="180" y="242">voltmeter</text><text x="300" y="242">motor</text><text x="420" y="242">generator (S)</text><text x="540" y="242">LED (S)</text><text x="288" y="30">+</text><text x="312" y="30">−</text></g>
+</svg>
+
+*Circuit symbols you must draw and recognise (the long thin plate of a cell is +). Generator and LED are Supplement.*
 
 ### Electrical safety
 

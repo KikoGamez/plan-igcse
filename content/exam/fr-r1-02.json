@@ -29,16 +29,16 @@
     {
       "lvl": 2,
       "marks": 5,
-      "q": "Lisez le texte et répondez aux questions en français.\n« Chez nous, le dimanche, tout le monde est occupé. Mon père fait la cuisine pendant que ma mère et ma sœur vont à la piscine. Mes grands-parents viennent déjeuner chez nous à une heure. L'après-midi, je dois faire mes devoirs, mais mon frère, lui, sort avec ses copains. Le soir, on lit ou on regarde un film ensemble. »\n(a) Que fait le père le dimanche ? [1]\n(b) Qui va à la piscine ? [1]\n(c) Que font les grands-parents ? [1]\n(d) Que doit faire l'auteur l'après-midi ? [1]\n(e) Que fait la famille le soir ? (un détail) [1]",
+      "q": "Compréhension orale (transcription — demandez à quelqu'un de vous la lire deux fois). Vous entendez Chloé.\n« Chez nous, le dimanche, tout le monde est occupé. Mon père fait la cuisine pendant que ma mère et ma sœur vont à la piscine. Mes grands-parents viennent déjeuner chez nous à une heure. L'après-midi, je dois faire mes devoirs, mais mon frère, lui, sort avec ses copains. Le soir, on lit ou on regarde un film ensemble. »\nPour chaque question, cochez la bonne case.\n(a) Le dimanche, le père… A va à la piscine B fait la cuisine C sort avec ses copains D fait ses devoirs [1]\n(b) Qui va à la piscine ? A la mère et la sœur B le frère C les grands-parents D Chloé [1]\n(c) À une heure, les grands-parents… A vont au restaurant B téléphonent C viennent déjeuner D regardent un film [1]\n(d) L'après-midi, Chloé… A sort avec ses copains B doit travailler pour l'école C va au cinéma D dort [1]\n(e) Le soir, la famille… A lit ou regarde un film B sort au restaurant C fait du sport D joue aux cartes [1]",
       "ms": [
-        "(a) il fait la cuisine / il cuisine",
-        "(b) la mère et la sœur (both needed)",
-        "(c) ils viennent déjeuner (chez la famille) (à une heure)",
-        "(d) ses devoirs",
-        "(e) ils lisent / ils regardent un film (ensemble)"
+        "(a) B",
+        "(b) A",
+        "(c) C",
+        "(d) B (je dois faire mes devoirs = travailler pour l'école)",
+        "(e) A"
       ],
-      "model": "(a) Il fait la cuisine.\n(b) Sa mère et sa sœur.\n(c) Ils viennent déjeuner chez eux à une heure.\n(d) Il/Elle doit faire ses devoirs.\n(e) Ils regardent un film ensemble.",
-      "tip": "Spot the irregular verbs (font, vont, viennent, sort) to work out who does what."
+      "model": "(a) B (b) A (c) C (d) B (e) A",
+      "tip": "Irregular verbs tell you who does what: il fait, elles vont, ils viennent, il sort. Option D in (d) paraphrases « faire mes devoirs » — expect paraphrase in the real paper."
     },
     {
       "lvl": 2,
@@ -73,7 +73,7 @@
     {
       "lvl": 3,
       "marks": 8,
-      "q": "Écriture. Vous écrivez un message à votre ami(e) français(e) sur votre week-end typique. Écrivez 70–90 mots en français, au présent.\nMentionnez :\n• à quelle heure vous vous levez et ce que vous faites le matin\n• une activité que vous faites depuis longtemps (utilisez « depuis »)\n• ce que vous ne faites jamais le week-end et pourquoi\n• ce que vous voulez ou devez faire ce week-end",
+      "q": "Écriture. Vous écrivez un message à votre ami(e) français(e) sur votre week-end typique. Écrivez 80–90 mots en français, au présent.\nMentionnez :\n• à quelle heure vous vous levez et ce que vous faites le matin\n• une activité que vous faites depuis longtemps (utilisez « depuis »)\n• ce que vous ne faites jamais le week-end et pourquoi\n• ce que vous voulez ou devez faire ce week-end",
       "ms": [
         "communicates getting-up time and a morning activity (reflexive verb, e.g. je me lève)",
         "activity with depuis + present, e.g. je joue du piano depuis cinq ans",

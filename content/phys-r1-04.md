@@ -1,6 +1,6 @@
 # Energy, work and power
 
-> **In the exam:** In Co-ordinated Sciences 0654 (Extended) Physics questions appear alongside Biology and Chemistry. Paper 2 (Multiple Choice, 45 min, 40 questions across all three sciences): typically 1–3 items here (energy stores, work, power, efficiency, energy resources). Paper 4 (Theory, 2 h, 120 marks): a very common Physics part using Ek = ½mv² and ΔEp = mgΔh together (falling objects, ramps), plus work, power and efficiency; energy resources appear as describe/compare questions (3–5 marks). Paper 6 (Alternative to Practical, 1 h 30 min, 60 marks): power or efficiency from measured data (stair climbing, bouncing ball, motor lifting a load).
+> **In the exam:** In Co-ordinated Sciences 0973 (Extended) Physics questions appear alongside Biology and Chemistry. Paper 2 (Multiple Choice, 45 min, 40 questions across all three sciences): typically 1–3 items here (energy stores, work, power, efficiency, energy resources). Paper 4 (Theory, 2 h, 120 marks): a very common Physics part using Ek = ½mv² and ΔEp = mgΔh together (falling objects, ramps), plus work, power and efficiency; energy resources appear as describe/compare questions (3–5 marks). Paper 6 (Alternative to Practical, 1 h 30 min, 60 marks): power or efficiency from measured data (stair climbing, bouncing ball, motor lifting a load).
 
 ## What you need to know
 
@@ -8,7 +8,7 @@ Syllabus section P1.6 (Core, then *Supplement* for Extended).
 
 - Energy may be stored as kinetic, gravitational potential, chemical, elastic (strain), nuclear, electrostatic and internal (thermal).
 - Describe how energy is transferred between stores by forces (mechanical work done), electrical currents (electrical work done), heating, and by electromagnetic, sound and other waves.
-- Know the principle of conservation of energy and apply it to simple examples, including interpreting simple flow diagrams (**Sankey diagrams are not required** in 0654).
+- Know the principle of conservation of energy and apply it to simple examples, including interpreting simple flow diagrams (**Sankey diagrams are not required** in 0973).
 - *Supplement:* recall and use Ek = ½mv² and ΔEp = mgΔh.
 - Mechanical or electrical work done is equal to the energy transferred; W = Fd = ΔE.
 - Describe how useful energy may be obtained, or electrical power generated, from: fossil fuels; biofuels; water (waves, tides, hydroelectric dams); geothermal resources; nuclear fission; light from the Sun (solar cells); infrared and other EM waves from the Sun to heat water (solar thermal collectors); wind (wind turbines) — including references to a boiler, turbine and generator where used.
@@ -43,7 +43,7 @@ Describe events as **store → transfer → store**. Examples:
 
 **Conservation of energy:** energy cannot be created or destroyed, only transferred between stores. Total energy is constant; "wasted" energy usually ends up as internal (thermal) energy of the surroundings.
 
-**Simple flow diagrams:** boxes for stores joined by arrows labelled with the transfer; total energy in = useful energy out + wasted energy out. (Sankey diagrams drawn to scale are not required in 0654.)
+**Simple flow diagrams:** boxes for stores joined by arrows labelled with the transfer; total energy in = useful energy out + wasted energy out. (Sankey diagrams drawn to scale are not required in 0973.)
 
 ### Using Ek and Ep together (Supplement)
 
@@ -63,6 +63,16 @@ If air resistance/friction is negligible, loss in Ep = gain in Ek, so mgΔh = ½
 ### Energy resources
 
 Most power stations: energy source heats water in a **boiler** → steam → turns a **turbine** → turns a **generator** → electricity.
+
+<svg viewBox="0 0 600 170" role="img" aria-label="Flow diagram of a thermal power station: fuel, boiler, turbine, generator, with wasted heat and electricity output" style="max-width:100%;height:auto">
+<defs><marker id="p4a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="currentColor"/></marker></defs>
+<g fill="none" stroke="currentColor" stroke-width="1.5"><rect x="10" y="30" width="120" height="60" rx="5"/><rect x="160" y="30" width="120" height="60" rx="5"/><rect x="310" y="30" width="120" height="60" rx="5"/><rect x="460" y="30" width="120" height="60" rx="5"/></g>
+<g stroke="currentColor" stroke-width="2" marker-end="url(#p4a)"><line x1="130" y1="60" x2="158" y2="60"/><line x1="280" y1="60" x2="308" y2="60"/><line x1="430" y1="60" x2="458" y2="60"/><line x1="220" y1="90" x2="220" y2="138"/></g>
+<line x1="520" y1="90" x2="520" y2="138" stroke="#2a7ab0" stroke-width="2" marker-end="url(#p4a)"/>
+<g fill="currentColor" font-family="sans-serif" font-size="13" text-anchor="middle"><text x="70" y="55">fuel burned</text><text x="70" y="75">chemical store</text><text x="220" y="55">boiler</text><text x="220" y="75">water → steam</text><text x="370" y="55">turbine</text><text x="370" y="75">kinetic store</text><text x="520" y="55">generator</text><text x="520" y="75">electrical work</text><text x="220" y="158">wasted heat to surroundings</text><text x="520" y="158">electricity to the grid</text></g>
+</svg>
+
+*Simple energy flow diagram of a thermal power station (fossil fuel, biofuel, nuclear, geothermal). Wind, hydroelectric, tidal and wave power skip the boiler; solar cells need no turbine or generator.*
 
 | Resource | How it works | Renewable? | Main advantages | Main disadvantages |
 |---|---|---|---|---|

@@ -5,8 +5,8 @@
 ## Before you start
 
 - Your completed Paper 4 (unmarked), with your notes on guessed parts and timings.
-- The **mark scheme** for exactly the same component and series (e.g. 0654/42 May/June 2025 — the variant number must match).
-- The **examiner report** (Principal Examiner Report for Teachers) for that series: one document covers all components and variants of 0654; find the section for Paper 4 (it usually has comments on each question, so it covers all three sciences).
+- The **mark scheme** for exactly the same component and series (e.g. 0973/42 May/June 2025 — the variant number must match).
+- The **examiner report** (Principal Examiner Report for Teachers) for that series: one document covers all components and variants of 0973; find the section for Paper 4 (it usually has comments on each question, so it covers all three sciences).
 - A different-coloured pen (green or red), highlighter, calculator, error log.
 - The time is tight for 120 marks: mark quickly where you are clearly right or clearly wrong, and spend your time on the borderline answers.
 
@@ -69,7 +69,7 @@ Finish by writing: your score for each science (e.g. Biology 29/40), your three 
 
 ## Quick-fire revision
 
-Biology model wording that scores (0654 syllabus):
+Biology model wording that scores (0973 syllabus):
 - Osmosis: "net movement of water molecules from a region of higher water potential to a region of lower water potential through a partially permeable membrane".
 - Enzymes and heat: "active site changes shape; substrate no longer fits / not complementary; enzyme denatured".
 - Gas exchange surfaces: "large surface area; thin surface; good blood supply; good ventilation with air".
@@ -77,4 +77,6 @@ Biology model wording that scores (0654 syllabus):
 - Transpiration: "water evaporates from the surfaces of mesophyll cells into air spaces; water vapour diffuses out through stomata".
 - Natural selection: "variation; many offspring; struggle for survival / competition; better adapted more likely to reproduce; pass on alleles".
 - Temperature control: "vasodilation / vasoconstriction of arterioles supplying skin surface capillaries".
-- Food chains: "energy lost at each trophic level (heat from respiration, uneaten parts, egestion), so fewer than five trophic levels".
+- Heart: "atria contract, then ventricles contract; valves prevent backflow".
+
+When you total your Biology mark, leave out any parts on drugs (B14), food chains and ecosystems (B18) or human influences (B19): they are not in your mock, so record them as "off-list" rather than as errors.

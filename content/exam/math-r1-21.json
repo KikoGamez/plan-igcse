@@ -1,0 +1,79 @@
+{
+  "id": "math-r1-21",
+  "questions": [
+    {
+      "lvl": 1,
+      "marks": 2,
+      "q": "Do not use a calculator in this question.\nFind the exact value of tan 60° × sin 60°.",
+      "ms": [
+        "M1: √3 × √3/2",
+        "A1: 3/2"
+      ],
+      "model": "tan 60° = √3 and sin 60° = √3/2.\n√3 × √3/2 = 3/2.",
+      "tip": "√3 × √3 = 3."
+    },
+    {
+      "lvl": 1,
+      "marks": 2,
+      "q": "(a) Write down the value of x between 0° and 360° for which cos x = −1. [1]\n(b) Write down the period of the graph of y = sin x. [1]",
+      "ms": [
+        "(a) B1: 180°",
+        "(b) B1: 360°"
+      ],
+      "model": "(a) The minimum of y = cos x is at (180°, −1).\n(b) y = sin x repeats every 360°.",
+      "tip": "Picture the graph and read the key points."
+    },
+    {
+      "lvl": 2,
+      "marks": 3,
+      "q": "Solve the equation 4 sin x + 3 = 1 for 0° ≤ x ≤ 360°.",
+      "ms": [
+        "M1: sin x = −1/2",
+        "A1: 210°",
+        "A1: 330°"
+      ],
+      "model": "4 sin x = −2, so sin x = −1/2.\nsin⁻¹(−1/2) = −30°, which is outside the range.\n180° − (−30°) = 210° and −30° + 360° = 330°.",
+      "tip": "Negative sine: the answers are in the third and fourth quarters (between 180° and 360°)."
+    },
+    {
+      "lvl": 2,
+      "marks": 4,
+      "q": "Do not use a calculator in this question.\nIn triangle PQR, angle Q = 90°, angle P = 45° and PQ = 6 cm.\n(a) Find the exact length of PR. [2]\n(b) S is on QR such that angle QPS = 30°. Find the exact length of QS. [2]",
+      "ms": [
+        "(a) M1: cos 45° = 6/PR or PR = 6 ÷ (√2/2)",
+        "(a) A1: 6√2 cm",
+        "(b) M1: QS = 6 tan 30°",
+        "(b) A1: 2√3 cm (accept 6/√3)"
+      ],
+      "model": "(a) PR = 6 ÷ cos 45° = 6 ÷ (√2/2) = 12/√2 = 6√2 cm.\n(b) QS = 6 tan 30° = 6 × 1/√3 = 6/√3 = 2√3 cm.",
+      "tip": "Rationalise: 12/√2 = 12√2/2 = 6√2."
+    },
+    {
+      "lvl": 3,
+      "marks": 5,
+      "q": "(a) Sketch the graph of y = cos x for 0° ≤ x ≤ 360°. [2]\n(b) Solve 3 cos x = 1 for 0° ≤ x ≤ 360°. [3]",
+      "ms": [
+        "(a) B2: correct shape through (0, 1), (90°, 0), (180°, −1), (270°, 0), (360°, 1) (B1 for correct shape with one key point wrong)",
+        "(b) M1: cos x = 1/3",
+        "(b) A1: 70.5°",
+        "(b) A1: 289.5°"
+      ],
+      "model": "(a) A wave starting at its maximum (0°, 1), crossing at 90°, minimum (180°, −1), crossing at 270°, back to (360°, 1).\n(b) cos x = 1/3, x = cos⁻¹(1/3) = 70.53° ≈ 70.5°.\nSecond solution 360° − 70.53° = 289.5°.",
+      "tip": "Check on the sketch: the line y = 1/3 meets the curve once before 90° and once after 270°."
+    },
+    {
+      "lvl": 3,
+      "marks": 5,
+      "q": "(a) Solve 2 tan x = 7 for 0° ≤ x ≤ 360°. [3]\n(b) The equation sin x = k has exactly one solution for 0° ≤ x ≤ 360°, where k is a constant. Find the two possible values of k. [2]",
+      "ms": [
+        "(a) M1: tan x = 3.5",
+        "(a) A1: 74.1°",
+        "(a) A1: 254.1°",
+        "(b) B1: k = 1",
+        "(b) B1: k = −1"
+      ],
+      "model": "(a) tan x = 3.5, x = tan⁻¹ 3.5 = 74.05° ≈ 74.1°; add 180°: 254.1°.\n(b) A horizontal line meets y = sin x only once in this range when it touches the maximum (90°, 1) or the minimum (270°, −1), so k = 1 or k = −1.",
+      "tip": "For (b) imagine sliding a horizontal line up and down the graph."
+    }
+  ]
+}

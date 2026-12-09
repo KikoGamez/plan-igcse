@@ -1,0 +1,109 @@
+{
+  "id": "eng-r1-14",
+  "questions": [
+    {
+      "lvl": 1,
+      "marks": 2,
+      "q": "Section B is marked out of 40. State the two marks and the assessment objectives each one covers. [2]",
+      "ms": [
+        "Content and structure /16 – W1, W2 (1)",
+        "Style and accuracy /24 – W3, W4, W5 (1)"
+      ],
+      "model": "Content and structure, out of 16 (W1, W2); style and accuracy, out of 24 (W3, W4, W5).",
+      "tip": "24 > 16: style and accuracy carry more marks."
+    },
+    {
+      "lvl": 1,
+      "marks": 2,
+      "q": "Classify each title as descriptive or narrative. (a) “Write a story that begins: ‘The phone rang at 3 a.m.’” (b) “Describe a forest after a storm.” [2]",
+      "ms": [
+        "(a) narrative (1)",
+        "(b) descriptive (1)"
+      ],
+      "model": "(a) Narrative. (b) Descriptive.",
+      "tip": "‘Describe…’ = descriptive; ‘Write a story…’ = narrative."
+    },
+    {
+      "lvl": 2,
+      "marks": 4,
+      "q": "Descriptive title: “Describe a busy kitchen in a restaurant during the evening rush.”\n\nA student writes: “Chef Marco was angry because the fish was late, so he shouted at Leo, who decided to quit and open his own restaurant.”\n\nExplain why this is a problem and rewrite it so that it suits the task. [4]",
+      "ms": [
+        "It is narrative (plot, decision) under a descriptive title (1)",
+        "This limits content and structure to about level 3–4 (1)",
+        "Rewrite stays descriptive: sensory detail of the scene (1)",
+        "Rewrite uses precise vocabulary/imagery (1)"
+      ],
+      "model": "It tells a story – a conflict and a decision – instead of describing the scene, so the content mark would be capped. Rewrite: “Pans hiss and spit on six burners at once. Chef Marco moves between them like a conductor, a tea towel over one shoulder, barking orders that nobody questions. Steam beads on the steel shelves; the air tastes of garlic and scorched butter.”",
+      "tip": "Movement is fine; plot is not."
+    },
+    {
+      "lvl": 2,
+      "marks": 4,
+      "q": "A student self-marks a narrative: clear plot with a twist, one main character, an ending that echoes the opening, vivid vocabulary, but about five errors in each paragraph (comma splices, its/it’s).\n\nEstimate the content and structure mark and the style and accuracy mark, with reasons. [4]",
+      "ms": [
+        "Content and structure about level 5–6 (11–16) (1)",
+        "Reason: developed plot, climax/twist, circular ending (1)",
+        "Style and accuracy about level 3 (9–12) (1)",
+        "Reason: frequent errors act as a ceiling despite vocabulary (1)"
+      ],
+      "model": "Content and structure: about 12–14, because the plot is well developed with a twist and a deliberate circular ending. Style and accuracy: about 10–12, because five errors per paragraph are ‘frequent’, which keeps the mark at level 3 despite the vivid vocabulary.",
+      "tip": "Count errors before you estimate style and accuracy."
+    },
+    {
+      "lvl": 3,
+      "marks": 6,
+      "q": "Descriptive title: “Describe a busy kitchen in a restaurant during the evening rush.”\n\nWrite a five-paragraph plan using varieties of focus, and the opening sentence. [6]",
+      "ms": [
+        "Five paragraphs each with a clear focus (1)",
+        "Varieties of focus: wide, close-up, sound, person, detail (1)",
+        "Structure has deliberate shape, e.g. zoom/time shift/circular (1)",
+        "Stays descriptive – no plot (1)",
+        "Opening sentence engaging, precise (1)",
+        "Opening sentence accurate (1)"
+      ],
+      "levels": [
+        {
+          "m": "5–6",
+          "d": "Five varied, purposeful focuses with a deliberate overall shape; stays descriptive; precise, engaging and accurate opening."
+        },
+        {
+          "m": "3–4",
+          "d": "A sensible plan with some variety; may drift slightly into events; opening relevant but less precise."
+        },
+        {
+          "m": "1–2",
+          "d": "List-like or narrative plan; weak or inaccurate opening."
+        }
+      ],
+      "model": "Plan: (1) wide – the kitchen at 8 p.m., heat and noise; (2) sound – orders, hissing pans, the ticket printer; (3) person – the head chef’s hands and eyes; (4) close-up – one plate being finished, a sprig placed with tweezers; (5) wide again – 11 p.m., quiet, steel surfaces wiped, one cook eating standing up.\nOpening: “At eight o’clock the kitchen is a furnace of noise: pans hiss, knives drum on boards and the ticket printer chatters like an impatient bird.”",
+      "tip": "A plan with a deliberate shape earns W2 marks before you write a word."
+    },
+    {
+      "lvl": 3,
+      "marks": 8,
+      "q": "Choose ONE: (a) “Describe a train station as the last train leaves.” (b) “Write a story with the title ‘The Second Chance’.”\n\nWrite the opening paragraph (about 120 words). Then mark it yourself out of 16 and 24 using the bands, with one sentence of justification for each. [8]",
+      "ms": [
+        "Opening fits the chosen type (description stays descriptive / story hooks with character and situation) (2)",
+        "Precise vocabulary and varied sentences for effect (2)",
+        "Accurate spelling, punctuation and grammar (2)",
+        "Self-marking uses the correct bands with a reasoned justification (2)"
+      ],
+      "levels": [
+        {
+          "m": "7–8",
+          "d": "Opening clearly fits its type, highly precise and accurate; self-marking accurate and well justified."
+        },
+        {
+          "m": "4–6",
+          "d": "Opening suits the type with some precise language; self-marking broadly sensible."
+        },
+        {
+          "m": "1–3",
+          "d": "Opening drifts from the type or has frequent errors; self-marking unrealistic or missing."
+        }
+      ],
+      "model": "(a) “The 23:50 sighs out of platform four, its windows a string of yellow squares sliding into the dark. Behind it the station seems to exhale. A cleaner leans on his mop and watches the last carriage go. Pigeons settle on the girders, fluffing themselves against the cold. On the departure board, one by one, the destinations blink out – Madrid, Zaragoza, Lleida – until only the clock remains, ticking for nobody.”\nSelf-mark: content and structure 13/16 – a convincing, focused picture with varied focus, though only the opening. Style and accuracy 20/24 – precise verbs (sighs, exhale, blink out) and varied sentences, accurate.",
+      "tip": "Mark yourself honestly against the words of the bands, not your hopes."
+    }
+  ]
+}

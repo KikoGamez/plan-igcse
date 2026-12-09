@@ -60,6 +60,14 @@
   {
    "f": "Frequency density for 10 < x ≤ 30 with frequency 50",
    "b": "50 ÷ 20 = 2.5."
+  },
+  {
+   "f": "Frequency polygon",
+   "b": "Plot frequencies at class midpoints and join with straight lines; can be open or closed (to zero at either end)."
+  },
+  {
+   "f": "Why use frequency polygons?",
+   "b": "Two can be drawn on the same axes to compare distributions clearly."
   }
  ],
  "gaps": [
@@ -113,6 +121,14 @@
    "s": "The modal class of a histogram is the class with the highest frequency ___ .",
    "a": [
     "density"
+   ]
+  },
+  {
+   "s": "For a frequency polygon, frequencies are plotted at the class ___ .",
+   "a": [
+    "midpoints",
+    "midpoint",
+    "mid-points"
    ]
   }
  ],

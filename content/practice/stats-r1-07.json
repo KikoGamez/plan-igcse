@@ -60,6 +60,14 @@
   {
    "f": "Describing a trend",
    "b": "Say it in context, e.g. 'sales are generally increasing over the three years'. Do not describe the seasonal ups and downs."
+  },
+  {
+   "f": "Seasonal vs cyclic variation",
+   "b": "Seasonal: repeats every year (e.g. summer peaks). Cyclic: repeats over a longer or irregular period (e.g. economic cycles)."
+  },
+  {
+   "f": "Interpreting the trend line gradient",
+   "b": "Average change per time period, e.g. 'sales increase by about €2.83 per term'."
   }
  ],
  "gaps": [

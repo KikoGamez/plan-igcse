@@ -1,0 +1,128 @@
+{
+  "id": "fr-r1-12",
+  "questions": [
+    {
+      "lvl": 1,
+      "marks": 3,
+      "q": "Complétez avec à, de (d') ou rien (—).\n« Le mois dernier, j'ai commencé (a) ___ apprendre la guitare. Au début, j'ai essayé (b) ___ jouer tous les jours, mais je préfère (c) ___ jouer le week-end. »",
+      "ms": [
+        "(a) à",
+        "(b) de",
+        "(c) — (nothing)"
+      ],
+      "model": "(a) à (b) de (c) —",
+      "tip": "commencer à, essayer de; préférer is followed directly by the infinitive."
+    },
+    {
+      "lvl": 1,
+      "marks": 3,
+      "q": "Compréhension orale (transcription). Vous entendez une annonce à la radio.\n« Attention : le concert de ce soir a été annulé à cause de l'orage. Il sera organisé samedi prochain au stade. Les billets achetés seront remboursés. »\nCochez la bonne case.\n(a) Le concert de ce soir : A a commencé B est annulé C est complet D est gratuit [1]\n(b) Le nouveau concert aura lieu : A ce soir B dimanche C samedi prochain D au théâtre [1]\n(c) Les billets : A sont perdus B seront remboursés C sont plus chers D sont gratuits [1]",
+      "ms": [
+        "(a) B",
+        "(b) C",
+        "(c) B"
+      ],
+      "model": "(a) B (b) C (c) B",
+      "tip": "Passive = être + participle: a été annulé (was cancelled), sera organisé (will be organised), seront remboursés (will be refunded)."
+    },
+    {
+      "lvl": 2,
+      "marks": 5,
+      "q": "Traduisez en français.\n(a) I have just finished my homework. [1]\n(b) Don't forget your passport! (use tu) [1]\n(c) After arriving at the station, she bought a ticket. [1]\n(d) I listen to music while I work. (use en + -ant) [1]\n(e) The friend who lives in Paris is called Léo. [1]",
+      "ms": [
+        "(a) Je viens de finir mes devoirs.",
+        "(b) N'oublie pas ton passeport !",
+        "(c) Après être arrivée à la gare, elle a acheté un billet.",
+        "(d) J'écoute de la musique en travaillant.",
+        "(e) L'ami qui habite à Paris s'appelle Léo.",
+        "1 mark per sentence if the target structure is correct; tolerate one minor error elsewhere"
+      ],
+      "model": "(a) Je viens de finir mes devoirs.\n(b) N'oublie pas ton passeport !\n(c) Après être arrivée à la gare, elle a acheté un billet.\n(d) J'écoute de la musique en travaillant.\n(e) L'ami qui habite à Paris s'appelle Léo.",
+      "tip": "arriver takes être, so après être arrivée agrees with elle."
+    },
+    {
+      "lvl": 2,
+      "marks": 4,
+      "q": "Répondez aux questions en remplaçant les mots soulignés par deux pronoms.\n(a) Tu prêtes [ton vélo] [à ton frère] ? — Oui, je ______ prête. [1]\n(b) Tu as acheté [des fruits] [au marché] ? — Oui, j'______ ai acheté. [1]\n(c) Le prof vous explique [la règle] ? — Oui, il ______ explique. [1]\n(d) Tu as montré [tes photos] [à tes amis] ? — Oui, je ______ ai montrées. [1]",
+      "ms": [
+        "(a) le lui",
+        "(b) y en",
+        "(c) nous l' / nous la",
+        "(d) les leur"
+      ],
+      "model": "(a) Oui, je le lui prête.\n(b) Oui, j'y en ai acheté.\n(c) Oui, il nous l'explique.\n(d) Oui, je les leur ai montrées.",
+      "tip": "Order: me/te/nous/vous → le/la/les → lui/leur → y → en. Montrées agrees with les (= photos)."
+    },
+    {
+      "lvl": 3,
+      "marks": 8,
+      "q": "Conversation (comme le Paper 3, Topic conversation). L'examinateur/l'examinatrice demande :\n« Parle-moi de ce que tu as fait récemment pour éviter le stress. » puis « Selon toi, qu'est-ce qui est mauvais pour la santé des jeunes ? Pourquoi ? »\nPréparez une réponse orale d'environ une minute (écrivez-la, puis dites-la à haute voix) qui utilise au moins quatre des structures suivantes : venir de, après avoir/être, en + -ant, ce qui/ce que, un pronom relatif (qui/que/dont/où), verbe + à/de + infinitif.",
+      "ms": [
+        "answers both questions: a recent activity (past tense) and an opinion with a reason",
+        "at least four of the listed structures used correctly",
+        "opinions justified (parce que, car, puisque)",
+        "range of vocabulary relevant to health and stress",
+        "accuracy of verbs, agreements and pronoun order"
+      ],
+      "levels": [
+        {
+          "m": "7–8",
+          "d": "Both questions answered and developed with justified opinions. Four or more of the structures used accurately; wide vocabulary; occasional errors only in complex language."
+        },
+        {
+          "m": "5–6",
+          "d": "Both questions answered with some development and reasons. Three or four structures, mostly accurate; some errors."
+        },
+        {
+          "m": "3–4",
+          "d": "Simple answers, one question weak. One or two structures attempted; frequent errors."
+        },
+        {
+          "m": "1–2",
+          "d": "Very limited answer, mostly in the present, with basic vocabulary and many errors."
+        }
+      ],
+      "model": "La semaine dernière, j'avais beaucoup d'examens, donc j'ai décidé de faire du yoga. Après avoir fait une heure de yoga, je me sentais beaucoup plus calme. J'ai aussi essayé de dormir plus. D'ailleurs, je viens de m'inscrire à un club de natation où je vais deux fois par semaine. À mon avis, ce qui est mauvais pour la santé des jeunes, c'est le temps passé sur les écrans, parce qu'on dort moins et on bouge peu. Beaucoup de jeunes mangent en regardant leur portable, ce que je trouve dommage. Il faut que les jeunes fassent plus de sport.",
+      "tip": "The examiner's Q3 always asks about the past and Q4 an opinion + pourquoi: answer in that tense, then add a reason."
+    },
+    {
+      "lvl": 3,
+      "marks": 28,
+      "q": "Écriture (comme la Question 3 du Paper 4). Écrivez 130–140 mots en français.\nUn week-end de bénévolat. Vous avez aidé à organiser un événement dans votre ville. Écrivez un blog.\n• Expliquez ce que vous avez fait pour aider.\n• Qui avez-vous rencontré pendant l'événement ?\n• Quel a été le moment le plus difficile ? Pourquoi ?\n• Pourquoi est-il important que les jeunes aident leur ville ?\n• Qu'est-ce que vous allez faire l'année prochaine pour aider ?",
+      "ms": [
+        "Task completion /10: all five bullets covered with detail, opinions and explanations",
+        "Range /10: extended, linked sentences; complex structures (après avoir, en + -ant, venir de, relative pronouns, pronoun pairs, verb + à/de + inf.); varied vocabulary",
+        "Accuracy /8: spelling and grammar mostly correct; errors do not impede communication",
+        "tenses: passé composé + imparfait (bullets 1–3), present opinion (4), futur proche/simple (5)"
+      ],
+      "levels": [
+        {
+          "m": "Task completion 9–10",
+          "d": "Completes all tasks; detailed information, opinions/reactions and explanations; wholly relevant."
+        },
+        {
+          "m": "Task completion 7–8",
+          "d": "Completes most tasks; straightforward information, opinions and explanations; mostly relevant."
+        },
+        {
+          "m": "Range 9–10",
+          "d": "Extended, well-linked sentences; wide range of simple and complex syllabus structures; wide vocabulary."
+        },
+        {
+          "m": "Range 7–8",
+          "d": "Some extended sentences mostly well linked; a range of structures including some complex ones; occasional repetition."
+        },
+        {
+          "m": "Accuracy 7–8",
+          "d": "Accurate spelling and grammar, not necessarily faultless; occasional errors do not impede communication."
+        },
+        {
+          "m": "Accuracy 5–6",
+          "d": "Mostly accurate; errors sometimes impede communication."
+        }
+      ],
+      "model": "Le mois dernier, j'ai aidé à organiser une fête de quartier pour collecter de l'argent pour la bibliothèque. J'ai préparé des gâteaux et, après avoir installé les tables, j'ai vendu des boissons.\nPendant la journée, j'ai rencontré des voisins que je ne connaissais pas, dont une dame qui habite dans ma rue depuis cinquante ans.\nLe moment le plus difficile, c'était l'après-midi, parce qu'il a commencé à pleuvoir et nous avons dû tout ranger en courant !\nÀ mon avis, il est important que les jeunes aident leur ville, car c'est en participant qu'on se sent utile. Ce qui m'a plu, c'est l'ambiance.\nL'année prochaine, je vais continuer à aider : je viens de m'inscrire comme bénévole au club de foot des enfants, où j'entraînerai les plus petits le samedi.",
+      "tip": "Q3 Range (10 marks) rewards complex structures from the syllabus list: plan two or three of them before you start writing."
+    }
+  ]
+}

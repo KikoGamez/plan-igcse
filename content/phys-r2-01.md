@@ -1,10 +1,11 @@
 # Co-ordinated Sciences · Paper 4 second paper (1/2)
 
-> **Goal:** Start a second complete 0654 Paper 4 (Theory, Extended) from a different series under exam conditions and work for exactly the first 60 minutes of its 2 hours, so you can finish it in the next session.
+> **Goal:** Start a second complete 0973 Paper 4 (Theory, Extended) from a different series under exam conditions and work for exactly the first 60 minutes of its 2 hours, so you can finish it in the next session.
 
 ## Before you start
 
-- **Paper:** Cambridge IGCSE Co-ordinated Sciences (Double Award) **0654 Paper 4 (Theory, Extended)** — component 41, 42 or 43 — from a **different series from your first Paper 4** and one you have not seen. Use a paper from the current syllabus (first exams 2025): e.g. May/June 2026, Oct/Nov 2025, May/June 2025 or Feb/March 2025/2026 (the March series, for India, has variant 42 only). A different variant of the same series is a different paper. Older 0654 Paper 4s (2024 and before) have the same length but some questions are on topics no longer in the syllabus — skip those parts if you have to use one.
+- **Paper:** Cambridge IGCSE (9–1) Co-ordinated Sciences (Double Award) **0973 Paper 4 (Theory, Extended)** from a **different series from your first Paper 4** and one you have not seen. Use a paper from the current syllabus (first exams 2025): May/June 2026, Oct/Nov 2025 or May/June 2025 (0973 is only sat in June and November). If there is more than one variant in a series, a different variant is a different paper. The 0973 subject content is the same as the A*–G version, 0654, so an unseen **0654 Paper 4 from 2025 onwards** is an equally good substitute. Older papers (2024 and before) have the same length but some questions are on topics no longer in the syllabus.
+- **Mock scope:** your school's mock covers Physics **P1–P4 only** (motion, forces and energy; thermal physics; waves; electricity and magnetism). If a Physics question is on **nuclear physics (radioactivity, half-life) or space physics (Solar System, stars, the Universe)**, skip it, cross it out and note its marks — you will subtract them from the total when marking. For Biology and Chemistry questions follow the scope notes in those subjects.
 - **Mark scheme and examiner report** for the same paper: download them now but put them away until the marking session.
 - **Timer:** 60 minutes for today. The real paper is **2 hours**, so this is half of it.
 - **Equipment:** black pen, pencil (diagrams and graphs), ruler, protractor, scientific calculator, rubber. There is no equation sheet; the front cover reminds you to take the weight of 1.0 kg as 9.8 N (g = 9.8 m/s²), and a Periodic Table is printed in the paper.
@@ -51,7 +52,7 @@ You will mark the whole paper in the session after next (Mark Paper 4, second pa
 
 ## Quick-fire revision
 
-Physics definitions Paper 4 often asks for (0654 wording):
+Physics definitions Paper 4 often asks for (0973 wording):
 
 - **Speed:** distance travelled per unit time. **Acceleration:** change in velocity per unit time.
 - **Weight:** gravitational force on an object that has mass. **Gravitational field strength:** force per unit mass.
@@ -60,4 +61,4 @@ Physics definitions Paper 4 often asks for (0654 wording):
 - **Power:** work done (energy transferred) per unit time. **Efficiency:** useful energy (power) output ÷ total energy (power) input × 100%.
 - **Current:** charge passing a point per unit time. **E.m.f.:** electrical work done by a source in moving a unit charge around a complete circuit. **P.d.:** work done by a unit charge passing between two points in a circuit.
 - **Refractive index:** ratio of the speeds of a wave in two different regions. **Critical angle:** angle of incidence at which the angle of refraction is 90°.
-- **Half-life:** time taken for half the nuclei of that isotope in any sample to decay. **Light-year:** distance light travels in space in one year.
+- **Magnetic field:** region in which a magnetic pole experiences a force. **Electric field:** region in which an electric charge experiences a force.

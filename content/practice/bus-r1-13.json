@@ -1,0 +1,163 @@
+{
+  "id": "bus-r1-13",
+  "cards": [
+    {
+      "f": "Sustainable production",
+      "b": "Producing in ways that do not damage the environment or use up resources needed by future generations."
+    },
+    {
+      "f": "Six ways to be more sustainable (syllabus)",
+      "b": "Renewable energy; fewer resources/less waste; reusing; recycling; environmentally friendly products; environmentally friendly packaging."
+    },
+    {
+      "f": "Advantages of becoming more sustainable",
+      "b": "Better brand image → more sales; lower energy and material costs in the long run; can charge higher prices; meets laws."
+    },
+    {
+      "f": "Disadvantages of becoming more sustainable",
+      "b": "High initial costs (cash flow, profit); greener materials may cost more per unit; benefits take time; customers may not pay more."
+    },
+    {
+      "f": "Quality",
+      "b": "Producing a good or service that meets customer expectations — free from faults and fit for purpose."
+    },
+    {
+      "f": "Why quality is important",
+      "b": "More sales and loyalty; good reputation/brand image; higher prices; less waste and fewer returns; stay competitive; meet legal requirements."
+    },
+    {
+      "f": "Quality control",
+      "b": "Checking finished products at the END of production. + stops faults reaching customers, little training. − costly inspectors, waste found late."
+    },
+    {
+      "f": "Quality assurance",
+      "b": "Checking quality THROUGHOUT production. + faults found early, less waste, customer trust. − relies on employees, training costs."
+    },
+    {
+      "f": "QC or QA? Recommend",
+      "b": "QA when faults are costly or dangerous, output is large, workers are skilled. QC for small, simple production or as a final check."
+    },
+    {
+      "f": "Manufacturing location: raw materials vs market",
+      "b": "Near raw materials if they are bulky/heavy; near the market if the product gains weight, is fragile or perishable."
+    },
+    {
+      "f": "Manufacturing location: other factors",
+      "b": "Labour (cost, skills); transport links and infrastructure; land/rent cost; government grants; near suppliers."
+    },
+    {
+      "f": "Service location factors",
+      "b": "Customers (footfall, convenience, parking); competitors nearby; rent; whether personal service is needed; labour; security."
+    },
+    {
+      "f": "Choosing a country",
+      "b": "Costs (wages, land, tax); closeness to new markets; raw materials; avoiding trade barriers; government incentives; political stability; culture/language; skills; infrastructure."
+    },
+    {
+      "f": "Footfall",
+      "b": "The number of people passing a location — important for shops and cafés."
+    },
+    {
+      "f": "How to recommend a location",
+      "b": "Use the data (rent, distance, competitors, wages), compare options directly, decide, and say what the decision depends on."
+    }
+  ],
+  "gaps": [
+    {
+      "s": "Checking finished products for faults at the end of production is quality ___ .",
+      "a": [
+        "control"
+      ]
+    },
+    {
+      "s": "Checking quality at every stage of production is quality ___ .",
+      "a": [
+        "assurance"
+      ]
+    },
+    {
+      "s": "Solar and wind power are examples of ___ energy.",
+      "a": [
+        "renewable"
+      ]
+    },
+    {
+      "s": "Processing used materials so they can be used again is called ___ .",
+      "a": [
+        "recycling"
+      ]
+    },
+    {
+      "s": "A steel works locates near raw materials because they are ___ and heavy to transport.",
+      "a": [
+        "bulky"
+      ]
+    },
+    {
+      "s": "The number of people passing a shop is called ___ .",
+      "a": [
+        "footfall"
+      ]
+    },
+    {
+      "s": "Locating inside a foreign market can help a business avoid trade ___ on imports.",
+      "a": [
+        "barriers"
+      ]
+    },
+    {
+      "s": "Fewer faulty products means less ___ and lower costs.",
+      "a": [
+        "waste"
+      ]
+    }
+  ],
+  "short": [
+    {
+      "q": "Outline two reasons why quality is important to a restaurant. [4]",
+      "model": "Good food and service bring customers back and earn good online reviews, increasing sales. Fewer complaints and dishes sent back mean less wasted food and lower costs.",
+      "points": [
+        "reason 1 (e.g. loyalty / reputation)",
+        "applied/developed",
+        "reason 2 (e.g. less waste / higher prices)",
+        "applied/developed"
+      ]
+    },
+    {
+      "q": "Explain one advantage and one disadvantage of quality control. [4]",
+      "model": "Advantage: inspectors check finished products, so faulty products should not reach customers. Disadvantage: faults are found only at the end, so materials and time have already been wasted and inspectors are an extra cost.",
+      "points": [
+        "advantage identified",
+        "advantage explained",
+        "disadvantage identified",
+        "disadvantage explained"
+      ]
+    },
+    {
+      "q": "Explain two ways a café could become more sustainable. [4]",
+      "model": "It could use reusable cups or offer a discount to customers who bring their own, reducing waste. It could buy electricity from renewable sources, cutting pollution and improving its image with environmentally aware customers.",
+      "points": [
+        "method 1 (syllabus)",
+        "applied/developed",
+        "method 2",
+        "applied/developed"
+      ]
+    },
+    {
+      "q": "Explain why a soft-drinks manufacturer might locate near its market rather than its raw materials. [3]",
+      "model": "Adding water makes the finished drinks much heavier and bulkier than the ingredients, so transport costs are lower if the factory is near the customers. It can also deliver quickly to retailers.",
+      "points": [
+        "product gains weight / bulk",
+        "lower transport costs",
+        "faster delivery to customers"
+      ]
+    },
+    {
+      "q": "State three factors a business should consider when choosing which country to locate a factory in. [3]",
+      "model": "Wage and land costs; political stability; closeness to the market.",
+      "points": [
+        "any three: costs; markets; raw materials; trade barriers; government incentives; political stability; culture/language; skills; infrastructure"
+      ]
+    }
+  ]
+}

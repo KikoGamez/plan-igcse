@@ -60,6 +60,22 @@
   {
    "f": "Correlation and causation",
    "b": "Correlation does not prove that one variable causes the other."
+  },
+  {
+   "f": "Quartiles of a list of n ordered values",
+   "b": "LQ = (n + 1)/4 th value, median = (n + 1)/2 th value, UQ = 3(n + 1)/4 th value."
+  },
+  {
+   "f": "Pie chart angle",
+   "b": "(frequency ÷ total) × 360°."
+  },
+  {
+   "f": "Comparing two data sets",
+   "b": "Compare an average AND a spread (range or IQR), each in context."
+  },
+  {
+   "f": "Restrictions on conclusions",
+   "b": "Small or biased samples, estimated means from grouped data, correlation is not causation, no extrapolation."
   }
  ],
  "gaps": [
@@ -112,6 +128,13 @@
    "s": "Estimating values outside the range of the data is called ___ .",
    "a": [
     "extrapolation"
+   ]
+  },
+  {
+   "s": "In a pie chart for 90 people, 15 people get an angle of ___ degrees.",
+   "a": [
+    "60",
+    "60°"
    ]
   }
  ],

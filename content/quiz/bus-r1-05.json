@@ -27,15 +27,15 @@
     },
     {
       "type": "mcq",
-      "q": "Which describes a quota sample?",
+      "q": "Why do businesses usually ask a sample of people rather than every possible customer?",
       "options": [
-        "Every person has an equal chance of being chosen",
-        "Only existing customers are asked",
-        "Data already collected by another organisation",
-        "People chosen because they have certain characteristics, e.g. age"
+        "A sample is always 100% accurate",
+        "Asking everyone would be too expensive and slow",
+        "Samples are only used for secondary research",
+        "The law does not allow asking everyone"
       ],
-      "answer": 3,
-      "why": "A quota sample selects people by characteristics; equal chance describes a random sample."
+      "answer": 1,
+      "why": "Sampling saves time and money; results are useful if the sample represents the target market."
     },
     {
       "type": "short",

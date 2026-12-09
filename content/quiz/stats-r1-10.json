@@ -1,0 +1,51 @@
+{
+ "id": "stats-r1-10",
+ "questions": [
+  {
+   "type": "mcq",
+   "q": "Which of these is a hypothesis?",
+   "options": [
+    "Do Year 11 students sleep less than Year 9 students?",
+    "Year 11 students sleep fewer hours per night than Year 9 students.",
+    "How much do students sleep?",
+    "Sleep is important."
+   ],
+   "answer": 1,
+   "why": "A hypothesis is a statement that data can test; questions and vague opinions are not hypotheses."
+  },
+  {
+   "type": "mcq",
+   "q": "A researcher compares accident rates in a town before and after a speed limit was introduced by the council. This is a",
+   "options": [
+    "laboratory experiment",
+    "field experiment",
+    "natural experiment",
+    "simulation"
+   ],
+   "answer": 2,
+   "why": "The researcher did not control the change (the council did), so it is a natural experiment."
+  },
+  {
+   "type": "mcq",
+   "q": "Repeating a measurement gives very similar results each time. This means the data are",
+   "options": [
+    "valid",
+    "reliable",
+    "unbiased",
+    "continuous"
+   ],
+   "answer": 1,
+   "why": "Reliability = repeated measurements give similar results. Validity = measures what was intended."
+  },
+  {
+   "type": "short",
+   "q": "100 people answer a sensitive question using the random response technique (heads: say Yes; tails: answer truthfully). There are 60 Yes answers. Estimate the proportion whose true answer is Yes.",
+   "model": "About 50 people got heads and said Yes automatically. 60 − 50 = 10 Yes answers from about 50 truthful people, so 10 ÷ 50 = 0.2 (20%).",
+   "points": [
+    "subtract 50 automatic Yes answers",
+    "divide by about 50 truthful answers",
+    "0.2 or 20%"
+   ]
+  }
+ ]
+}

@@ -3,6 +3,18 @@
   "questions": [
     {
       "type": "mcq",
+      "q": "In Section B of the writing paper, how many titles are offered and how long should your composition be?",
+      "options": [
+        "Two titles; 250–350 words",
+        "Four titles (2 descriptive, 2 narrative); about 350–450 words",
+        "Four titles, all narrative; about 500 words",
+        "One compulsory title; 350–450 words"
+      ],
+      "answer": 1,
+      "why": "You choose one of four titles — two descriptive and two narrative — and write about 350–450 words."
+    },
+    {
+      "type": "mcq",
       "q": "A descriptive composition should:",
       "options": [
         "tell a story with a surprising twist",
@@ -15,35 +27,35 @@
     },
     {
       "type": "mcq",
-      "q": "Which line of dialogue is punctuated correctly?",
+      "q": "How are the 40 marks of the composition divided?",
       "options": [
-        "\"Ven aquí\", dijo mi madre.",
-        "—Ven aquí —dijo mi madre.",
-        "—Ven aquí, dijo mi madre.",
-        "-Ven aquí- dijo mi madre."
+        "15 reading + 25 writing",
+        "20 content + 20 accuracy",
+        "16 content and structure + 24 style and accuracy",
+        "40 for accuracy only"
       ],
-      "answer": 1,
-      "why": "Spanish dialogue uses the raya to open the speech and to frame the narrator's comment."
+      "answer": 2,
+      "why": "Table A (content and structure) gives 16 marks; Table B (style and accuracy) gives 24."
     },
     {
       "type": "mcq",
-      "q": "Complete: Mientras ___ (llover), Ana ___ (abrir) la puerta de golpe.",
+      "q": "In a description of a person, which sentence best SHOWS personality?",
       "options": [
-        "llovió / abría",
-        "llueve / abrió",
-        "llovía / abría",
-        "llovía / abrió"
+        "Mi tía es muy generosa y simpática.",
+        "Mi tía tiene el pelo corto y los ojos marrones.",
+        "Mi tía guarda siempre caramelos en el bolsillo para los niños del portal.",
+        "Mi tía es la mejor persona del mundo."
       ],
-      "answer": 3,
-      "why": "Imperfecto for the background (llovía), indefinido for the single action (abrió)."
+      "answer": 2,
+      "why": "A habit reveals generosity without naming it; the others label it or only describe appearance."
     },
     {
       "type": "short",
-      "q": "Rewrite «Pablo estaba nervioso» so that it shows the feeling instead of telling it.",
-      "model": "A Pablo le temblaban las manos y no dejaba de mirar el reloj.",
+      "q": "Rewrite «La plaza era muy bonita» with precise detail from at least two senses.",
+      "model": "Las buganvillas teñían de morado los balcones de la plaza y, desde la fuente, llegaba el murmullo del agua mezclado con el olor del pan recién hecho.",
       "points": [
-        "a physical action or detail",
-        "the word «nervioso» is not used"
+        "at least two senses",
+        "precise nouns/verbs instead of «bonita»"
       ]
     }
   ]

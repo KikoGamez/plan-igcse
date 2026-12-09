@@ -1,0 +1,50 @@
+{
+  "id": "eng-r1-14",
+  "questions": [
+    {
+      "type": "mcq",
+      "q": "Section B: which questions are descriptive?",
+      "options": [
+        "Questions 2 and 3",
+        "Questions 4 and 5",
+        "Questions 2 and 4",
+        "Any of them, you decide"
+      ],
+      "answer": 0,
+      "why": "Questions 2–3 are under ‘Descriptive writing’, 4–5 under ‘Narrative writing’."
+    },
+    {
+      "type": "mcq",
+      "q": "Which phrase is a SPECIFIC top-level criterion for narrative (not descriptive)?",
+      "options": [
+        "Convincing overall picture",
+        "Varieties of focus",
+        "Strongly developed plot with an effective climax",
+        "Close observation"
+      ],
+      "answer": 2,
+      "why": "Plot, characterisation and climax are the narrative-specific criteria."
+    },
+    {
+      "type": "mcq",
+      "q": "A vivid composition has frequent spelling and punctuation errors. Which style and accuracy band is most likely?",
+      "options": [
+        "21–24",
+        "17–20",
+        "9–12",
+        "1–4"
+      ],
+      "answer": 2,
+      "why": "‘Frequent errors’ is level 3 (9–12): accuracy acts as a ceiling."
+    },
+    {
+      "type": "short",
+      "q": "What must you do with the title “Describe a harbour at dawn and at midnight”?",
+      "model": "Describe the harbour at both times – both parts of the title – without turning it into a story.",
+      "points": [
+        "cover both times",
+        "stay descriptive"
+      ]
+    }
+  ]
+}

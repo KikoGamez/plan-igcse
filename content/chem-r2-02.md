@@ -1,10 +1,10 @@
 # Co-ordinated Sciences · Paper 6 (Alternative to Practical) — Timed
 
-> **Goal:** Sit one complete 0654 Paper 6 under timed conditions (1 hour 30 minutes for the real paper), so you know exactly how the biology, chemistry and physics practical questions feel at exam pace.
+> **Goal:** Sit one complete 0973 Paper 6 under timed conditions (1 hour 30 minutes for the real paper), so you know exactly how the biology, chemistry and physics practical questions feel at exam pace.
 
 ## Before you start
 
-- **Paper:** a Cambridge IGCSE **Co-ordinated Sciences (Double Award) 0654 Paper 6 (Alternative to Practical)** — variant 61, 62 or 63 — from the most recent series you have **not** done (e.g. May/June 2025, Oct/Nov 2025 or May/June 2026). Do not use a Chemistry 0620 Paper 6: it is 1 hour, 40 marks and chemistry only.
+- **Paper:** a Cambridge IGCSE (9–1) **Co-ordinated Sciences (Double Award) 0973 Paper 6 (Alternative to Practical)** — variant 61 or 62 — from the most recent series you have **not** done (e.g. May/June 2025, Oct/Nov 2025 or May/June 2026). Use **0973** papers from the 2025 syllabus onwards; a **0973** paper from 2025 onwards is an equally good substitute, because 0973 and 0973 have exactly the same content (only the grading differs). Do not use a Chemistry 0620 Paper 6: it is 1 hour, 40 marks and chemistry only.
 - **Mark scheme** for that exact variant (you will use it in the next session, *Mark Paper 6*). Do not look at it today.
 - **Timer.** The real paper is **1 hour 30 minutes**. This session is 60 minutes, so either:
   - **best:** add 30 minutes today and sit the whole paper in one go; or
@@ -35,7 +35,7 @@
 - **Calculations:** show working; the number of significant figures in the answer should match the least precise data used.
 - **Variables:** name them precisely ("concentration of hydrochloric acid", not "the acid"; "light intensity / distance of lamp", not "the light").
 - **Errors and improvements:** be specific — "heat lost to the surroundings — use a lid / insulated cup"; "difficult to judge the end-point — use a colorimeter or the same observer"; "only one result — repeat and calculate a mean". "Human error" and "be more careful" score nothing.
-- **Comparing results:** results are equal within the limits of experimental accuracy if they agree to within about **±10%** (the 0654 syllabus assumption).
+- **Comparing results:** results are equal within the limits of experimental accuracy if they agree to within about **±10%** (the 0973 syllabus assumption).
 
 ## Checklist while marking
 

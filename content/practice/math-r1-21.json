@@ -1,0 +1,171 @@
+{
+ "id": "math-r1-21",
+ "cards": [
+  {
+   "f": "sin 30°, sin 45°, sin 60°",
+   "b": "1/2, √2/2, √3/2"
+  },
+  {
+   "f": "cos 30°, cos 45°, cos 60°",
+   "b": "√3/2, √2/2, 1/2"
+  },
+  {
+   "f": "tan 30°, tan 45°, tan 60°",
+   "b": "1/√3 (= √3/3), 1, √3"
+  },
+  {
+   "f": "sin 0°, cos 0°, tan 0°, sin 90°, cos 90°",
+   "b": "0, 1, 0, 1, 0 (tan 90° is not defined)"
+  },
+  {
+   "f": "Triangle for the 45° values",
+   "b": "Half a square of side 1: sides 1, 1 and hypotenuse √2."
+  },
+  {
+   "f": "Triangle for the 30° and 60° values",
+   "b": "Half an equilateral triangle of side 2: sides 1, √3 and hypotenuse 2."
+  },
+  {
+   "f": "Key points of y = sin x (0° to 360°)",
+   "b": "(0, 0), max (90°, 1), (180°, 0), min (270°, −1), (360°, 0)."
+  },
+  {
+   "f": "Key points of y = cos x (0° to 360°)",
+   "b": "max (0°, 1), (90°, 0), min (180°, −1), (270°, 0), max (360°, 1)."
+  },
+  {
+   "f": "Key features of y = tan x (0° to 360°)",
+   "b": "Through (0, 0), (180°, 0), (360°, 0); asymptotes x = 90° and x = 270°; period 180°."
+  },
+  {
+   "f": "Period of sin, cos and tan",
+   "b": "360°, 360° and 180°."
+  },
+  {
+   "f": "Second solution of sin x = k",
+   "b": "180° − x₁"
+  },
+  {
+   "f": "Second solution of cos x = k",
+   "b": "360° − x₁"
+  },
+  {
+   "f": "Second solution of tan x = k",
+   "b": "x₁ + 180°"
+  },
+  {
+   "f": "The calculator gives a negative angle, e.g. sin⁻¹(−0.5) = −30°",
+   "b": "Use the rule, then bring answers into range: 180° − (−30°) = 210° and −30° + 360° = 330°."
+  },
+  {
+   "f": "When does sin x = k or cos x = k have no solution?",
+   "b": "When k > 1 or k < −1: the graphs stay between −1 and 1."
+  }
+ ],
+ "gaps": [
+  {
+   "s": "sin 60° = ___ (exact).",
+   "a": [
+    "√3/2",
+    "root3/2",
+    "√3 / 2"
+   ]
+  },
+  {
+   "s": "tan 45° = ___ .",
+   "a": [
+    "1"
+   ]
+  },
+  {
+   "s": "cos 60° = ___ (exact).",
+   "a": [
+    "1/2",
+    "0.5",
+    "½"
+   ]
+  },
+  {
+   "s": "The period of y = tan x is ___ degrees.",
+   "a": [
+    "180",
+    "180°"
+   ]
+  },
+  {
+   "s": "Solving sin x = 0.5 for 0° ≤ x ≤ 360° gives 30° and ___ degrees.",
+   "a": [
+    "150",
+    "150°"
+   ]
+  },
+  {
+   "s": "Solving cos x = 0.5 for 0° ≤ x ≤ 360° gives 60° and ___ degrees.",
+   "a": [
+    "300",
+    "300°"
+   ]
+  },
+  {
+   "s": "Solving tan x = 1 for 0° ≤ x ≤ 360° gives 45° and ___ degrees.",
+   "a": [
+    "225",
+    "225°"
+   ]
+  },
+  {
+   "s": "The minimum point of y = sin x for 0° ≤ x ≤ 360° is at x = ___ degrees.",
+   "a": [
+    "270",
+    "270°"
+   ]
+  }
+ ],
+ "short": [
+  {
+   "q": "Without a calculator, find the exact value of 2 sin 30° + √2 cos 45°.",
+   "model": "2 × 1/2 + √2 × √2/2 = 1 + 1 = 2.",
+   "points": [
+    "sin 30° = 1/2",
+    "cos 45° = √2/2",
+    "2"
+   ]
+  },
+  {
+   "q": "Without a calculator: a right-angled triangle has hypotenuse 8 cm and an angle of 30°. Find the exact length of the side opposite the 30° angle and of the side adjacent to it.",
+   "model": "Opposite = 8 sin 30° = 4 cm. Adjacent = 8 cos 30° = 8 × √3/2 = 4√3 cm.",
+   "points": [
+    "8 sin 30° = 4 cm",
+    "8 cos 30°",
+    "4√3 cm"
+   ]
+  },
+  {
+   "q": "Solve 5 sin x = 2 for 0° ≤ x ≤ 360°.",
+   "model": "sin x = 0.4, x = sin⁻¹ 0.4 = 23.6°; second solution 180° − 23.58° = 156.4°.",
+   "points": [
+    "sin x = 0.4",
+    "23.6°",
+    "156.4°"
+   ]
+  },
+  {
+   "q": "Solve tan x = −0.5 for 0° ≤ x ≤ 360°.",
+   "model": "tan⁻¹(−0.5) = −26.57°. Add 180°: 153.4°. Add 360°: 333.4°.",
+   "points": [
+    "tan⁻¹(−0.5) = −26.6°",
+    "153.4°",
+    "333.4°"
+   ]
+  },
+  {
+   "q": "Explain why the equation 3 cos x = 4 has no solutions.",
+   "model": "cos x = 4/3, which is greater than 1. The graph of y = cos x never goes above 1, so there are no solutions.",
+   "points": [
+    "cos x = 4/3",
+    "greater than 1",
+    "cos x is always between −1 and 1"
+   ]
+  }
+ ]
+}

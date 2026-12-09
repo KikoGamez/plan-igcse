@@ -1,0 +1,83 @@
+{
+ "id": "stats-r1-11",
+ "questions": [
+  {
+   "lvl": 1,
+   "marks": 2,
+   "q": "A spinner lands on red with probability 0.2. It is spun 10 times. X is the number of times it lands on red.\n(a) Write down the distribution of X. [1]\n(b) Find the mean of X. [1]",
+   "ms": [
+    "(a) B1: X ~ B(10, 0.2)",
+    "(b) B1: 2"
+   ],
+   "model": "(a) X ~ B(10, 0.2)\n(b) Mean = np = 10 × 0.2 = 2",
+   "tip": "Write the distribution with n first, then p."
+  },
+  {
+   "lvl": 1,
+   "marks": 2,
+   "q": "Give two conditions needed for a binomial distribution to be a suitable model. [2]",
+   "ms": [
+    "B1: fixed number of trials / two outcomes",
+    "B1: constant probability of success / independent trials"
+   ],
+   "model": "There must be a fixed number of independent trials, and the probability of success must be the same in each trial.",
+   "tip": "Name any two of the four conditions; 'independent' and 'constant probability' are the ones examiners like most."
+  },
+  {
+   "lvl": 2,
+   "marks": 4,
+   "q": "In a large school, 30% of students walk to school. Five students are chosen at random.\n(a) Find the probability that exactly two of them walk to school. [2]\n(b) Find the probability that at least one of them walks to school. [2]",
+   "ms": [
+    "(a) M1: ⁵C₂ × 0.3² × 0.7³ (10 × 0.09 × 0.343)",
+    "A1: 0.3087 (awrt 0.309)",
+    "(b) M1: 1 − 0.7⁵",
+    "A1: 0.832 (awrt)"
+   ],
+   "model": "X ~ B(5, 0.3).\n(a) P(X = 2) = 10 × 0.3² × 0.7³ = 10 × 0.09 × 0.343 = 0.309\n(b) P(X ≥ 1) = 1 − 0.7⁵ = 1 − 0.168 = 0.832",
+   "tip": "'At least one' = 1 − P(none): much quicker than adding five probabilities."
+  },
+  {
+   "lvl": 2,
+   "marks": 4,
+   "q": "A multiple-choice test has 8 questions, each with 4 options. Amy guesses every answer.\n(a) Find the probability that she gets exactly 1 correct. [2]\n(b) Find the probability that she gets at most 1 correct. [2]",
+   "ms": [
+    "(a) M1: 8 × 0.25 × 0.75⁷",
+    "A1: 0.267 (awrt)",
+    "(b) M1: 0.75⁸ + their (a)",
+    "A1: 0.367 (awrt)"
+   ],
+   "model": "X ~ B(8, 0.25).\n(a) P(X = 1) = 8 × 0.25 × 0.75⁷ = 2 × 0.1335 = 0.267\n(b) P(X ≤ 1) = 0.75⁸ + 0.267 = 0.100 + 0.267 = 0.367",
+   "tip": "Keep full calculator values until the final answer."
+  },
+  {
+   "lvl": 3,
+   "marks": 6,
+   "q": "A coin is thrown 3 times and the number of heads is recorded. This is repeated 80 times. The results are:\n\nNumber of heads   0    1    2    3\nFrequency         4   18   34   24\n\n(a) Assuming the coin is fair, find the probability of each number of heads. [2]\n(b) Calculate the expected frequencies for the 80 repetitions. [2]\n(c) Compare the observed and expected frequencies and comment on whether the coin is fair. [2]",
+   "ms": [
+    "(a) M1: use of B(3, 0.5) e.g. 3 × 0.5³",
+    "A1: 1/8, 3/8, 3/8, 1/8",
+    "(b) M1: 80 × their probabilities",
+    "A1: 10, 30, 30, 10",
+    "(c) B1: fewer 0s and 1s, more 2s and 3s than expected (with figures)",
+    "B1: suggests the coin is biased towards heads"
+   ],
+   "model": "(a) X ~ B(3, 0.5): P(0) = 0.125, P(1) = 0.375, P(2) = 0.375, P(3) = 0.125.\n(b) Expected: 80 × 0.125 = 10, 80 × 0.375 = 30, 30, 10.\n(c) Observed 4 and 18 zero/one heads compared with 10 and 30 expected, and 24 three-heads compared with 10 expected. Far more heads than a fair coin would give, so the coin appears biased towards heads.",
+   "tip": "No formal test is needed — compare the figures and say which way the bias goes."
+  },
+  {
+   "lvl": 3,
+   "marks": 6,
+   "q": "A factory makes light bulbs; 4% are faulty. Bulbs are packed in boxes of 10.\n(a) Find the probability that a box contains no faulty bulbs. [2]\n(b) Find the probability that a box contains more than one faulty bulb. [3]\n(c) The factory sends out 500 boxes. How many would you expect to contain no faulty bulbs? [1]",
+   "ms": [
+    "(a) M1: 0.96¹⁰",
+    "A1: 0.665 (awrt)",
+    "(b) M1: 10 × 0.04 × 0.96⁹ (= 0.277)",
+    "M1: 1 − (P(0) + P(1))",
+    "A1: 0.0582 (awrt 0.058)",
+    "(c) B1: 332 or 333 (500 × their (a))"
+   ],
+   "model": "X ~ B(10, 0.04).\n(a) P(X = 0) = 0.96¹⁰ = 0.665\n(b) P(X = 1) = 10 × 0.04 × 0.96⁹ = 0.277. P(X > 1) = 1 − (0.665 + 0.277) = 0.058\n(c) 500 × 0.6648 = 332.4 ≈ 332 boxes",
+   "tip": "'More than one' means 2 or more: use 1 − P(0) − P(1)."
+  }
+ ]
+}

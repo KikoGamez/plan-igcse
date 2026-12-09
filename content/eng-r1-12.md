@@ -1,6 +1,6 @@
 # Timed composition and accuracy
 
-> **In the exam:** Paper 2, Section B: one composition (descriptive or narrative) from four titles, 350–450 words, 40 marks (16 content and structure + 24 style and accuracy). Accuracy (W5) also counts in every other written answer: the summary, Q3 in Paper 1 and directed writing. Errors that block meaning, or frequent basic errors, keep you out of the top levels.
+> **In the exam:** Paper 2, Section B: one composition (descriptive or narrative) from four titles, 350–450 words, 40 marks (16 content and structure + 24 style and accuracy). Accuracy (W5) also counts in Section A: it is part of the 25 writing marks for directed writing. Errors that block meaning, or frequent basic errors, keep you out of the top levels.
 
 ## What you need to know
 
@@ -106,7 +106,7 @@ Title: "Describe a town square on the day of a festival."
    *"Out," I said.* (capitals, question mark inside, comma inside, new line for new speaker.)
 4. (a) effect (noun) (b) than (c) practise (verb, British spelling).
 5. *When the train stopped, the confused passengers looked up.* (or *As the train stopped, passengers looked up in confusion.*)
-6. Self-mark: content and structure /16 (clear structure? descriptive stays descriptive? ending prepared?) and style and accuracy /24 (precise vocabulary, sentence variety, error count). Count errors in one paragraph: 0–1 = strong; 2–4 = work on the checklist; 5+ = slow down and proofread every paragraph.
+6. Self-mark with the bands in the session on choosing a title and the criteria: content and structure /16 (clear structure? descriptive stays descriptive? ending prepared?) and style and accuracy /24 (precise vocabulary, sentence variety, error count). Count errors in one paragraph: 0–1 = strong; 2–4 = work on the checklist; 5+ = slow down and proofread every paragraph.
 
 </details>
 

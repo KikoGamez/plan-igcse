@@ -4,7 +4,7 @@
 
 ## Before you start
 
-- **Paper:** a Cambridge IGCSE Mathematics 0580 **Paper 2 (Extended)** from the 2025 syllabus onwards — e.g. May/June 2026, Oct/Nov 2025 or May/June 2025 (variant 21, 22 or 23), or the 2025 specimen Paper 2. Pick one you have **not** seen. Print it or have it on paper; do not work from a screen.
+- **Paper:** a Cambridge IGCSE (9–1) Mathematics 0980 **Paper 2 (Extended, non-calculator)** from the 2025 syllabus onwards — e.g. May/June 2026, Oct/Nov 2025 or May/June 2025, or the 2025 specimen Paper 2. A Cambridge IGCSE 0580 Paper 2 (variant 21, 22 or 23) from the same years is equally good: same Extended content, same format, only the grading scale differs. Pick one you have **not** seen. Print it or have it on paper; do not work from a screen.
 - Older Paper 2s (before 2025) were 1 h 30 min, 70 marks and allowed a calculator. Only use one if no new paper is left, and then skip questions that really need a calculator.
 - **Mark scheme:** download it now but keep it closed until session 3. Also download the examiner report for the same series if available.
 - **Calculator:** none. Put it in another room.

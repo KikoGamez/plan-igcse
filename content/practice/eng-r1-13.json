@@ -1,0 +1,161 @@
+{
+ "id": "eng-r1-13",
+ "cards": [
+  {
+   "f": "Three things to underline in every Section A task?",
+   "b": "Form, audience and purpose (and both bullet points)."
+  },
+  {
+   "f": "Forms in past-paper Section A?",
+   "b": "Speech, letter or article."
+  },
+  {
+   "f": "Extra form from June 2027?",
+   "b": "Report."
+  },
+  {
+   "f": "Dear Mr Lee → sign-off?",
+   "b": "Yours sincerely."
+  },
+  {
+   "f": "Dear Sir or Madam → sign-off?",
+   "b": "Yours faithfully."
+  },
+  {
+   "f": "Key features of a speech?",
+   "b": "Greeting, hook, direct address, rhetorical questions, signposting, call to action, ‘Thank you’."
+  },
+  {
+   "f": "Key features of an article?",
+   "b": "Headline (subheading), hook opening, topic sentences, may address readers, strong closing thought."
+  },
+  {
+   "f": "Key features of a report?",
+   "b": "Title, stated purpose, subheadings, impersonal tone, findings, numbered recommendations."
+  },
+  {
+   "f": "What is register?",
+   "b": "How formal or informal the language is, chosen for audience and purpose."
+  },
+  {
+   "f": "Four places register shows?",
+   "b": "Vocabulary, contractions, pronouns, sentence types (and tone)."
+  },
+  {
+   "f": "Which writing AO is register?",
+   "b": "W4 (language/register appropriate to audience and purpose)."
+  },
+  {
+   "f": "Concede and rebut – example?",
+   "b": "‘Admittedly, the trial cut takings; however, it lasted only one month.’"
+  },
+  {
+   "f": "Discursive vs argumentative vs persuasive?",
+   "b": "Discursive weighs both sides; argumentative argues a position; persuasive makes the reader agree or act."
+  },
+  {
+   "f": "Planning template?",
+   "b": "Task → opening (position) → body 1 → body 2 (concede/rebut) → body 3 (own view) → ending."
+  },
+  {
+   "f": "Do addresses and dates earn marks in a letter?",
+   "b": "No – don’t waste time on them."
+  }
+ ],
+ "gaps": [
+  {
+   "s": "A letter to a named person ends ‘Yours ___’.",
+   "a": [
+    "sincerely"
+   ]
+  },
+  {
+   "s": "A letter to an unnamed person ends ‘Yours ___’.",
+   "a": [
+    "faithfully"
+   ]
+  },
+  {
+   "s": "An article needs a ___.",
+   "a": [
+    "headline",
+    "title"
+   ]
+  },
+  {
+   "s": "A report ends with ___.",
+   "a": [
+    "recommendations"
+   ]
+  },
+  {
+   "s": "How formal your language is: the ___.",
+   "a": [
+    "register"
+   ]
+  },
+  {
+   "s": "Register is assessed in writing objective W___.",
+   "a": [
+    "4"
+   ]
+  },
+  {
+   "s": "A speech should end with a call to ___.",
+   "a": [
+    "action"
+   ]
+  },
+  {
+   "s": "‘Admittedly… however…’ is called concede and ___.",
+   "a": [
+    "rebut",
+    "rebuttal"
+   ]
+  }
+ ],
+ "short": [
+  {
+   "q": "Give the form, audience and purpose of: ‘Write an article for your school magazine persuading students to eat less meat.’ [3]",
+   "model": "Form: article. Audience: students who read the school magazine. Purpose: to persuade them to eat less meat.",
+   "points": [
+    "article",
+    "students",
+    "persuade"
+   ]
+  },
+  {
+   "q": "Give two features of a speech that show it is spoken. [2]",
+   "model": "Direct address to the audience (‘you’, ‘we’) and a greeting/‘Thank you for listening’; rhetorical questions.",
+   "points": [
+    "feature 1",
+    "feature 2"
+   ]
+  },
+  {
+   "q": "How does a report differ in tone from a speech? [2]",
+   "model": "A report is impersonal and objective, presenting findings; a speech is personal and aims to engage and move the listeners.",
+   "points": [
+    "report impersonal",
+    "speech engaging/personal"
+   ]
+  },
+  {
+   "q": "Why can too many exclamation marks lower your mark? [2]",
+   "model": "They make the register uncontrolled and the argument sound like a rant, so W4 and W1 suffer.",
+   "points": [
+    "uncontrolled register",
+    "weaker argument/style"
+   ]
+  },
+  {
+   "q": "What should the opening paragraph do in any form? [3]",
+   "model": "Address the audience in the right way, hook the reader, and state the issue and your position.",
+   "points": [
+    "address",
+    "hook",
+    "position"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,50 @@
+{
+  "id": "bus-r1-13",
+  "questions": [
+    {
+      "type": "mcq",
+      "q": "Checking quality standards throughout the production process is called:",
+      "options": [
+        "quality assurance",
+        "quality control",
+        "just-in-time",
+        "Kaizen"
+      ],
+      "answer": 0,
+      "why": "Quality control checks at the end; quality assurance checks at every stage."
+    },
+    {
+      "type": "mcq",
+      "q": "Which of these is NOT one of the syllabus methods of sustainable production?",
+      "options": [
+        "Using renewable energy",
+        "Recycling",
+        "Using environmentally friendly packaging",
+        "Increasing the size of the warehouse"
+      ],
+      "answer": 3,
+      "why": "The syllabus lists renewable energy, fewer resources/less waste, reusing, recycling, environmentally friendly products and environmentally friendly packaging."
+    },
+    {
+      "type": "mcq",
+      "q": "For which business is being close to customers usually the MOST important location factor?",
+      "options": [
+        "A steel works",
+        "A hairdresser",
+        "A cement factory",
+        "A gold mine"
+      ],
+      "answer": 1,
+      "why": "Service businesses that need personal contact must be near their customers; heavy industries locate near raw materials."
+    },
+    {
+      "type": "short",
+      "q": "State one disadvantage of a business becoming more sustainable.",
+      "model": "High initial costs, e.g. installing solar panels, which reduce cash and profit in the short term.",
+      "points": [
+        "high initial cost / higher cost per unit",
+        "effect on cash, profit or price"
+      ]
+    }
+  ]
+}

@@ -13,23 +13,23 @@
 {"f":"Outline how vaccination works","b":"Weakened pathogens or antigens are given; antigens stimulate lymphocytes to make antibodies; memory cells give long-term immunity."},
 {"f":"Role of memory cells","b":"On re-infection they cause a faster response with more antibodies, destroying the pathogen before illness."},
 {"f":"How does vaccinating many people control disease spread?","b":"Vaccinated people do not become ill or pass it on, so the pathogen has few hosts and cases fall."},
-{"f":"Define a drug","b":"Any substance taken into the body that modifies or affects chemical reactions in the body."},
-{"f":"How does antibiotic resistance develop?","b":"Antibiotics kill non-resistant bacteria; resistant ones survive and reproduce, passing on resistance. Use antibiotics only when essential."}
+{"f":"Antigen vs antibody","b":"Antigen: molecule with a specific shape on the pathogen. Antibody: protein made by lymphocytes that binds to a complementary antigen."},
+{"f":"Graph: antibodies after 1st and 2nd exposure","b":"Second exposure (or booster): faster rise, much higher concentration, lasts longer — because memory cells respond."}
 ],
 "gaps":[
 {"s":"A disease-causing organism is called a ___ .","a":["pathogen"]},
-{"s":"Antibiotics kill bacteria but do not affect ___ .","a":["viruses","virus"]},
+{"s":"A virus consists of genetic material surrounded by a protein ___ .","a":["coat"]},
 {"s":"Antibodies are made of ___ .","a":["protein","proteins"]},
 {"s":"Vaccination produces ___ cells that give long-term immunity.","a":["memory"]},
 {"s":"Cells that engulf pathogens by phagocytosis are called ___ .","a":["phagocytes","phagocyte"]},
 {"s":"Stomach acid kills pathogens because it contains ___ acid.","a":["hydrochloric"]},
-{"s":"An antibiotic-resistant strain of bacteria is called ___ .","a":["MRSA"]},
+{"s":"Antibodies are produced by white blood cells called ___ .","a":["lymphocytes","lymphocyte"]},
 {"s":"The sticky substance in the airways that traps pathogens is ___ .","a":["mucus"]}
 ],
 "short":[
 {"q":"State two ways in which the body prevents pathogens from entering. [2]","model":"The skin forms a barrier, and mucus and hairs in the nose trap pathogens in inhaled air.","points":["skin as a barrier","mucus / nose hairs trap pathogens (or stomach acid)"]},
-{"q":"Explain why antibiotics are not used to treat influenza. [2]","model":"Influenza is caused by a virus, and antibiotics kill bacteria but do not affect viruses.","points":["influenza is caused by a virus","antibiotics only work on bacteria"]},
+{"q":"State two ways a pathogen can be transmitted by direct contact or indirectly. [2]","model":"Directly through blood or other body fluids; indirectly from contaminated food, surfaces, animals or air.","points":["direct: blood / body fluids","indirect: contaminated surfaces / food / animals / air"]},
 {"q":"Describe how vaccination gives long-term immunity. [3]","model":"Weakened pathogens or antigens stimulate lymphocytes to make antibodies, and memory cells are produced that respond quickly if the pathogen returns.","points":["weakened pathogen / antigens put into body","lymphocytes produce antibodies","memory cells give long-term immunity"]},
-{"q":"Explain why using antibiotics only when essential limits the development of MRSA. [3]","model":"Each use of antibiotics selects for resistant bacteria, which survive and reproduce. Less use means fewer chances to select them, so resistance spreads more slowly.","points":["resistant bacteria survive antibiotics and reproduce","pass on resistance","less use gives less selection / slower spread"]},
+{"q":"Explain how vaccinating most of a population protects people who are not vaccinated. [3]","model":"Vaccinated people are immune, so they do not become ill or pass the pathogen on. The pathogen has few hosts to spread to, so unvaccinated people are less likely to meet it.","points":["vaccinated people do not become infected","so do not pass the pathogen on","fewer hosts / unvaccinated less likely to be exposed"]},
 {"q":"Explain why a specific antibody will not work against a different pathogen. [2]","model":"Each antibody has a shape complementary to one antigen, and a different pathogen has antigens of a different shape.","points":["antibody shape is complementary to a specific antigen","other pathogen's antigens have a different shape so do not fit"]}
 ]}

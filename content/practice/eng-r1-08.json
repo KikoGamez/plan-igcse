@@ -2,71 +2,71 @@
  "id": "eng-r1-08",
  "cards": [
   {
-   "f": "Paper 2 Section A: what is the task?",
-   "b": "Compulsory. Read two texts on one topic and write an argumentative or discursive letter, article or speech, 250-350 words."
+   "f": "Past-paper Section A: what is the task?",
+   "b": "Compulsory. Read one or two texts on an issue and write a speech, letter or article that evaluates their ideas and gives your view, 250–350 words."
   },
   {
-   "f": "Marks for Section A?",
-   "b": "40 marks: 15 reading + 25 writing."
+   "f": "Past-paper Section A marks?",
+   "b": "40 = 15 reading + 25 writing."
   },
   {
-   "f": "Which two bullet points are always asked?",
-   "b": "Evaluate the ideas in both texts, and give your own views."
+   "f": "June 2027 Section A marks?",
+   "b": "1(a) 5 (evaluate an attitude) + 1(b) 35 (10 reading + 25 writing)."
   },
   {
-   "f": "What does 'evaluate' mean?",
+   "f": "Which two bullet points are usually asked?",
+   "b": "Evaluate the ideas in the text(s), and give your own views based on what you have read."
+  },
+  {
+   "f": "What does ‘evaluate’ mean?",
    "b": "Judge how strong, fair, reliable or convincing an idea is, not just report it."
   },
   {
-   "f": "Reporting vs evaluating example?",
-   "b": "Report: 'Text A says homework helps.' Evaluate: 'Text A's only evidence is one teacher's experience, so it is weak.'"
+   "f": "Five evaluation questions?",
+   "b": "Evidence? Who is speaking / bias? Tone exaggerated? Applies to everyone? Supported or contradicted by the other text?"
   },
   {
-   "f": "Four evaluation questions to ask?",
-   "b": "What evidence? Is the writer biased? Is it exaggerated or one-sided? Does it apply to everyone?"
+   "f": "What is an implicit idea?",
+   "b": "Something the writer suggests or assumes without stating it (R2)."
   },
   {
-   "f": "Top reading level?",
-   "b": "Evaluates ideas from both texts thoroughly, reads between lines, combines ideas into a developed argument."
+   "f": "Top reading level (13–15)?",
+   "b": "Successful evaluation of explicit and implicit ideas, absorbed into a developed, sophisticated argument."
+  },
+  {
+   "f": "Middle reading level (7–9)?",
+   "b": "Begins to evaluate, mostly explicit ideas."
   },
   {
    "f": "What caps the reading mark?",
-   "b": "Summarising Text A then Text B with no judgement."
+   "b": "Summarising Text A then Text B with no judgement, or copying."
   },
   {
-   "f": "Opening paragraph should contain?",
-   "b": "Address the audience, state the issue and your overall position."
+   "f": "Margin code for annotating?",
+   "b": "+ strong · – weak · ? bias/assumption · ↔ link · ! implicit idea."
   },
   {
-   "f": "Structure of the answer?",
-   "b": "Opening, body 1 (ideas evaluated), body 2 (opposing ideas evaluated), body 3 (own view), conclusion."
+   "f": "How to organise body paragraphs?",
+   "b": "By themes that combine both texts, not Text A then Text B."
   },
   {
-   "f": "Register for a letter to a headteacher?",
-   "b": "Formal, polite. 'Dear Ms...' and 'Yours sincerely'."
+   "f": "2027 1(a): method?",
+   "b": "Attitude adjective in own words + short detail + how the words show it; 2–3 aspects."
   },
   {
-   "f": "Register for a speech?",
-   "b": "Direct and persuasive: 'you', 'we', rhetorical questions."
-  },
-  {
-   "f": "Register for a school magazine article?",
-   "b": "Semi-formal, lively, with a headline and engaging opening."
+   "f": "2027 1(a) bands?",
+   "b": "4–5 clear understanding with support · 2–3 some · 1 limited."
   },
   {
    "f": "Useful evaluative phrase?",
-   "b": "'The writer claims..., yet offers little evidence...'."
-  },
-  {
-   "f": "Why must you use both texts?",
-   "b": "Using only one text limits the reading mark."
+   "b": "‘This sounds persuasive until you notice that…’"
   }
  ],
  "gaps": [
   {
-   "s": "Paper 2 Section A is worth ___ marks.",
+   "s": "In past papers, Section A reading is out of ___.",
    "a": [
-    "40"
+    "15"
    ]
   },
   {
@@ -76,41 +76,42 @@
    ]
   },
   {
-   "s": "A writer who may have a one-sided motive may be ___.",
+   "s": "A writer with a personal interest in the outcome may be ___.",
    "a": [
     "biased",
     "bias"
    ]
   },
   {
-   "s": "A letter to a headteacher should end with 'Yours ___'.",
-   "a": [
-    "sincerely"
-   ]
-  },
-  {
-   "s": "Section A asks for 250 to ___ words.",
+   "s": "Section A asks for about 250 to ___ words.",
    "a": [
     "350"
    ]
   },
   {
-   "s": "Reading marks for Section A are out of ___.",
+   "s": "Past-paper Section A texts total 650 to ___ words.",
    "a": [
-    "15"
+    "750"
    ]
   },
   {
-   "s": "Section A is based on ___ texts.",
+   "s": "From 2027, Question 1(a) is worth ___ marks.",
    "a": [
-    "2",
-    "two"
+    "5",
+    "five"
    ]
   },
   {
-   "s": "Writing marks for Section A are out of ___.",
+   "s": "From 2027, 1(b) reading is out of ___.",
    "a": [
-    "25"
+    "10",
+    "ten"
+   ]
+  },
+  {
+   "s": "Something suggested but not stated is an ___ idea.",
+   "a": [
+    "implicit"
    ]
   }
  ],
@@ -128,32 +129,32 @@
    "model": "Is there enough evidence? Could the writer be biased?",
    "points": [
     "Evidence",
-    "Bias/exaggeration/applicability"
+    "Bias/exaggeration/scope"
    ]
   },
   {
-   "q": "What should the opening paragraph include? [3]",
-   "model": "Address the audience, state the issue and give your overall position.",
+   "q": "Why should you organise paragraphs by theme? [2]",
+   "model": "It makes you compare the texts directly, which produces evaluation and an argument rather than two summaries.",
    "points": [
-    "Address audience",
-    "State issue",
-    "Overall position"
+    "comparison",
+    "argument not summary"
    ]
   },
   {
-   "q": "Why is a clear overall position important? [2]",
-   "model": "It gives the answer a focused argument, and avoids changing position without explanation.",
+   "q": "What must a 2027 1(a) answer include? [3]",
+   "model": "An attitude named in your own words, details from the extract, and comment on how the words show the attitude.",
    "points": [
-    "Focused argument",
-    "Consistency"
+    "attitude own words",
+    "details",
+    "how language shows it"
    ]
   },
   {
-   "q": "Why does summarising each text in turn limit marks? [2]",
-   "model": "It shows no judgement. Top levels need evaluation and a developed argument.",
+   "q": "Why does using only one text limit the mark? [2]",
+   "model": "The task asks you to evaluate both texts; ignoring one leaves out ideas and comparison, so the reading mark is limited.",
    "points": [
-    "No evaluation",
-    "Middle level cap"
+    "task requires both",
+    "less range / no comparison"
    ]
   }
  ]

@@ -2,163 +2,157 @@
  "id": "fr-r1-09",
  "cards": [
   {
-   "f": "CAGE checklist",
-   "b": "Conjugation, Agreement, Gender, Extras (accents, negatives, missing words)."
+   "f": "Paper 4 Writing: time, marks, tasks",
+   "b": "1 hour · 45 marks · 25% · Q1 form (5) + Q2 80–90 words (12) + Q3 130–140 words (28)."
   },
   {
-   "f": "Writing method",
-   "b": "Read twice, underline bullets and tenses, plan, write one paragraph per bullet, check, count."
+   "f": "Q1 form-filling",
+   "b": "5 gaps, single words or short phrases in French, 1 mark each, marked for communication."
   },
   {
-   "f": "Long task length",
-   "b": "130–150 words, about 30–35 words per bullet for four bullets."
+   "f": "Q1: when is a misspelt word refused?",
+   "b": "When it looks or sounds like a different word with another meaning; otherwise tolerated if a French speaker would understand."
   },
   {
-   "f": "Informal email opening and closing",
-   "b": "Salut Marie ! / Cher Paul, … À bientôt ! Grosses bises. Use tu."
+   "f": "Q2 directed writing",
+   "b": "About 80–90 words, 5 bullet points, familiar everyday topic, 12 marks on one overall grid."
   },
   {
-   "f": "Formal email opening and closing",
-   "b": "Madame, Monsieur, … Cordialement or Je vous prie d'agréer… Use vous."
+   "f": "Q2 top band (10–12)",
+   "b": "All tasks in required detail, relevant information and opinions, meaning clear, simple connectors used with range."
   },
   {
-   "f": "Formal first line",
-   "b": "Je vous écris pour…"
+   "f": "Q3 choice",
+   "b": "(a) email/letter or (b) article/blog · about 130–140 words · 5 bullet points · 28 marks."
   },
   {
-   "f": "Informal first line",
-   "b": "Merci pour ton message."
+   "f": "Q3 marking",
+   "b": "Task completion /10 + Range /10 + Accuracy /8."
   },
   {
-   "f": "Range toolkit: connectives",
-   "b": "d'abord, ensuite, puis, enfin, cependant, par contre, donc, en plus."
+   "f": "Q3 Range 9–10",
+   "b": "Frequent extended, well-linked sentences; wide range of simple and complex syllabus structures; varied sentence length; wide vocabulary."
   },
   {
-   "f": "Range toolkit: reasons",
-   "b": "parce que, car, puisque, comme."
+   "f": "What happens to text unrelated to the bullets?",
+   "b": "It is disregarded. Misunderstanding the question caps Range at 4."
   },
   {
-   "f": "Structure: après avoir / après être",
-   "b": "après avoir mangé, après être arrivé(e)."
+   "f": "Words per bullet",
+   "b": "Q2 ≈ 17 words per bullet; Q3 ≈ 27 words per bullet."
   },
   {
-   "f": "Biggest Writing mistake",
-   "b": "Missing a bullet point."
+   "f": "CAGE check",
+   "b": "Conjugation, Agreement, Gender, Extras (accents, ne… pas, de after negatives, missing words)."
   },
   {
-   "f": "a / à, ou / où",
-   "b": "a = has, à = to; ou = or, où = where."
+   "f": "Informal vs formal opening",
+   "b": "Salut / Cher, Chère… (tu) vs Madame, Monsieur, (vous) · Je vous écris pour…"
   },
   {
-   "f": "Translate: Tengo que…",
-   "b": "Je dois… (not J'ai que)."
+   "f": "What does an article/blog need?",
+   "b": "A title, first-person experience, and a closing question or remark to the readers (Et vous, qu'en pensez-vous ?)."
   },
   {
-   "f": "Translate: Me gusta",
-   "b": "J'aime."
+   "f": "Three complex structures for Q3",
+   "b": "après avoir + participle · en + -ant · si + présent → futur / si + imparfait → conditionnel (also ce qui/ce que, venir de, pour + inf.)."
   },
   {
-   "f": "Don't mix…",
-   "b": "tu and vous in the same email."
+   "f": "Suggested timing",
+   "b": "Q1 5 min · Q2 20 min · Q3 30 min · check 5 min."
   }
  ],
  "gaps": [
   {
-   "s": "In a formal email use ___ , not tu.",
+   "s": "Q2 asks for about 80–___ words.",
    "a": [
-    "vous"
+    "90"
    ]
   },
   {
-   "s": "CAGE: the G stands for ___ .",
+   "s": "Q3 asks for about 130–___ words.",
    "a": [
-    "gender"
+    "140"
    ]
   },
   {
-   "s": "Missing a bullet point caps the ___ mark.",
+   "s": "Q3 Accuracy is marked out of ___ .",
    "a": [
-    "communication"
+    "8",
+    "eight",
+    "huit"
    ]
   },
   {
-   "s": "Je suis allée en Bretagne: allée agrees with a ___ writer.",
+   "s": "Paper 4 is out of ___ marks.",
    "a": [
-    "female",
-    "feminine",
-    "girl",
-    "woman"
+    "45"
    ]
   },
   {
-   "s": "Ou means or and ___ means where.",
+   "s": "___ avoir mangé, je suis sorti. (After having eaten)",
    "a": [
-    "où",
-    "ou"
+    "Après",
+    "après"
    ]
   },
   {
-   "s": "Formal email opening: Madame, ___ .",
+   "s": "Je ___ de finir mes devoirs. (I have just finished)",
    "a": [
-    "Monsieur"
+    "viens"
    ]
   },
   {
-   "s": "Informal closing: ___ bises.",
+   "s": "Si j'avais le temps, je ___ (voyager, conditionnel).",
    "a": [
-    "Grosses",
-    "grosses",
-    "Bises"
+    "voyagerais"
    ]
   },
   {
-   "s": "The long task has about ___ to 150 words (lower figure).",
+   "s": "Ce ___ m'a plu, c'était la musique.",
    "a": [
-    "130"
+    "qui"
    ]
   }
  ],
  "short": [
   {
-   "q": "Write a short email (3 sentences) to a friend about last weekend. [3]",
-   "model": "Salut Léa ! Samedi, je suis allée au cinéma avec ma cousine. Nous avons mangé une pizza. Le week-end prochain, je vais rester à la maison.",
+   "q": "A Q3 bullet says « Qu'est-ce que vous avez fait pour aider votre ami(e) ? » Which tense do you need? Write one sentence. [2]",
+   "model": "Past (passé composé): J'ai expliqué les exercices de maths à mon ami et nous avons révisé ensemble.",
    "points": [
-    "Past events with correct auxiliary (1)",
-    "Who/what covered (1)",
-    "Future plan (1)"
+    "passé composé identified (1)",
+    "correct sentence answering the bullet (1)"
    ]
   },
   {
-   "q": "Explain the CAGE checking method. [2]",
-   "model": "Check Conjugation, Agreement, Gender and Extras (accents, negatives) after writing.",
+   "q": "Join the two sentences with a structure that earns range: « J'ai fini mes devoirs. Je suis allé au parc. » [1]",
+   "model": "Après avoir fini mes devoirs, je suis allé au parc.",
    "points": [
-    "Letters named correctly (1)",
-    "Meaning of each (1)"
+    "après avoir + past participle, correct (1)"
    ]
   },
   {
-   "q": "Correct: (a) J'ai que faire mes devoirs. (b) Je suis allé à la plage avec mes amis; il fait beau. [2]",
-   "model": "(a) Je dois faire mes devoirs. (b) Il faisait beau (imparfait for description).",
+   "q": "Write the opening and closing of (a) an email to a friend and (b) a formal letter to a hotel. [2]",
+   "model": "(a) Salut Paul ! … À bientôt ! Bises (b) Madame, Monsieur, Je vous écris pour… Cordialement / Je vous prie d'agréer mes salutations distinguées.",
    "points": [
-    "Je dois (1)",
-    "faisait (1)"
+    "informal opening and closing (1)",
+    "formal opening and closing (1)"
    ]
   },
   {
-   "q": "Give three features of a high-scoring long task. [3]",
-   "model": "Every bullet covered, three time frames, opinions with reasons and connectives, accurate.",
+   "q": "Q1 asks « Un sport que vous aimez » and the example is « le tennis ». Give two answers that score and one that would be refused, with the reason. [3]",
+   "model": "Score: la natation; le foot. Refused: le tennis (repeats the example) or la piscine (a place, not a sport).",
    "points": [
-    "All bullets covered (1)",
-    "Three time frames with opinions (1)",
-    "Accurate grammar with connectives (1)"
+    "two valid sports (2)",
+    "a refused answer with reason (1)"
    ]
   },
   {
-   "q": "Why shouldn't you memorise one perfect paragraph? [2]",
-   "model": "It may not answer the actual task, so bullets are missed.",
+   "q": "You have written 190 words for Q3. Why is that a problem? [2]",
+   "model": "The task asks for about 130–140 words; extra length takes time from checking and adds errors that lower accuracy, and extra material unrelated to the bullets is ignored.",
    "points": [
-    "It might not match the question (1)",
-    "Missing bullets lose communication marks (1)"
+    "more errors / less checking time (1)",
+    "no extra credit, unrelated material disregarded (1)"
    ]
   }
  ]

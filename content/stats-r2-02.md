@@ -1,63 +1,56 @@
-# Past paper · Paper 1 timed (2/2)
+# Past paper · Paper 1H timed (2/2)
 
-> **Goal:** Finish the Paper 1 you started last session in the remaining 45 minutes of exam time, then use the last 15 minutes to check your answers the way you will in the real exam.
+> **Goal:** Finish the Paper 1H you started last session in the remaining 30 minutes of exam time, then use 15 minutes to check your answers the way you will in the real exam, and 15 minutes to try any starred questions.
 
 ## Before you start
 
-- **Paper:** the same Pearson Edexcel International GCSE Statistics (4ST1) Paper 1 you started in Part 1, with the line marking where you stopped at 60 minutes. The mark scheme stays closed until next session.
-- **Timer:** 45 minutes for the paper, then 15 minutes for checking.
-- **Calculator** (scientific, normal mode), black pen, pencil, ruler, protractor, compasses, eraser.
+- **Paper:** the same Pearson Edexcel GCSE Statistics **1ST0/1H** you started in Part 1, with the line marking where you stopped at 60 minutes. The mark scheme stays closed until next session.
+- **Timer:** 30 minutes for the paper, then 15 minutes for checking, then 15 minutes for starred questions.
+- **Calculator** (normal mode), black pen, pencil, ruler, protractor, compasses, eraser.
 - **Conditions:** no notes, no phone, quiet desk. Do not look back at notes from the last session.
 
 ## Exam format reminder
 
-- Paper 1 and Paper 2: **1 hour 45 minutes each**, **50% each**, calculator allowed, all questions compulsory, written on the question paper.
-- Questions are a mixture of short items and longer structured questions on a single context. Later questions are usually longer and more demanding, so the last 45 minutes often carries a large share of the marks.
-- Pace: about 1 minute per mark (check the total on the cover). The final 45 minutes should cover the remaining ~43% of the marks.
+- Paper 1 and Paper 2: **1 hour 30 minutes each**, **80 marks each**, **50% each**, calculator allowed, all questions compulsory, written on the question paper. Formulae sheet on page 2.
+- Later questions are usually longer and more demanding, so the last 30 minutes often carries about a third of the marks (≈ 27 marks).
+- Remember: parts on index numbers and rates of change are not in your mock — skip them.
 
 ## How to do it
 
 1. **0–1 min** – Re-read your note from Part 1: which question you reached and any starred questions.
-2. **1–45 min** – Continue from where you stopped. Keep to your minutes-per-mark rate.
- - If you reach the end with time left, go back to starred questions.
- - For long questions, read the whole question first: later parts often tell you what earlier answers should look like (e.g. "Show that the mean is 22.4").
-3. **At 45 minutes** – Stop writing new answers. Write "105 min" under your last line. This is the end of the real exam time.
-4. **45–60 min – Checking (outside exam time, but practise the habit):**
- - Reread every question: did you answer what was asked (units, accuracy, "give a reason", "in context")?
- - Check every calculation quickly by a second method or estimate (e.g. is the mean between the smallest and largest values? Is rs between −1 and 1? Do pie chart angles add to 360°?).
- - Check graphs: labels, scales, plotting positions, lines through the mean point.
- - Complete any starred questions you skipped, in a different colour so you can see what you did after time.
-5. Write a quick self-estimate of your score out of the total; you will compare it with the real mark next session.
+2. **1–30 min** – Continue from where you stopped. Same rules: about 1.1 minutes per mark, star and move on if stuck for 2 minutes, show all working.
+3. **At 30 minutes** – Stop writing in pen. This is the end of the real exam time. Write "END" and the time.
+4. **30–45 min – Check.** In a **different colour**, go through the whole paper:
+ - Have you answered every part? Look for parts on the following page.
+ - Do your answers make sense? Probabilities between 0 and 1; rs and PMCC between −1 and +1; standardised scores usually between −3 and 3; frequencies whole numbers.
+ - Units and context in every interpretation.
+ - Re-check one calculation per page with the calculator.
+5. **45–60 min – Starred questions.** Still in the different colour (so they don't count in your timed score), attempt every starred or blank question.
 
 ## Exam technique for this paper
 
-- **Long context questions** (10–15 marks) often run: calculate → draw → interpret → evaluate. Do not skip the interpretation parts — they are often the easiest marks.
-- **"Show that" parts:** write the calculation in full and give the answer to more figures than the value shown.
-- **Using a given value:** if you can't do part (a), use the value given in part (b) or a sensible value and carry on — later marks are still available.
-- **Comparisons:** two statements, one about location (mean or median), one about spread (standard deviation, IQR or range), each with figures and context.
-- **Interpreting coefficients:** say the strength and direction, then put it into words for this context.
-- **Reliability comments:** sample size (larger is more reliable), interpolation vs extrapolation, strength of correlation, whether the sample is random/representative.
-- **Probability:** show the multiplication along branches and the addition of paths; give exact fractions or decimals, not ratios.
-- **Don't leave blanks:** a method attempt may earn M1 even if you can't finish.
+- **The last questions** are often long contexts mixing several topics: e.g. a scatter diagram with Spearman's and a regression line, or a control chart, or a binomial model compared with observed data. Read the whole question first.
+- **"Explain" / "Give a reason"** questions are 1 mark each: one specific sentence in context beats three vague ones.
+- **Show that** questions: write every step so that the given answer appears at the end.
+- **Binomial:** write the distribution, e.g. "X ~ B(8, 0.1)", then the calculation; for "at least one" use 1 − P(X = 0).
+- **Normal:** draw a quick sketch of the curve and mark μ, μ ± σ, μ ± 2σ before using 68% / 95%.
+- **Control charts:** state the action clearly — "continue", "take another sample", or "stop and reset the machine".
 
 ## Checklist while marking
 
-Next session you will mark with the official mark scheme. Before you leave today, record:
-- The question you reached at exactly 105 minutes.
-- Any questions you changed during checking (and whether the change was an improvement — you'll find out next session).
-- Topics that felt hard or slow. Put these on the list for session 4 (*Weak topics and formulae*).
-- Your estimated score, to compare with the real one.
+Before closing the paper today, write at the top:
+- Your estimated mark out of the adjusted total, and how confident you are.
+- Which questions you think you lost marks on, and why (time, didn't know, misread).
+- Next session you will compare this estimate with the real mark — a good check of how well you judge your own answers.
 
 ## Quick-fire revision
 
-- Data types: qualitative/quantitative; discrete/continuous; primary/secondary.
-- Sampling: random (sampling frame + random numbers), stratified (proportional), systematic (every kth), quota (not random).
-- Comparative pie charts: r₂ = r₁ × √(n₂ ÷ n₁).
-- Histogram: area = frequency; frequency = frequency density × width.
-- Positive skew: Q₃ − Q₂ > Q₂ − Q₁; mean > median > mode.
-- Line of best fit through (x̄, ȳ); y = a + bx; interpret a (value when x = 0) and b (change in y per unit of x).
-- Spearman's: rank both the same way; Σd²; rs = 1 − 6Σd² ÷ (n(n² − 1)).
-- 4-point moving average for quarterly data, plotted halfway between the 2nd and 3rd quarters it covers.
-- Crude rate = events ÷ population × 1000; standardised rate = Σ(group rate × standard %) ÷ 100.
-- Weighted index = Σ(index × weight) ÷ Σweights.
-- Expected frequency = probability × number of trials.
+- Cumulative frequency: plot at upper class boundaries; read at n/4, n/2, 3n/4.
+- Box plot: min, Q₁, median, Q₃, max on a scale; mark outliers with a cross.
+- Skew: positive if mean > median > mode or Q₃ − Q₂ > Q₂ − Q₁.
+- Histogram: area = frequency; frequency = frequency density × class width.
+- Choropleth: shade by the key; describe where values are high/low.
+- Line of best fit through (x̄, ȳ); y = a + bx; interpret a and b in context; extrapolation is unreliable.
+- 4-point moving average for quarterly data; plotted between the 2nd and 3rd quarters it covers.
+- Control chart: warning lines target ± 2σ, action lines target ± 3σ (σ of the sample means).
+- Relative risk = risk in group A ÷ risk in group B.

@@ -47,7 +47,9 @@ Formula triangle: m on top, n and M underneath.
 
 **Limiting reactant *(Supp)*:** work out the moles of each reactant, divide each by its number in the equation; the smaller answer is the limiting reactant. Use the limiting reactant to calculate the products.
 
-*Not in 0973:* concentrations in mol / dm³, titration calculations, empirical formulae, percentage yield, percentage purity and percentage composition. Do not learn them for this exam.
+*Concentration:* c = n ÷ V (mol/dm³, V in dm³) has been asked in real Paper 4 questions (0654/41/M/J/20, 0654/42/O/N/23), so learn it.
+
+*Not in 0973:* titration calculations, empirical formulae, percentage yield, percentage purity and percentage composition. Do not learn them for this exam.
 
 ## Energetics (C5)
 

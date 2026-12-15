@@ -324,7 +324,7 @@ $('goToday').addEventListener('click',()=>go(days.some(d=>d.k===todayK)?todayK:d
 
 /* ----- Subjects view ----- */
 function renderSubjects(){
-  $('subjects').innerHTML=(ORDER.some(k=>BASE9.includes(k))?`<p class="tip" style="grid-column:1/-1;margin:0 0 .4rem"><a href="${BASE}master.html" style="font-weight:700;color:var(--ink)">📘 ${LANG==='es'?'Documento maestro: todos los apuntes, fórmulas y fechas':'Master document: all notes, formulae and dates'} →</a></p>`:'')+ORDER.map(k=>{const s=S[k];
+  $('subjects').innerHTML=(ORDER.some(k=>BASE9.includes(k))?`<p class="tip" style="grid-column:1/-1;margin:0 0 .4rem"><a href="${BASE}master.html" style="font-weight:700;color:var(--ink)">📘 ${LANG==='es'?'Apuntes de repaso: resumen de cada tema, past papers y hoja de fórmulas':'Revision notes: every topic condensed, past-paper questions and formula sheet'} →</a> · <a href="${BASE}IGCSE-Revision-Notes.pdf" style="color:var(--ink)">PDF</a></p>`:'')+ORDER.map(k=>{const s=S[k];
     const row=(key,i,t)=>{const id=key==='r1'?rid(k,i):r2id(k,i);const ok=!!done[id];const q=quiz[id];const d=slotDate[id];
       return `<li class="${ok?'ok':''}"><a href="${BASE}session.html?id=${id}${d?'&d='+d:''}&lang=${LANG}"><span class="n">${ok?'✓':String(i+1).padStart(2,'0')}</span><span>${esc(t[0])}</span>${q?`<span class="qb ${level(q.p)}">${q.p}%</span>`:'<span></span>'}</a>${key==='r1'?`<button type="button" class="prc" data-practice="${id}" data-title="${esc(t[0])}" aria-label="${LANG==='es'?'Practicar':'Practice'}: ${esc(t[0])}">🃏</button>`:''}</li>`};
     const all=[...s.r1.map((t,i)=>rid(k,i)),...s.r2.map((t,i)=>r2id(k,i))];

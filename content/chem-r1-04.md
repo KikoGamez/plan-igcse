@@ -13,7 +13,9 @@
 - *Supplement:* use the molar gas volume, taken as 24 dm³ at room temperature and pressure, r.t.p., in calculations involving gases.
 - *Supplement:* calculate stoichiometric reacting masses, limiting reactants, volumes of gases at r.t.p., including conversion between cm³ and dm³.
 
-*Not in 0973 (separate Chemistry 0620 only):* concentrations in mol/dm³, titration calculations, empirical formulae, percentage yield, percentage purity and percentage composition. Limiting reactants are practised in the next session.
+*Concentration:* c = n ÷ V (mol/dm³, V in dm³) has been asked in real Paper 4 questions (0654/41/M/J/20, 0654/42/O/N/23), so learn it.
+
+*Not in 0973 (separate Chemistry 0620 only):* titration calculations, empirical formulae, percentage yield, percentage purity and percentage composition. Limiting reactants are practised in the next session.
 
 ## Notes
 

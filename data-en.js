@@ -18,12 +18,12 @@ DATA.T={
  revT:'Weekly review',revD:'Flashcards for the whole week + 10 mixed questions. Update the error log.',
  freeT:'Free review',freeD:'Unfinished or weakest topics.',
  stats:(t,d,r1,r2)=>[[t+' h','of study in total'],[d+' days','from 16 Nov to the last mock'],[r1+' h','Round 1: whole syllabus'],[r2+' h','Round 2 and mock period']],
- routeAria:'Phases: Round 1 from 16 Nov to 30 Dec, Round 2 from 31 Dec to 8 Jan, then the mock period from 9 January: revision around each exam, mocks 13–22 January',
- r1Label:'ROUND 1 · whole syllabus',r1Sub:'16 Nov → 30 Dec · ',r2Label:'ROUND 2 · past papers',r2Sub:'31 Dec → 8 Jan',sprint:'mock period',holidays:'22 Dec · holidays: 4 h/day',examL:'13 Jan · MOCKS',todayL:'TODAY',
+ routeAria:'Phases: Round 1 from 16 Nov to 30 Dec, Round 2 from 31 Dec to 8 Jan, from 30 December topic revision and each exam’s past papers; mocks 13–22 January',
+ r1Label:'ROUND 1 · whole syllabus',r1Sub:'16 Nov → 29 Dec · ',r2Label:'ROUND 2 · past papers',r2Sub:'31 Dec → 8 Jan',sprint:'revision and mocks',holidays:'22 Dec · holidays: 4 h/day',examL:'13 Jan · MOCKS',todayL:'TODAY',
  mixName:'Review / kick-off',examLegend:'mock exam',restLegend:'day off',
  weeklyAria:'Hours per week stacked by subject',review:'Review',weekStart:'week starting…',
  subjAria:'Hours per subject in each round',r1:'Round 1',r2s:'Round 2 and mock period',hours:'hours',off:'off',
- PH:{r1:'Round 1',r2:'Round 2',f:'Final sprint',m:'Mock period'},kick:'Kick-off',rev:'Review',moved:'rescheduled',
+ PH:{r1:'Round 1',r2:'Round 2',f:'Final sprint',m:'Revision and mocks'},kick:'Kick-off',rev:'Review',moved:'rescheduled',
  dayOff:'Day off.',xmas:'Merry Christmas.',ny:'Happy New Year.',week:'Week',
  todayLabel:'Today',firstDay:'First day',todayOff:'Today is a day off.',finished:'The plan is finished. Good luck in the mocks!',tomorrow:'Tomorrow',
  CF:{q1:'Have you completed this session?',q0:'Do you want to mark it as not done?',y1:'Yes, completed',y0:'Yes, untick it',n:'Not yet'},
@@ -106,7 +106,7 @@ DATA.METHOD=`
 </div>
 
 <h3 class="m-h">The last days</h3>
-<div class="panel"><ul class="m-steps"><li><b>From 9 January (mock period):</b> the plan follows the official mock timetable. Each exam gets its sessions in the days before it: condensed notes, timed practice and a final review the day before. Nothing new.</li><li><b>The night before:</b> get your equipment ready (black pens, pencil, rubber, ruler, compasses, protractor, calculator with batteries), check the timetable and go to bed early.</li><li><b>In the exam:</b> read every question, start with what you know, watch the clock (about 1 minute per mark) and leave 5 minutes to check.</li></ul></div>
+<div class="panel"><ul class="m-steps"><li><b>From 30 December:</b> a second pass over the syllabus, two topics per session, for the subjects whose mocks come first. Each mock’s past papers go in the week before it, and the day before each mock you revise that subject.</li><li><b>The night before:</b> get your equipment ready (black pens, pencil, rubber, ruler, compasses, protractor, calculator with batteries), check the timetable and go to bed early.</li><li><b>In the exam:</b> read every question, start with what you know, watch the clock (about 1 minute per mark) and leave 5 minutes to check.</li></ul></div>
 `;
 DATA.T.nav.ajustes='Settings';DATA.T.navSub.ajustes='Study hours';
 DATA.T.views.ajustes=['Settings','Study hours','Choose how many hours to study each day. When you regenerate, everything still to do (overdue included) is spread from today with the new hours; what is done stays done.'];

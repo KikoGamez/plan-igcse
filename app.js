@@ -151,71 +151,81 @@ days.forEach(x=>x.slots.forEach(s=>{const e=s.id&&byId[s.id];if(e){s.t=e[0];s.dt
 /* Round 1 topics that did not fit stay visible as "not placed" (the dashboard counts them) */
 ORDER.forEach(k=>{while(R1.q[k].length){const [t,dt,id]=R1.q[k].shift();leftover.push({s:k,t,dt,id})}});
 days.forEach(x=>x.slots.forEach(s=>{if(s.id==='weekly-review'){s.topics=days.filter(y=>y.d<=x.d&&y.d>add(x.d,-7)).flatMap(y=>y.slots.filter(z=>z.id&&/-r1-/.test(z.id)).map(z=>z.id)).join(',')}}));
-/* ----- Mock period: from the end of Round 2 to the last mock, revision is planned around the official mock timetable ----- */
-const MKEY='igcse-mocktt-v1',SCI=['bio','chem','phys'],ESL=LANG==='es';
+/* ----- Mock period (official mock timetable). Round 1 stays as it was. From the first day after Round 1:
+   - topic-by-topic revision (two topics per session) of the subjects with the nearest exams,
+   - the Round 2 past papers, each one in the week before its own exam (no separate "mark scheme" hours),
+   - usual study hours, nothing after the last mock. Days before FIX are never changed. ----- */
+const MKEY='igcse-mocktt-v1',SCI=['bio','chem','phys'],ESL=LANG==='es',FIX='2026-12-20';
 const MOCKS=(()=>{let v=null;try{v=window.IGVIEW?window.IGVIEW[MKEY]:JSON.parse(localStorage.getItem(MKEY)||'null')}catch(e){}return v&&Array.isArray(v.list)&&v.list.length?v.list:(DATA.MOCKS||[])})();
 const mkHas=k=>k==='sci'?SCI.some(s=>ORDER.includes(s)):k==='lit'?ORDER.includes('eng'):k==='soc'?ORDER.includes('spa'):ORDER.includes(k);
 const MK=MOCKS.filter(e=>e&&/^\d{4}-\d\d-\d\d$/.test(e.d)&&/^\d\d:\d\d$/.test(e.t)&&mkHas(e.k)).map(e=>Object.assign({},e,{m:+e.m||60})).sort((a,b)=>(a.d+a.t).localeCompare(b.d+b.t));
 const hm=(t,m)=>{const [h,mi]=t.split(':').map(Number),x=h*60+mi+m;return pad2(Math.floor(x/60))+':'+pad2(x%60)};
 const durT=m=>m>=60?`${Math.floor(m/60)} h${m%60?' '+(m%60)+' min':''}`:`${m} min`;
+/* Round 2 sessions that are not planned any more: marking-only hours, the French speaking (not in the mock) and second papers, so that past papers stay few */
+const R2DROP=new Set(['math-r2-03','math-r2-06','stats-r2-03','bio-r2-03','chem-r2-03','phys-r2-03','bus-r2-02','bus-r2-04','eng-r2-02','eng-r2-03','eng-r2-04','eng-r2-05','fr-r2-04','phys-r2-01','phys-r2-02','spa-r2-02']);
+/* Which past papers prepare which exam (0 = the subject's first mock, 1 = its second) */
+const PG={math:[[['math-r2-01','math-r2-02'],0],[['math-r2-04','math-r2-05'],1]],stats:[[['stats-r2-01','stats-r2-02'],0]],bio:[[['bio-r2-01','bio-r2-02'],0]],
+  chem:[[['chem-r2-02'],0],[['chem-r2-01'],1]],bus:[[['bus-r2-01'],0],[['bus-r2-03'],1]],eng:[[['eng-r2-01'],0]],fr:[[['fr-r2-01'],0],[['fr-r2-03'],0]],spa:[[['spa-r2-01'],0]]};
 let FIRST=null,LAST=null,MS=null;
 if(MK.length){FIRST=MK[0].d;LAST=MK[MK.length-1].d;
-  const fi=days.findIndex(x=>x.phase==='f');MS=fi>=0?days[fi].k:iso(add(pd(days[days.length-1].k),1));
-  const lim=iso(add(pd(FIRST),-2)),tk=(()=>{const d=new Date();return `${d.getFullYear()}-${pad2(d.getMonth()+1)}-${pad2(d.getDate())}`})();
-  if(MS>lim)MS=lim<tk?tk:lim;if(MS<days[0].k)MS=days[0].k;
+  const st=days.find(x=>x.phase!=='r1'||x.slots.some(s=>s.id&&/-r2-\d\d$/.test(s.id)));MS=st?st.k:iso(add(pd(days[days.length-1].k),1));
+  const lim=iso(add(pd(FIRST),-3));if(MS>lim)MS=lim;if(MS<FIX)MS=FIX;if(MS<days[0].k)MS=days[0].k;
   const cut=days.filter(x=>x.k>=MS);days.splice(days.length-cut.length);
-  cut.forEach(x=>x.slots.forEach(s=>{if(s.id&&/-r1-\d\d$/.test(s.id))leftover.push(s)}));
+  const fixed={};cut.forEach(x=>x.slots.forEach(s=>{if(s.id&&/-r1-\d\d$/.test(s.id))(fixed[x.k]=fixed[x.k]||[]).push(s)}));
+  const before=new Set(days.flatMap(x=>x.slots.map(s=>s.id)).filter(Boolean));
   let HS0={};try{HS0=window.IGVIEW?(window.IGVIEW['igcse-hours-v1']||{}):(JSON.parse(localStorage.getItem('igcse-hours-v1')||'{}')||{})}catch(e){}
   const R0=Object.assign({},PROF?PROF.rule:{wd:[2,2,2,2,2,4,4],hol:4,holFrom:'2026-12-22',holTo:'2027-01-10',xmasOff:true,half:true},(HS0.rules||[]).slice(-1)[0]||{});
-  /* Study hours in the mock period: holidays as set; school days and weekends get one hour more than usual; nothing after the last mock */
-  const mh=(k,d)=>{if(k>=LAST)return 0;if(R0.xmasOff&&(k==='2026-12-25'||k==='2027-01-01'))return 0;if(k>=R0.holFrom&&k<=R0.holTo)return +R0.hol||0;return Math.min(6,(+R0.wd[(d.getUTCDay()+6)%7]||0)+1)};
-  const TM={1:['16:00'],2:['16:00','17:15'],3:['16:00','17:15','18:30'],4:['10:00','11:15','16:00','17:15'],5:['10:00','11:15','12:30','16:00','17:15'],6:['10:00','11:15','12:30','16:00','17:15','18:30']};
-  const P=[],seen={};MK.forEach((e,ei)=>(e.k==='sci'?SCI.filter(s=>ORDER.includes(s)):[e.k]).forEach(k=>{const n=seen[k]=(seen[k]||0)+1,long=e.m>=90;
-    P.push({k,e,ei,got:0,need:({math:n===1?4:3,stats:3,bus:n===1?2:3,eng:3,fr:3,spa:3,lit:2,soc:2,bio:long?2:1,chem:long?2:1,phys:long?2:1})[k]||(long?3:2)})}));
-  const md=[];for(let d=pd(MS);iso(d)<=LAST;d=add(d,1)){const k=iso(d),ex=MK.filter(e=>e.d===k);let h=mh(k,d);if(ex.length)h=Math.min(h,3);md.push({d:new Date(d),k,h,phase:'m',slots:[],exams:ex})}
-  const stP=P.find(p=>p.k==='stats');
-  const edf=(a,b)=>(a.e.d+a.e.t).localeCompare(b.e.d+b.e.t)||(b.need-b.got)-(a.need-a.got)||a.ei-b.ei;
-  /* 1) The last study day before each exam keeps one session for it (final review).
-     2) The weekend just before Statistics is mainly Statistics, with some Science.
-     3) The other sessions go to the exam with the least time left for what it still needs (max 2 per subject a day). */
-  md.forEach(x=>{x.res=[];x.fo=[]});
-  P.forEach(p=>{const prev=md.filter(y=>y.k<p.e.d&&y.h>0);const y=prev[prev.length-1];if(y)y.res.push(p)});
-  md.forEach(y=>{y.res=y.res.sort(edf).slice(0,y.h);y.res.forEach(p=>p.got++);
-    if(stP&&[0,6].includes(y.d.getUTCDay())&&y.k<stP.e.d&&iso(add(y.d,3))>=stP.e.d){const n=Math.min(Math.ceil(y.h*.6),y.h-y.res.length);for(let i=0;i<n;i++){y.fo.push(stP);stP.got++}
-      if(!y.res.concat(y.fo).some(p=>SCI.includes(p.k))&&y.h>y.res.length+y.fo.length){const sp=P.filter(p=>SCI.includes(p.k)&&p.e.d>y.k).sort((a,b)=>a.e.d.localeCompare(b.e.d)||(b.need-b.got)-(a.need-a.got)||a.ei-b.ei)[0];if(sp){y.fo.push(sp);sp.got++}}}});
-  const cap=y=>y.h-y.res.length-y.fo.length;
-  md.forEach(x=>{const cnt={};x.res.concat(x.fo).forEach(p=>cnt[p.k]=(cnt[p.k]||0)+1);const fill=[];
-    for(let i=0;i<cap(x);i++){const open=P.filter(p=>p.e.d>x.k&&(cnt[p.k]||0)<2&&(p.k!=='soc'||iso(add(x.d,2))>=p.e.d));
-      const av=p=>md.filter(y=>y.k>=x.k&&y.k<p.e.d).reduce((a,y)=>a+cap(y),0)-i;
-      let c=open.filter(p=>p.got<p.need).map(p=>[p,(p.need-p.got)/Math.max(1,av(p))*(p.k==='soc'?.3:1)]).sort((a,b)=>b[1]-a[1]||edf(a[0],b[0]))[0];c=c?c[0]:open.filter(p=>p.k!=='soc').sort(edf)[0];
-      if(!c)break;c.got++;cnt[c.k]=(cnt[c.k]||0)+1;fill.push(c)}
-    x.slots=fill.concat(x.fo,x.res).map(p=>({p}))});
-  P.forEach(p=>{const ss=md.flatMap(x=>x.slots.filter(s=>s.p===p)),c=ss.length;
-    const ty=c===1?['final']:c===2?['notes','final']:c===3?['notes','paper','final']:['notes1','notes2',...Array(c-3).fill('paper'),'final'];ss.forEach((s,i)=>s.ty=ty[i])});
+  const mh=(k,d)=>{if(k>=LAST)return 0;return PROF||HS0.rules?ruleHours(R0,k,d):(k in SPECIAL?SPECIAL[k]:k>=R0.holFrom&&k<=R0.holTo?R0.hol:R0.wd[(d.getUTCDay()+6)%7])};
+  const md=[];for(let d=pd(MS);iso(d)<=LAST;d=add(d,1)){const k=iso(d),fx=(fixed[k]||[]).slice(),h=Math.max(mh(k,d),fx.length);md.push({d:new Date(d),k,h,phase:'m',fx,pp:[],rv:[],exams:MK.filter(e=>e.d===k),cnt:{}})}
+  const left=x=>x.h-x.fx.length-x.pp.reduce((a,g)=>a+g.ids.length,0)-x.rv.length-(x.ev||[]).length;
+  md.forEach(x=>x.fx.forEach(s=>x.cnt[s.s]=(x.cnt[s.s]||0)+1));
+  /* Exam dates per subject (Science counts for Biology, Chemistry and Physics); a subject without a mock uses the last mock */
+  const EX={};MK.forEach(e=>(e.k==='sci'?SCI:[e.k]).forEach(k=>{(EX[k]=EX[k]||[]).push(e.d)}));
+  const SUBJ=ORDER.concat(['lit','soc'].filter(k=>EX[k]));SUBJ.forEach(k=>{if(!EX[k])EX[k]=[LAST];EX[k]=[...new Set(EX[k])].sort()});
+  const stE=EX.stats&&ORDER.includes('stats')&&MK.some(e=>e.k==='stats')?EX.stats[0]:null;
+  const focus=x=>stE&&[0,6].includes(x.d.getUTCDay())&&x.k<stE&&iso(add(x.d,3))>=stE;
+  /* 0) The last study day before an exam keeps one session to revise that subject's topics */
+  [...new Set(MK.map(e=>e.d))].forEach(E=>{const y=md.filter(z=>z.k<E&&z.h>0).pop();if(!y)return;
+    MK.filter(e=>e.d===E&&!['lit','soc'].includes(e.k)&&(ORDER.includes(e.k)||e.k==='sci'&&SCI.some(k=>ORDER.includes(k)))).forEach(e=>{if(left(y)>0){(y.ev=y.ev||[]).push(e.k);y.cnt[e.k]=(y.cnt[e.k]||0)+1}})});
+  /* 1) Past papers: in the 7 days before their exam, on the day with most free time (later day if equal) */
+  const r2e=k=>Object.fromEntries(curSrc('r2')(k).map(e=>[e[2],e]));
+  const groups=[];ORDER.forEach(k=>{if(!S[k]||!S[k].r2.length)return;const E=r2e(k);
+    let g=PG[k];if(!g){g=[];const ids=Object.keys(E).filter(id=>!R2DROP.has(id)&&!/corregir|correct|mark scheme|baremo/i.test(E[id][0]));for(let i=0;i<ids.length;i++){if(/\(1\/2\)/.test(E[ids[i]][0])&&ids[i+1]){g.push([[ids[i],ids[i+1]],0]);i++}else g.push([[ids[i]],0])}}
+    g.forEach(([ids,ei])=>{ids=ids.filter(id=>E[id]&&!before.has(id));if(ids.length)groups.push({k,ids,E:EX[k][Math.min(ei,EX[k].length-1)],items:ids.map(id=>E[id])})})});
+  ['lit','soc'].filter(k=>EX[k]&&SUBJ.includes(k)).forEach(k=>(k==='lit'?[1]:[1,2]).forEach(n=>{const id=`mk-${k}-${pad2(n)}`;if(before.has(id))return;const [t,dt]=mkText(k,n);groups.push({k,ids:[id],E:EX[k][0],win:k==='soc'?3:7,items:[[t,dt,id]]})}));
+  groups.sort((a,b)=>a.E.localeCompare(b.E)||ORDER.indexOf(a.k)-ORDER.indexOf(b.k));
+  groups.forEach(g=>{const n=g.ids.length,lo=iso(add(pd(g.E),-(g.win||7)));
+    const okD=x=>x.k<g.E&&left(x)>=n&&!x.pp.some(p=>p.k===g.k)&&(!focus(x)||g.k==='stats'||SCI.includes(g.k));
+    let c=md.filter(x=>x.k>=lo&&okD(x));if(!c.length){c=md.filter(x=>x.k<lo&&okD(x)).slice(-1)}if(!c.length)return;
+    /* keep the day before another subject's exam free for that subject */
+    const other=x=>{const nx=md.find(y=>y.k>x.k&&y.exams.length);return nx&&nx.k!==g.E&&iso(add(x.d,1))===nx.k&&nx.exams.some(e=>!['lit','soc'].includes(e.k))&&!nx.exams.some(e=>e.k===g.k||(e.k==='sci'&&SCI.includes(g.k)))?1:0};
+    const sc=x=>(g.win?0:left(x))-3*other(x);const best=c.reduce((a,x)=>sc(x)>=sc(a)?x:a);best.pp.push(g);best.cnt[g.k]=(best.cnt[g.k]||0)+n;
+    g.items.forEach(()=>{})});
+  /* 2) Topic revision, two topics per session, in syllabus order */
+  const RV={};SUBJ.forEach(k=>{const ids=S[k]?S[k].r1.map((e,i)=>[rid(k,i),e[0],i+1]):[];const L=[];for(let i=0;i<ids.length;i+=2)L.push(ids.slice(i,i+2));RV[k]=L});
+  md.forEach(x=>{(x.ev||[]).forEach(k=>{if(k==='sci')k=SCI.filter(s=>RV[s]&&RV[s].length).sort((a,b)=>RV[b].length-RV[a].length)[0];if(k&&RV[k]&&RV[k].length)x.rv.push([k,RV[k].shift()])});x.ev=[];
+    for(let i=left(x);i>0;i--){const fo=focus(x);let best=null,bs=0;
+    SUBJ.forEach(k=>{if(!RV[k].length||(x.cnt[k]||0)>=(fo&&k==='stats'?3:2))return;const E=EX[k].find(e=>e>x.k);if(!E)return;
+      const dd=Math.round((pd(E)-x.d)/864e5);if(k==='soc'&&dd>3)return;
+      const av=md.filter(y=>y.k>=x.k&&y.k<E).reduce((a,y)=>a+Math.max(0,left(y)),0);
+      let s=RV[k].length/Math.max(1,av)*(k==='bus'&&x.k<'2027-01-11'?.5:1)*(k==='soc'?.5:1);
+      if(fo)s*=k==='stats'?4:SCI.includes(k)?2:.1;
+      if(s>bs){bs=s;best=k}});
+    if(!best)break;x.rv.push([best,RV[best].shift()]);x.cnt[best]=(x.cnt[best]||0)+1}});
+  const TM={1:['17:00'],2:['17:00','18:15'],3:['10:00','11:15','17:00'],4:['10:00','11:15','17:00','18:15'],5:['10:00','11:15','12:30','17:00','18:15'],6:['10:00','11:15','12:30','16:00','17:15','18:30']};
   const seq={};
-  md.forEach(x=>{const tm=x.exams.length||x.slots.length<=3?TM[3].slice(0,x.slots.length):TM[x.slots.length]||[];
-    x.slots=x.slots.map((s,i)=>{const n=seq[s.p.k]=(seq[s.p.k]||0)+1,[t,dt]=mkText(s.p,s.ty);return {s:s.p.k,t,dt,id:`mk-${s.p.k}-${pad2(n)}`,tm:tm[i]||'',paper:s.p.e.n}});x.h=x.slots.length;days.push(x)});
-  EXAM=pd(FIRST);END=pd(LAST);
+  md.forEach(x=>{const out=x.fx.slice();
+    x.rv.forEach(([k,pair])=>{const n=seq[k]=(seq[k]||0)+1;
+      {const ts=pair.map(([id,t,i])=>`${ESL?'Tema':'Topic'} ${i}: ${t}`);out.push({s:k,t:ts.join(' + '),dt:ESL?'Estudia los apuntes de '+(pair.length>1?'estos dos temas':'este tema')+' y repasa sus flashcards.':'Study the notes for '+(pair.length>1?'these two topics':'this topic')+' and go over their flashcards.',id:`rv-${k}-${pad2(n)}`,topics:pair.map(p=>p[0]).join(',')})}});
+    const pp=[];x.pp.forEach(g=>g.items.forEach(([t,dt,id])=>pp.push({s:g.k,t,dt,id})));
+    if(x.h>=3)out.splice(x.fx.length,0,...pp);else out.push(...pp);
+    const tm=TM[out.length]||[];out.forEach((s,i)=>s.tm=tm[i]||'');
+    days.push({d:x.d,k:x.k,h:out.length,phase:'m',slots:out,exams:x.exams})});
+  EXAM=pd(FIRST);END=pd(LAST);R1_END=iso(add(pd(MS),-1));R2_END=R1_END;
 }
-function mkText(p,ty){const k=p.k,pn=p.e.n,nm=S[k]?(ESL?S[k].es:S[k].en):k,n1=(S[k]&&S[k].r1.length)||0,h=Math.ceil(n1/2);
-  const rg=n1?(ty==='notes1'?(ESL?`, temas 1–${h}`:`, topics 1–${h}`):ty==='notes2'?(ESL?`, temas ${h+1}–${n1}`:`, topics ${h+1}–${n1}`):''):'';
-  const t2=ty==='notes1'||ty==='notes2'?'notes':ty;
-  const L=ESL?{
-    eng:{notes:['Directed writing: una tarea completa','Planifica y escribe una tarea de directed writing y corrígela con los criterios de puntuación.'],paper:['Composición cronometrada','Planifica cuatro títulos (dos descriptivos, dos narrativos) y escribe uno en 45 minutos.'],final:['Repaso final de escritura','Tipos de texto, inicios, conectores y tu lista de errores de ortografía y puntuación.']},
-    fr:{notes:['Listening: un examen de práctica','Un listening completo de past paper; corrige y apunta el vocabulario que no entendiste.'],paper:['Writing: una tarea en el tiempo','Una tarea de writing cronometrada; revisa tiempos verbales, concordancias y conectores.'],final:['Repaso final de francés','Verbos y tiempos clave, frases hechas para el writing y vocabulario por temas.']},
-    spa:{notes:['Escritura dirigida sobre dos textos','Una tarea cronometrada: lee los dos textos, selecciona ideas y escribe con tus palabras.'],paper:['Composición','Planifica cuatro títulos y escribe una composición en el tiempo del examen.'],final:['Repaso final de Lengua','Tipos de texto, conectores, registro y tus errores de ortografía y acentuación.']},
-    lit:{notes:['Textos del examen: citas clave','Relee los poemas o textos que entran y aprende 3–4 citas por tema y personaje.'],paper:['Respuesta cronometrada (45 min)','Planifica 5 minutos y escribe una respuesta completa; marca dónde analizas el lenguaje.'],final:['Repaso final de Literatura','Citas, temas y contexto de cada texto.']},
-    soc:{notes:['Sociales: resumen de los apuntes','Repasa tus apuntes de clase y haz un esquema de cada tema.'],paper:['Sociales: preguntas de práctica','Responde preguntas de tus apuntes o del libro sin mirar y corrige.'],final:['Sociales: repaso final','Fechas, conceptos y vocabulario clave.']},
-    _:{notes:[`${pn}: apuntes resumidos`,`Apuntes de repaso de ${nm}${rg}: lee cada tema, tápalo y escribe lo que recuerdes; rehaz una pregunta de past paper por tema.`],paper:[`${pn}: práctica cronometrada`,'45 min de preguntas de past paper en condiciones de examen y 15 min corrigiendo con el mark scheme. Apunta cada fallo.'],final:[`${pn}: repaso final`,'Hoja de fórmulas y definiciones clave, tu cuaderno de errores y los temas flojos de Mi nivel. Nada nuevo.']}
-  }:{
-    eng:{notes:['Directed writing: one full task','Plan and write one directed writing task and mark it against the assessment criteria.'],paper:['Timed composition','Plan four titles (two descriptive, two narrative) and write one in 45 minutes.'],final:['Final writing review','Text types, openings, linking words and your list of spelling and punctuation errors.']},
-    fr:{notes:['Listening: one practice paper','One full past listening paper; mark it and note the vocabulary you missed.'],paper:['Writing: one task in time','One timed writing task; check tenses, agreements and linking words.'],final:['Final French review','Key verbs and tenses, set phrases for writing and topic vocabulary.']},
-    spa:{notes:['Directed writing on two texts','One timed task: read both texts, select ideas and write in your own words.'],paper:['Composition','Plan four titles and write one composition in the exam time.'],final:['Final Spanish review','Text types, linking words, register and your spelling and accent errors.']},
-    lit:{notes:['Set texts: key quotations','Re-read the poems or texts on the exam and learn 3–4 quotations per theme and character.'],paper:['Timed answer (45 min)','Plan for 5 minutes and write one full answer; mark where you analyse language.'],final:['Final Literature review','Quotations, themes and context for each text.']},
-    soc:{notes:['Social Studies: summary of your notes','Go through your class notes and make an outline of each unit.'],paper:['Social Studies: practice questions','Answer questions from your notes or the textbook without looking, then check.'],final:['Social Studies: final review','Key dates, concepts and vocabulary.']},
-    _:{notes:[`${pn}: condensed notes`,`Revision notes for ${nm}${rg}: read each topic, cover it and write what you remember; redo one past-paper question per topic.`],paper:[`${pn}: timed practice`,'45 min of past-paper questions in exam conditions, then 15 min marking with the mark scheme. Log every mistake.'],final:[`${pn}: final review`,'Formula sheet and key definitions, your error log and the weak topics in My level. Nothing new.']}
-  };
-  const r=(L[k]||L._)[t2];const pre=ty==='notes1'?(ESL?' · parte 1':' · part 1'):ty==='notes2'?(ESL?' · parte 2':' · part 2'):'';return [r[0]+pre,r[1]]}
+function mkText(k,n){const L=ESL?{lit:['Literatura: textos del examen y citas clave','Relee los poemas o textos que entran y aprende citas por tema y personaje.'],soc:['Sociales: estudiar los apuntes de clase','Repasa tus apuntes y haz un esquema de cada tema.']}
+  :{lit:['Literature: set texts and key quotations','Re-read the poems or texts on the exam and learn quotations by theme and character.'],soc:['Social Studies: study your class notes','Go through your notes and make an outline of each unit.']};
+  return L[k]||[k,'']}
 const ORDX=ORDER.concat(['lit','soc'].filter(k=>days.some(x=>x.slots.some(s=>s.s===k))));
 /* A student's own dates and subjects replace Carlota's fixed texts */
 if(PROF){const dm=k=>{const d=pd(k);return `${d.getUTCDate()} ${MES[d.getUTCMonth()]}`},ES=LANG==='es',n=ORDER.length,fs=add(pd(R2_END),1);
@@ -334,7 +344,7 @@ function renderReparto(){
    const pct=Math.max(0,Math.min(100,100*((todayUTC-START)/864e5)/N));
    const row=(c,l,sub)=>`<li style="--c:${c}"><b>${l}</b><span>${sub}</span></li>`;
    m.innerHTML=`<div class="rm-bar"><i style="width:${pct}%"></i>${todayUTC>=START&&todayUTC<=TE?`<em style="left:${pct}%">${T.todayL}</em>`:''}</div><ol>`+
-     row('var(--accent)',T.r1Label,T.r1Sub+r1h+' h')+row('var(--warn)',T.r2Label,T.r2Sub)+(FS<TE?row('var(--ok)',T.sprint.toUpperCase(),`${FS.getUTCDate()} – ${END.getUTCDate()} ${MES[END.getUTCMonth()]}`):'')+row('var(--ink)',T.examL,'')+`</ol><p class="note">${T.holidays}</p>`}
+     row('var(--accent)',T.r1Label,T.r1Sub+r1h+' h')+(R2S<FS?row('var(--warn)',T.r2Label,T.r2Sub):'')+(FS<TE?row('var(--ok)',T.sprint.toUpperCase(),`${FS.getUTCDate()} – ${END.getUTCDate()} ${MES[END.getUTCMonth()]}`):'')+row('var(--ink)',T.examL,'')+`</ol><p class="note">${T.holidays}</p>`}
   // weekly
   {const weeks=[];const mon=d=>add(d,-((d.getUTCDay()+6)%7));
   days.forEach(x=>{const m=iso(mon(x.d));let w=weeks.find(w=>w.m===m);if(!w){w={m,d:mon(x.d),c:{}};weeks.push(w)}x.slots.forEach(s=>w.c[s.s]=(w.c[s.s]||0)+1)});
@@ -399,14 +409,14 @@ function renderSubjects(){
   $('subjects').innerHTML=(ORDER.some(k=>BASE9.includes(k))?`<p class="tip" style="grid-column:1/-1;margin:0 0 .4rem"><a href="${BASE}master.html" style="font-weight:700;color:var(--ink)">📘 ${LANG==='es'?'Apuntes de repaso: resumen de cada tema, past papers y hoja de fórmulas':'Revision notes: every topic condensed, past-paper questions and formula sheet'} →</a> · <a href="${BASE}IGCSE-Revision-Notes.pdf" style="color:var(--ink)">PDF</a></p>`:'')+ORDER.map(k=>{const s=S[k];
     const row=(key,i,t)=>{const id=key==='r1'?rid(k,i):r2id(k,i);const ok=!!done[id];const q=quiz[id];const d=slotDate[id];
       return `<li class="${ok?'ok':''}"><a href="${BASE}session.html?id=${id}${d?'&d='+d:''}&lang=${LANG}"><span class="n">${ok?'✓':String(i+1).padStart(2,'0')}</span><span>${esc(t[0])}</span>${q?`<span class="qb ${level(q.p)}">${q.p}%</span>`:'<span></span>'}</a>${key==='r1'?`<button type="button" class="prc" data-practice="${id}" data-title="${esc(t[0])}" aria-label="${LANG==='es'?'Practicar':'Practice'}: ${esc(t[0])}">🃏</button>`:''}</li>`};
-    const all=[...s.r1.map((t,i)=>rid(k,i)),...s.r2.map((t,i)=>r2id(k,i))];
+    const all=[...s.r1.map((t,i)=>rid(k,i)),...s.r2.map((t,i)=>r2id(k,i)).filter(id=>!R2DROP.has(id))];
     const nd=all.filter(id=>done[id]).length;
     return `<article class="subj" id="s-${k}"><div class="subj-h"><span class="badge" style="background:${COL(k)}">${ic(k)}</span><div><h3>${s.es}</h3><small>${s.en} · ${s.code}</small></div></div>
     <div class="papers">${s.papers.map(([a,b])=>`<div><span>${a}</span><span>${b}</span></div>`).join('')}</div>
     <p class="tip">${s.tip}</p>${s.formulas?`<p style="margin:.2rem 0 .6rem"><a href="${BASE}session.html?id=formulas-${k}&lang=${LANG}" style="font-weight:600;color:var(--ink)">📐 ${LANG==='es'?'Hoja de fórmulas':'Formula sheet'} →</a></p>`:''}<small class="num" style="color:var(--muted)">${T.doneOf(nd,all.length)}</small>
     <details class="subj-more" data-k="${k}" ${subjOpen(k)?'open':''}><summary>${LANG==='es'?`Ver temas y sesiones (${all.length})`:`See topics and sessions (${all.length})`}</summary>
     <h4>${T.r1Topics}</h4><ol class="subj-topics">${s.r1.map((t,i)=>row('r1',i,t)).join('')}</ol>
-    <h4>${T.r2Topics}</h4><ol class="subj-topics">${s.r2.map((t,i)=>row('r2',i,t)).join('')}</ol></details></article>`}).join('');
+    <h4>${T.r2Topics}</h4><ol class="subj-topics">${s.r2.map((t,i)=>R2DROP.has(r2id(k,i))?'':row('r2',i,t)).join('')}</ol></details></article>`}).join('');
 }
 const SO='igcse-subj-open';
 function subjOpen(k){let o=null;try{o=JSON.parse(sessionStorage.getItem(SO)||'null')}catch(e){}return o?o.includes(k):innerWidth>=900}

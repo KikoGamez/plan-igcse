@@ -106,7 +106,7 @@ const m=id.match(/^([a-z]+)-(r1|r2)-(\d\d)$/);
 const subj=m?m[1]:(id.startsWith('f-')?null:null);
 const meta=[];
 if(m&&SUBJ[m[1]]){meta.push(`<span class="pill" style="background:var(--c-${m[1]})">${SUBJ[m[1]][0]}</span>`);{const L1=SUBJ[m[1]][1],ix=Array.isArray(L1)?L1.indexOf(id):+m[3]-1;meta.push(`<span class="pill ghost">${m[2]==='r1'?(ix>=0?'Round 1 · topic '+(ix+1):'Round 1 · June (not in the mock)'):'Round 2 · revision'}</span>`)}}
-else meta.push(`<span class="pill" style="background:var(--c-mix)">${id.startsWith('f-')?'Final sprint':id.startsWith('mk-')?(lang==='es'?'Periodo de mocks':'Mock period'):'Plan'}</span>`);
+else meta.push(`<span class="pill" style="background:var(--c-mix)">${id.startsWith('f-')?'Final sprint':id.startsWith('rv-')?(lang==='es'?'Repaso de temas':'Topic revision'):id.startsWith('mk-')?(lang==='es'?'Periodo de mocks':'Mock period'):'Plan'}</span>`);
 if(/^\d{4}-\d\d-\d\d$/.test(d)){const x=new Date(d+'T12:00:00');meta.push(`<span class="pill ghost">${DOW[x.getDay()]} ${x.getDate()} ${MON[x.getMonth()]} ${x.getFullYear()}</span>`)}
 meta.push('<span class="pill ghost">60 min</span>');
 document.getElementById('meta').innerHTML=meta.join('');
@@ -122,14 +122,14 @@ function render(md){
 const firstLine=md=>((md.match(/^#\s+(.+)$/m)||[])[1]||'').trim();
 
 if(!id){document.getElementById('doc').innerHTML='<p class="state">No session selected.</p>';}
-else fetch('content/'+(id.match(/^mk-([a-z]+)-\d+$/)?'mk-'+id.match(/^mk-([a-z]+)-\d+$/)[1]:id)+'.md',{cache:'no-cache'}).then(r=>{if(!r.ok)throw 0;return r.text()}).then(render).catch(()=>{
+else fetch('content/'+(/^rv-[a-z]+-\d+$/.test(id)?'rv':id.match(/^mk-([a-z]+)-\d+$/)?'mk-'+id.match(/^mk-([a-z]+)-\d+$/)[1]:id)+'.md',{cache:'no-cache'}).then(r=>{if(!r.ok)throw 0;return r.text()}).then(render).catch(()=>{
   document.getElementById('doc').innerHTML='<p class="state">This session page is not available yet.</p>'});
 
 // Weekly review: list that week's topics
 const topics=(q.get('topics')||'').split(',').filter(t=>/^[a-z]+-r[12]-\d\d$/.test(t));
-if(id==='weekly-review'&&topics.length){
+if((id==='weekly-review'||/^rv-/.test(id))&&topics.length){const rv=/^rv-/.test(id);
   const box=document.getElementById('weekTopics');box.hidden=false;box.className='week';
-  box.innerHTML='<h2>This week’s topics</h2><ol id="wl"></ol><p style="color:var(--muted);font-size:.9rem">Open each one and use its practice questions for the 10 mixed questions.</p>';
+  box.innerHTML=rv?'<h2>Topics for this session</h2><ol id="wl"></ol>':'<h2>This week’s topics</h2><ol id="wl"></ol><p style="color:var(--muted);font-size:.9rem">Open each one and use its practice questions for the 10 mixed questions.</p>';
   const ol=box.querySelector('#wl');
   topics.forEach(t=>{const li=document.createElement('li');const s=t.split('-')[0];
     li.innerHTML=`<a href="session.html?id=${t}&lang=${lang}"><b style="color:var(--c-${s})">${SUBJ[s]?SUBJ[s][0]:''}</b> · <span>${t}</span></a>`;ol.appendChild(li);

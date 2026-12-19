@@ -18,12 +18,12 @@ DATA.T={
  revT:'Repaso semanal',revD:'Flashcards de toda la semana + 10 preguntas mezcladas. Actualizar el cuaderno de errores.',
  freeT:'Repaso libre',freeD:'Temas pendientes o más débiles.',
  stats:(t,d,r1,r2)=>[[t+' h','de estudio en total'],[d+' días','del 16-nov al último mock'],[r1+' h','Ronda 1: todo el temario'],[r2+' h','Ronda 2 y periodo de mocks']],
- routeAria:'Fases: Ronda 1 del 16-nov al 30-dic, Ronda 2 del 31-dic al 8-ene, después el periodo de mocks desde el 9 de enero: repaso alrededor de cada examen, mocks del 13 al 22 de enero',
- r1Label:'RONDA 1 · todo el temario',r1Sub:'16 nov → 30 dic · ',r2Label:'RONDA 2 · past papers',r2Sub:'31 dic → 8 ene',sprint:'periodo de mocks',holidays:'22 dic · vacaciones: 4 h/día',examL:'13 ene · MOCKS',todayL:'HOY',
+ routeAria:'Fases: Ronda 1 del 16-nov al 29-dic; desde el 30-dic, repaso de temas y past papers de cada examen; mocks del 13 al 22 de enero',
+ r1Label:'RONDA 1 · todo el temario',r1Sub:'16 nov → 29 dic · ',r2Label:'RONDA 2 · past papers',r2Sub:'31 dic → 8 ene',sprint:'repaso y mocks',holidays:'22 dic · vacaciones: 4 h/día',examL:'13 ene · MOCKS',todayL:'HOY',
  mixName:'Repaso / arranque',examLegend:'examen mock',restLegend:'día libre',
  weeklyAria:'Horas por semana apiladas por asignatura',review:'Repaso',weekStart:'semana que empieza el…',
  subjAria:'Horas por asignatura en cada ronda',r1:'Ronda 1',r2s:'Ronda 2 y periodo de mocks',hours:'horas',off:'libre',
- PH:{r1:'Ronda 1',r2:'Ronda 2',f:'Sprint final',m:'Periodo de mocks'},kick:'Arranque',rev:'Repaso',moved:'reagendada',
+ PH:{r1:'Ronda 1',r2:'Ronda 2',f:'Sprint final',m:'Repaso y mocks'},kick:'Arranque',rev:'Repaso',moved:'reagendada',
  dayOff:'Día libre.',xmas:'Feliz Navidad.',ny:'Feliz año nuevo.',week:'Semana',
  todayLabel:'Hoy',firstDay:'Primer día',todayOff:'Hoy es día libre.',finished:'El plan ha terminado. ¡Mucha suerte en los mocks!',tomorrow:'Mañana',
  CF:{q1:'¿Has completado esta sesión?',q0:'¿Quieres desmarcarla como no hecha?',y1:'Sí, completada',y0:'Sí, desmarcar',n:'Todavía no'},
@@ -106,7 +106,7 @@ DATA.METHOD=`
 </div>
 
 <h3 class="m-h">Los últimos días</h3>
-<div class="panel"><ul class="m-steps"><li><b>Desde el 9 de enero (periodo de mocks):</b> el plan sigue el calendario oficial de mocks. Cada examen tiene sus sesiones en los días anteriores: apuntes resumidos, práctica cronometrada y un repaso final el día antes. Nada nuevo.</li><li><b>La noche antes:</b> prepara el material (bolígrafos negros, lápiz, goma, regla, compás, transportador, calculadora con pilas), mira el horario y acuéstate pronto.</li><li><b>En el examen:</b> lee todas las preguntas, empieza por lo que sabes, vigila el reloj (aprox. 1 minuto por punto) y deja 5 minutos para revisar.</li></ul></div>
+<div class="panel"><ul class="m-steps"><li><b>Desde el 30 de diciembre:</b> segunda vuelta al temario, dos temas por sesión, empezando por las asignaturas que tienen antes el mock. Los past papers de cada mock van en la semana anterior, y la víspera de cada examen repasas esa asignatura.</li><li><b>La noche antes:</b> prepara el material (bolígrafos negros, lápiz, goma, regla, compás, transportador, calculadora con pilas), mira el horario y acuéstate pronto.</li><li><b>En el examen:</b> lee todas las preguntas, empieza por lo que sabes, vigila el reloj (aprox. 1 minuto por punto) y deja 5 minutos para revisar.</li></ul></div>
 `;
 DATA.T.nav.ajustes='Ajustes';DATA.T.navSub.ajustes='Horas de estudio';
 DATA.T.views.ajustes=['Ajustes','Horas de estudio','Elige cuántas horas quieres estudiar cada día. Al regenerar, todo lo pendiente (incluido lo retrasado) se reparte desde hoy con las nuevas horas; lo ya hecho no cambia.'];

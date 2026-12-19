@@ -177,7 +177,8 @@ function compute(){
   const expectedAll=items.filter(t=>t.k<K).length;
   // risk: remaining work vs remaining planned time (from today)
   const capacity=days.filter(x=>x.k>=K).reduce((a,x)=>a+x.base,0);
-  const remaining=total-n;
+  // topic revision (rv-) is a flexible second pass: it fills spare time, so it is not counted as work still needed
+  const remaining=items.filter(t=>!t.done&&!/^rv-/.test(t.s.id)).length+over;
   // recommendation
   let rec=null;if(remaining>capacity&&K<=last){const def=remaining-capacity;const r=(P.HS&&P.HS.rules&&P.HS.rules.slice(-1)[0])||P.DEF_RULE;
     const Dleft=days.filter(x=>x.k>K&&x.base>0).length||1;const perWeek=Math.ceil(def/(Dleft/7));

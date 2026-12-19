@@ -531,7 +531,7 @@ QZ.addEventListener('click',e=>{if(!qs)return;const b=e.target.closest('button')
 
 
 /* ----- Settings: study hours and regenerate ----- */
-const mandatory=()=>days.flatMap(x=>x.slots).filter(s=>s.id).concat(overflow);
+const mandatory=()=>days.flatMap(x=>x.slots).filter(s=>s.id&&!/^rv-/.test(s.id)).concat(overflow);
 function renderSettings(){
   const r=Object.assign({},DEF_RULE,(HS.rules||[]).slice(-1)[0]||{});const st=T.set;
   const F=todayK>days[0].k?todayK:days[0].k;

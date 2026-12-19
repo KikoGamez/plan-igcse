@@ -28,6 +28,9 @@ const IC={
   music:'<path d="M9 18V5l11-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="17" cy="16" r="3"/>',
   art:'<path d="M12 3a9 9 0 1 0 0 18c1.5 0 2-1 2-2s-1-1.5-1-2.5 1-1.5 2.5-1.5H18a3 3 0 0 0 3-3c0-5-4-9-9-9z"/><circle cx="7.5" cy="11" r="1"/><circle cx="10" cy="7" r="1"/><circle cx="15" cy="7" r="1"/>',
   pe:'<path d="M6 7v10M18 7v10M3 10v4M21 10v4M6 12h12"/>',
+  lit:'<path d="M5 4h11a3 3 0 0 1 3 3v13H8a3 3 0 0 1-3-3z"/><path d="M5 17a3 3 0 0 1 3-3h11"/>',
+  soc:'<path d="M3 21h18M5 21V10M19 21V10M9 21V10M15 21V10M2 10l10-6 10 6z"/>',
+  exam:'<path d="M6 3h9l4 4v14H6z"/><path d="M9 12h7M9 16h5"/>',
   mix:'<path d="M20 11a8 8 0 1 0-2 6"/><path d="M20 5v6h-6"/>',
   hoy:'<path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/>',
   calendario:'<rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/>',
@@ -48,7 +51,7 @@ const D=(y,m,d)=>new Date(Date.UTC(y,m,d));
 const iso=d=>d.toISOString().slice(0,10);
 const add=(d,n)=>{const x=new Date(d);x.setUTCDate(x.getUTCDate()+n);return x};
 const pd=k=>new Date(k+'T00:00:00Z');
-const START=PROF?pd(PROF.start):D(2026,10,16),EXAM=PROF?pd(PROF.exam):D(2027,0,11),END=add(EXAM,-1);
+const START=PROF?pd(PROF.start):D(2026,10,16);let EXAM=PROF?pd(PROF.exam):D(2027,0,11),END=add(EXAM,-1);
 let R1_END=DATA.CUT?'2026-12-30':'2026-12-28',R2_END='2027-01-08';
 const SPECIAL={'2026-12-24':2,'2026-12-25':0,'2026-12-31':2,'2027-01-01':0};
 const fmt=d=>`${DIA[d.getUTCDay()]} ${d.getUTCDate()} ${MES[d.getUTCMonth()]}`;
@@ -148,6 +151,72 @@ days.forEach(x=>x.slots.forEach(s=>{const e=s.id&&byId[s.id];if(e){s.t=e[0];s.dt
 /* Round 1 topics that did not fit stay visible as "not placed" (the dashboard counts them) */
 ORDER.forEach(k=>{while(R1.q[k].length){const [t,dt,id]=R1.q[k].shift();leftover.push({s:k,t,dt,id})}});
 days.forEach(x=>x.slots.forEach(s=>{if(s.id==='weekly-review'){s.topics=days.filter(y=>y.d<=x.d&&y.d>add(x.d,-7)).flatMap(y=>y.slots.filter(z=>z.id&&/-r1-/.test(z.id)).map(z=>z.id)).join(',')}}));
+/* ----- Mock period: from the end of Round 2 to the last mock, revision is planned around the official mock timetable ----- */
+const MKEY='igcse-mocktt-v1',SCI=['bio','chem','phys'],ESL=LANG==='es';
+const MOCKS=(()=>{let v=null;try{v=window.IGVIEW?window.IGVIEW[MKEY]:JSON.parse(localStorage.getItem(MKEY)||'null')}catch(e){}return v&&Array.isArray(v.list)&&v.list.length?v.list:(DATA.MOCKS||[])})();
+const mkHas=k=>k==='sci'?SCI.some(s=>ORDER.includes(s)):k==='lit'?ORDER.includes('eng'):k==='soc'?ORDER.includes('spa'):ORDER.includes(k);
+const MK=MOCKS.filter(e=>e&&/^\d{4}-\d\d-\d\d$/.test(e.d)&&/^\d\d:\d\d$/.test(e.t)&&mkHas(e.k)).map(e=>Object.assign({},e,{m:+e.m||60})).sort((a,b)=>(a.d+a.t).localeCompare(b.d+b.t));
+const hm=(t,m)=>{const [h,mi]=t.split(':').map(Number),x=h*60+mi+m;return pad2(Math.floor(x/60))+':'+pad2(x%60)};
+const durT=m=>m>=60?`${Math.floor(m/60)} h${m%60?' '+(m%60)+' min':''}`:`${m} min`;
+let FIRST=null,LAST=null,MS=null;
+if(MK.length){FIRST=MK[0].d;LAST=MK[MK.length-1].d;
+  const fi=days.findIndex(x=>x.phase==='f');MS=fi>=0?days[fi].k:iso(add(pd(days[days.length-1].k),1));
+  const lim=iso(add(pd(FIRST),-2)),tk=(()=>{const d=new Date();return `${d.getFullYear()}-${pad2(d.getMonth()+1)}-${pad2(d.getDate())}`})();
+  if(MS>lim)MS=lim<tk?tk:lim;if(MS<days[0].k)MS=days[0].k;
+  const cut=days.filter(x=>x.k>=MS);days.splice(days.length-cut.length);
+  cut.forEach(x=>x.slots.forEach(s=>{if(s.id&&/-r1-\d\d$/.test(s.id))leftover.push(s)}));
+  let HS0={};try{HS0=window.IGVIEW?(window.IGVIEW['igcse-hours-v1']||{}):(JSON.parse(localStorage.getItem('igcse-hours-v1')||'{}')||{})}catch(e){}
+  const R0=Object.assign({},PROF?PROF.rule:{wd:[2,2,2,2,2,4,4],hol:4,holFrom:'2026-12-22',holTo:'2027-01-10',xmasOff:true,half:true},(HS0.rules||[]).slice(-1)[0]||{});
+  /* Study hours in the mock period: holidays as set; school days and weekends get one hour more than usual; nothing after the last mock */
+  const mh=(k,d)=>{if(k>=LAST)return 0;if(R0.xmasOff&&(k==='2026-12-25'||k==='2027-01-01'))return 0;if(k>=R0.holFrom&&k<=R0.holTo)return +R0.hol||0;return Math.min(6,(+R0.wd[(d.getUTCDay()+6)%7]||0)+1)};
+  const TM={1:['16:00'],2:['16:00','17:15'],3:['16:00','17:15','18:30'],4:['10:00','11:15','16:00','17:15'],5:['10:00','11:15','12:30','16:00','17:15'],6:['10:00','11:15','12:30','16:00','17:15','18:30']};
+  const P=[],seen={};MK.forEach((e,ei)=>(e.k==='sci'?SCI.filter(s=>ORDER.includes(s)):[e.k]).forEach(k=>{const n=seen[k]=(seen[k]||0)+1,long=e.m>=90;
+    P.push({k,e,ei,got:0,need:({math:n===1?4:3,stats:3,bus:n===1?2:3,eng:3,fr:3,spa:3,lit:2,soc:2,bio:long?2:1,chem:long?2:1,phys:long?2:1})[k]||(long?3:2)})}));
+  const md=[];for(let d=pd(MS);iso(d)<=LAST;d=add(d,1)){const k=iso(d),ex=MK.filter(e=>e.d===k);let h=mh(k,d);if(ex.length)h=Math.min(h,3);md.push({d:new Date(d),k,h,phase:'m',slots:[],exams:ex})}
+  const stP=P.find(p=>p.k==='stats');
+  const edf=(a,b)=>(a.e.d+a.e.t).localeCompare(b.e.d+b.e.t)||(b.need-b.got)-(a.need-a.got)||a.ei-b.ei;
+  /* 1) The last study day before each exam keeps one session for it (final review).
+     2) The weekend just before Statistics is mainly Statistics, with some Science.
+     3) The other sessions go to the exam with the least time left for what it still needs (max 2 per subject a day). */
+  md.forEach(x=>{x.res=[];x.fo=[]});
+  P.forEach(p=>{const prev=md.filter(y=>y.k<p.e.d&&y.h>0);const y=prev[prev.length-1];if(y)y.res.push(p)});
+  md.forEach(y=>{y.res=y.res.sort(edf).slice(0,y.h);y.res.forEach(p=>p.got++);
+    if(stP&&[0,6].includes(y.d.getUTCDay())&&y.k<stP.e.d&&iso(add(y.d,3))>=stP.e.d){const n=Math.min(Math.ceil(y.h*.6),y.h-y.res.length);for(let i=0;i<n;i++){y.fo.push(stP);stP.got++}
+      if(!y.res.concat(y.fo).some(p=>SCI.includes(p.k))&&y.h>y.res.length+y.fo.length){const sp=P.filter(p=>SCI.includes(p.k)&&p.e.d>y.k).sort((a,b)=>a.e.d.localeCompare(b.e.d)||(b.need-b.got)-(a.need-a.got)||a.ei-b.ei)[0];if(sp){y.fo.push(sp);sp.got++}}}});
+  const cap=y=>y.h-y.res.length-y.fo.length;
+  md.forEach(x=>{const cnt={};x.res.concat(x.fo).forEach(p=>cnt[p.k]=(cnt[p.k]||0)+1);const fill=[];
+    for(let i=0;i<cap(x);i++){const open=P.filter(p=>p.e.d>x.k&&(cnt[p.k]||0)<2&&(p.k!=='soc'||iso(add(x.d,2))>=p.e.d));
+      const av=p=>md.filter(y=>y.k>=x.k&&y.k<p.e.d).reduce((a,y)=>a+cap(y),0)-i;
+      let c=open.filter(p=>p.got<p.need).map(p=>[p,(p.need-p.got)/Math.max(1,av(p))*(p.k==='soc'?.3:1)]).sort((a,b)=>b[1]-a[1]||edf(a[0],b[0]))[0];c=c?c[0]:open.filter(p=>p.k!=='soc').sort(edf)[0];
+      if(!c)break;c.got++;cnt[c.k]=(cnt[c.k]||0)+1;fill.push(c)}
+    x.slots=fill.concat(x.fo,x.res).map(p=>({p}))});
+  P.forEach(p=>{const ss=md.flatMap(x=>x.slots.filter(s=>s.p===p)),c=ss.length;
+    const ty=c===1?['final']:c===2?['notes','final']:c===3?['notes','paper','final']:['notes1','notes2',...Array(c-3).fill('paper'),'final'];ss.forEach((s,i)=>s.ty=ty[i])});
+  const seq={};
+  md.forEach(x=>{const tm=x.exams.length||x.slots.length<=3?TM[3].slice(0,x.slots.length):TM[x.slots.length]||[];
+    x.slots=x.slots.map((s,i)=>{const n=seq[s.p.k]=(seq[s.p.k]||0)+1,[t,dt]=mkText(s.p,s.ty);return {s:s.p.k,t,dt,id:`mk-${s.p.k}-${pad2(n)}`,tm:tm[i]||'',paper:s.p.e.n}});x.h=x.slots.length;days.push(x)});
+  EXAM=pd(FIRST);END=pd(LAST);
+}
+function mkText(p,ty){const k=p.k,pn=p.e.n,nm=S[k]?(ESL?S[k].es:S[k].en):k,n1=(S[k]&&S[k].r1.length)||0,h=Math.ceil(n1/2);
+  const rg=n1?(ty==='notes1'?(ESL?`, temas 1–${h}`:`, topics 1–${h}`):ty==='notes2'?(ESL?`, temas ${h+1}–${n1}`:`, topics ${h+1}–${n1}`):''):'';
+  const t2=ty==='notes1'||ty==='notes2'?'notes':ty;
+  const L=ESL?{
+    eng:{notes:['Directed writing: una tarea completa','Planifica y escribe una tarea de directed writing y corrígela con los criterios de puntuación.'],paper:['Composición cronometrada','Planifica cuatro títulos (dos descriptivos, dos narrativos) y escribe uno en 45 minutos.'],final:['Repaso final de escritura','Tipos de texto, inicios, conectores y tu lista de errores de ortografía y puntuación.']},
+    fr:{notes:['Listening: un examen de práctica','Un listening completo de past paper; corrige y apunta el vocabulario que no entendiste.'],paper:['Writing: una tarea en el tiempo','Una tarea de writing cronometrada; revisa tiempos verbales, concordancias y conectores.'],final:['Repaso final de francés','Verbos y tiempos clave, frases hechas para el writing y vocabulario por temas.']},
+    spa:{notes:['Escritura dirigida sobre dos textos','Una tarea cronometrada: lee los dos textos, selecciona ideas y escribe con tus palabras.'],paper:['Composición','Planifica cuatro títulos y escribe una composición en el tiempo del examen.'],final:['Repaso final de Lengua','Tipos de texto, conectores, registro y tus errores de ortografía y acentuación.']},
+    lit:{notes:['Textos del examen: citas clave','Relee los poemas o textos que entran y aprende 3–4 citas por tema y personaje.'],paper:['Respuesta cronometrada (45 min)','Planifica 5 minutos y escribe una respuesta completa; marca dónde analizas el lenguaje.'],final:['Repaso final de Literatura','Citas, temas y contexto de cada texto.']},
+    soc:{notes:['Sociales: resumen de los apuntes','Repasa tus apuntes de clase y haz un esquema de cada tema.'],paper:['Sociales: preguntas de práctica','Responde preguntas de tus apuntes o del libro sin mirar y corrige.'],final:['Sociales: repaso final','Fechas, conceptos y vocabulario clave.']},
+    _:{notes:[`${pn}: apuntes resumidos`,`Apuntes de repaso de ${nm}${rg}: lee cada tema, tápalo y escribe lo que recuerdes; rehaz una pregunta de past paper por tema.`],paper:[`${pn}: práctica cronometrada`,'45 min de preguntas de past paper en condiciones de examen y 15 min corrigiendo con el mark scheme. Apunta cada fallo.'],final:[`${pn}: repaso final`,'Hoja de fórmulas y definiciones clave, tu cuaderno de errores y los temas flojos de Mi nivel. Nada nuevo.']}
+  }:{
+    eng:{notes:['Directed writing: one full task','Plan and write one directed writing task and mark it against the assessment criteria.'],paper:['Timed composition','Plan four titles (two descriptive, two narrative) and write one in 45 minutes.'],final:['Final writing review','Text types, openings, linking words and your list of spelling and punctuation errors.']},
+    fr:{notes:['Listening: one practice paper','One full past listening paper; mark it and note the vocabulary you missed.'],paper:['Writing: one task in time','One timed writing task; check tenses, agreements and linking words.'],final:['Final French review','Key verbs and tenses, set phrases for writing and topic vocabulary.']},
+    spa:{notes:['Directed writing on two texts','One timed task: read both texts, select ideas and write in your own words.'],paper:['Composition','Plan four titles and write one composition in the exam time.'],final:['Final Spanish review','Text types, linking words, register and your spelling and accent errors.']},
+    lit:{notes:['Set texts: key quotations','Re-read the poems or texts on the exam and learn 3–4 quotations per theme and character.'],paper:['Timed answer (45 min)','Plan for 5 minutes and write one full answer; mark where you analyse language.'],final:['Final Literature review','Quotations, themes and context for each text.']},
+    soc:{notes:['Social Studies: summary of your notes','Go through your class notes and make an outline of each unit.'],paper:['Social Studies: practice questions','Answer questions from your notes or the textbook without looking, then check.'],final:['Social Studies: final review','Key dates, concepts and vocabulary.']},
+    _:{notes:[`${pn}: condensed notes`,`Revision notes for ${nm}${rg}: read each topic, cover it and write what you remember; redo one past-paper question per topic.`],paper:[`${pn}: timed practice`,'45 min of past-paper questions in exam conditions, then 15 min marking with the mark scheme. Log every mistake.'],final:[`${pn}: final review`,'Formula sheet and key definitions, your error log and the weak topics in My level. Nothing new.']}
+  };
+  const r=(L[k]||L._)[t2];const pre=ty==='notes1'?(ESL?' · parte 1':' · part 1'):ty==='notes2'?(ESL?' · parte 2':' · part 2'):'';return [r[0]+pre,r[1]]}
+const ORDX=ORDER.concat(['lit','soc'].filter(k=>days.some(x=>x.slots.some(s=>s.s===k))));
 /* A student's own dates and subjects replace Carlota's fixed texts */
 if(PROF){const dm=k=>{const d=pd(k);return `${d.getUTCDate()} ${MES[d.getUTCMonth()]}`},ES=LANG==='es',n=ORDER.length,fs=add(pd(R2_END),1);
   const num=['','una','dos','tres','cuatro','cinco','seis','siete','ocho','nueve'][n]||String(n),numE=['','one','two','three','four','five','six','seven','eight','nine'][n]||String(n);
@@ -158,6 +227,7 @@ if(PROF){const dm=k=>{const d=pd(k);return `${d.getUTCDate()} ${MES[d.getUTCMont
   T.routeAria=ES?`Fases: Ronda 1 hasta el ${dm(R1_END)}, Ronda 2 hasta el ${dm(R2_END)}, mocks el ${dm(iso(EXAM))}`:`Phases: Round 1 to ${dm(R1_END)}, Round 2 to ${dm(R2_END)}, mocks on ${dm(iso(EXAM))}`;
   if(T.views&&T.views.reparto){const v=T.views.reparto.slice();v[2]=v[2].replace(/^Con nueve asignaturas/,`Con ${num} asignatura${n===1?'':'s'}`).replace(/^With nine subjects/,`With ${numE} subject${n===1?'':'s'}`);T.views.reparto=v}
 }
+if(FIRST){const dm=k=>{const d=pd(k);return `${d.getUTCDate()} ${MES[d.getUTCMonth()]}`};T.examL=`${dm(FIRST)}${LAST>FIRST?'–'+dm(LAST):''} · MOCKS`;T.examLegend=ESL?'examen mock':'mock exam'}
 days.forEach(x=>{x.base=x.slots.length;x.slots.forEach((s,i)=>{s.uid=s.id==='weekly-review'?'weekly-review@'+x.k:(s.id||('x@'+x.k+'-'+i));s.orig=x.k;s.ph=x.phase})});
 leftover.forEach(s=>{s.uid=s.id;s.orig=R1_END;s.ph='r1'});
 /* ----- Custom study hours ("Regenerate plan") ----- */
@@ -174,7 +244,7 @@ function ruleHours(r,k,d){if(r.xmasOff&&(k==='2026-12-25'||k==='2027-01-01'))ret
   if(inHol)return r.hol;return r.wd[(d.getUTCDay()+6)%7]}
 let overflow=leftover.slice();
 function applyRule(r){
-  const F=r.from;const past=days.filter(x=>x.k<F),fut=days.filter(x=>x.k>=F);if(!fut.length)return;
+  const F=r.from;const past=days.filter(x=>x.k<F),fut=days.filter(x=>x.k>=F&&x.phase!=='m');if(!fut.length)return;
   const overdue=[];past.forEach(x=>{x.slots=x.slots.filter(s=>{if(done[s.uid]||!s.id)return true;overdue.push(s);return false});x.h=x.slots.length});
   const queue=[...overdue,...overflow,...fut.flatMap(x=>x.slots.filter(s=>s.id))];overflow=[];
   let qi=0;
@@ -229,16 +299,18 @@ window.addEventListener('hashchange',route);
 function sessionHref(s,x){return `${BASE}session.html?id=${s.id}&d=${x.k}&lang=${LANG}${s.topics?'&topics='+s.topics:''}`}
 function slotHTML(x,s,i){const uid=s.uid,id='c-'+uid.replace(/[^a-zA-Z0-9-]/g,'_');const name=s.s==='mix'?(s.kick?T.kick:T.rev):S[s.s].es;
   const q=quiz[uid];const qb=q?` <span class="qb ${level(q.p)}">${q.p}%</span>`:'';
-  const inner=`<span class="sn" style="color:${COL(s.s)}">${name} · 1 h${s.moved?' · ↻ '+T.moved:''}</span><span class="tp">${esc(s.t)}${s.id?' →':''}${qb}</span><span class="dt">${esc(s.dt)}</span>`;
+  const inner=`<span class="sn" style="color:${COL(s.s)}">${s.tm?s.tm+' · ':''}${name} · 1 h${s.moved?' · ↻ '+T.moved:''}</span><span class="tp">${esc(s.t)}${s.id?' →':''}${qb}</span><span class="dt">${esc(s.dt)}</span>`;
   return `<li class="slot" data-s="${s.s}"><input type="checkbox" id="${id}" data-id="${uid}" aria-label="${esc(s.t)}" ${done[uid]?'checked':''}><span class="rail" style="background:${COL(s.s)}"></span>${s.id?`<a class="sl-body" href="${sessionHref(s,x)}">${inner}</a>`:`<div class="sl-body">${inner}</div>`}</li>`}
-const PHN=p=>T.PH[p];const PHC={r1:'p-r1',r2:'p-r2',f:'p-f'};
+const PHN=p=>T.PH[p]||p;const PHC={r1:'p-r1',r2:'p-r2',f:'p-f',m:'p-f'};
+function examHTML(x){return (x.exams||[]).map(e=>`<li class="slot exam-it"><span class="ex-ic">${ic('exam')}</span><span class="rail" style="background:var(--ink)"></span><div class="sl-body"><span class="sn" style="color:var(--ink)">MOCK · ${e.t}–${hm(e.t,e.m)} · ${durT(e.m)}</span><span class="tp">${esc(e.n)}</span></div></li>`).join('')}
+const dayList=x=>(x.h||(x.exams||[]).length)?`<ul class="slots">${examHTML(x)}${x.slots.map((s,i)=>slotHTML(x,s,i)).join('')}</ul>`:null;
 
 /* ----- Today card (rendered inside the Today view by dashboard.js) ----- */
 function renderToday(){
   const el=$('today');if(!el)return;
   let x=days.find(d=>d.k===todayK),label=T.todayLabel;
   if(!x){if(todayK<days[0].k){x=days[0];label=T.firstDay}else x=null}
-  const list=x?(x.h?`<ul class="slots">${x.slots.map((s,i)=>slotHTML(x,s,i)).join('')}</ul>`:`<p class="rest-note">${T.todayOff}</p>`):`<p class="rest-note">${T.finished}</p>`;
+  const list=x?(dayList(x)||`<p class="rest-note">${T.todayOff}</p>`):`<p class="rest-note">${T.finished}</p>`;
   el.innerHTML=`<div class="when"><p class="eyebrow">${label}</p><b>${x?fmt(x.d):'Mocks'}</b><span class="num" style="color:var(--muted);font-size:.85rem">${x?x.h+' h · '+PHN(x.phase):''}</span></div><div style="min-width:0">${list}</div>`;
 }
 
@@ -246,23 +318,23 @@ function renderToday(){
 const r1h=days.filter(x=>x.phase==='r1').reduce((a,x)=>a+x.h,0),r2h=days.filter(x=>x.phase!=='r1').reduce((a,x)=>a+x.h,0);
 function renderReparto(){
   $('stats').innerHTML=T.stats(TOTAL,days.length,r1h,r2h).map(([b,s])=>`<div class="stat"><b class="num">${b}</b><span>${s}</span></div>`).join('');
-  const W=1000,H=150,x0=20,x1=980,N=Math.round((EXAM-START)/864e5);const X=d=>x0+(x1-x0)*((d-START)/864e5)/N;
+  const TE=add(END,1),W=1000,H=150,x0=20,x1=980,N=Math.round((TE-START)/864e5);const X=d=>x0+(x1-x0)*((d-START)/864e5)/N;
   const seg=(a,b,c,label,sub)=>`<rect x="${X(a)}" y="58" width="${X(b)-X(a)-3}" height="26" rx="6" style="fill:${c}"/><text x="${X(a)+8}" y="76" style="fill:var(--surface);font:700 13px var(--f-display)">${label}</text><text x="${X(a)}" y="104" style="fill:var(--muted);font:11px var(--f-mono)">${sub}</text>`;
   let s=`<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${T.routeAria}">`;
-  for(let d=new Date(START);d<=EXAM;d=add(d,1)){if(d.getUTCDay()===1)s+=`<line x1="${X(d)}" x2="${X(d)}" y1="44" y2="52" style="stroke:var(--line)"/><text x="${X(d)}" y="38" text-anchor="middle" style="fill:var(--muted);font:10px var(--f-mono)">${d.getUTCDate()} ${MES[d.getUTCMonth()]}</text>`}
+  for(let d=new Date(START);d<=TE;d=add(d,1)){if(d.getUTCDay()===1)s+=`<line x1="${X(d)}" x2="${X(d)}" y1="44" y2="52" style="stroke:var(--line)"/><text x="${X(d)}" y="38" text-anchor="middle" style="fill:var(--muted);font:10px var(--f-mono)">${d.getUTCDate()} ${MES[d.getUTCMonth()]}</text>`}
   const R2S=add(pd(R1_END),1),FS=add(pd(R2_END),1),HOL=pd(DEF_RULE.holFrom);
   s+=seg(START,R2S,'var(--accent)',T.r1Label,T.r1Sub+r1h+' h');
   if(R2S<FS)s+=seg(R2S,FS,'var(--warn)',T.r2Label,T.r2Sub);
-  if(FS<EXAM)s+=`<rect x="${X(FS)}" y="58" width="${X(EXAM)-X(FS)-3}" height="26" rx="6" style="fill:var(--ok)"/><text x="${X(FS)}" y="120" style="fill:var(--muted);font:11px var(--f-mono)">${T.sprint}</text>`;
+  if(FS<TE)s+=`<rect x="${X(FS)}" y="58" width="${X(TE)-X(FS)-3}" height="26" rx="6" style="fill:var(--ok)"/><text x="${X(TE)-3}" y="120" text-anchor="end" style="fill:var(--ink);font:700 11px var(--f-mono)">${T.examL}</text>`;
   if(HOL>START&&HOL<EXAM)s+=`<line x1="${X(HOL)}" x2="${X(HOL)}" y1="52" y2="132" style="stroke:var(--ink);stroke-dasharray:3 3"/><text x="${X(HOL)-6}" y="140" text-anchor="end" style="fill:var(--ink);font:600 11px var(--f-mono)">${T.holidays}</text>`;
-  const ex=X(EXAM);s+=`<circle cx="${ex-6}" cy="71" r="12" style="fill:var(--ink)"/><path d="M${ex-11} 71l4 4 7-8" style="fill:none;stroke:var(--bg);stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round"/><text x="${ex-6}" y="104" text-anchor="end" style="fill:var(--ink);font:700 12px var(--f-mono)">${T.examL}</text>`;
-  if(todayUTC>=START&&todayUTC<=EXAM){const tx=X(todayUTC);s+=`<path d="M${tx} 56l-5-8h10z" style="fill:var(--ink)"/><text x="${tx+8}" y="18" style="fill:var(--ink);font:700 11px var(--f-mono)">${T.todayL}</text><line x1="${tx}" x2="${tx}" y1="22" y2="48" style="stroke:var(--ink)"/>`}
+  const ex=X(EXAM)+12;s+=`<circle cx="${ex-6}" cy="71" r="12" style="fill:var(--ink)"/><path d="M${ex-11} 71l4 4 7-8" style="fill:none;stroke:var(--bg);stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round"/>`;
+  if(todayUTC>=START&&todayUTC<=TE){const tx=X(todayUTC);s+=`<path d="M${tx} 56l-5-8h10z" style="fill:var(--ink)"/><text x="${tx+8}" y="18" style="fill:var(--ink);font:700 11px var(--f-mono)">${T.todayL}</text><line x1="${tx}" x2="${tx}" y1="22" y2="48" style="stroke:var(--ink)"/>`}
   $('route').innerHTML=s+'</svg>';
   {let m=$('routeM');if(!m){m=document.createElement('div');m.id='routeM';m.className='route-m';$('route').after(m)}
    const pct=Math.max(0,Math.min(100,100*((todayUTC-START)/864e5)/N));
    const row=(c,l,sub)=>`<li style="--c:${c}"><b>${l}</b><span>${sub}</span></li>`;
-   m.innerHTML=`<div class="rm-bar"><i style="width:${pct}%"></i>${todayUTC>=START&&todayUTC<=EXAM?`<em style="left:${pct}%">${T.todayL}</em>`:''}</div><ol>`+
-     row('var(--accent)',T.r1Label,T.r1Sub+r1h+' h')+row('var(--warn)',T.r2Label,T.r2Sub)+(FS<EXAM?row('var(--ok)',T.sprint.toUpperCase(),`${FS.getUTCDate()} – ${END.getUTCDate()} ${MES[END.getUTCMonth()]}`):'')+row('var(--ink)',T.examL,'')+`</ol><p class="note">${T.holidays}</p>`}
+   m.innerHTML=`<div class="rm-bar"><i style="width:${pct}%"></i>${todayUTC>=START&&todayUTC<=TE?`<em style="left:${pct}%">${T.todayL}</em>`:''}</div><ol>`+
+     row('var(--accent)',T.r1Label,T.r1Sub+r1h+' h')+row('var(--warn)',T.r2Label,T.r2Sub)+(FS<TE?row('var(--ok)',T.sprint.toUpperCase(),`${FS.getUTCDate()} – ${END.getUTCDate()} ${MES[END.getUTCMonth()]}`):'')+row('var(--ink)',T.examL,'')+`</ol><p class="note">${T.holidays}</p>`}
   // weekly
   {const weeks=[];const mon=d=>add(d,-((d.getUTCDay()+6)%7));
   days.forEach(x=>{const m=iso(mon(x.d));let w=weeks.find(w=>w.m===m);if(!w){w={m,d:mon(x.d),c:{}};weeks.push(w)}x.slots.forEach(s=>w.c[s.s]=(w.c[s.s]||0)+1)});
@@ -270,7 +342,7 @@ function renderReparto(){
   let s=`<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${T.weeklyAria}">`;
   for(let v=0;v<=max;v+=7)s+=`<line x1="${L}" x2="${W-R}" y1="${Y(v)}" y2="${Y(v)}" style="stroke:var(--line)"/><text x="${L-6}" y="${Y(v)+4}" text-anchor="end">${v}h</text>`;
   weeks.forEach((w,i)=>{let acc=0;const x=L+i*bw+bw*.18,ww=bw*.64;
-    [...ORDER,'mix'].forEach(k=>{const v=w.c[k]||0;if(!v)return;s+=`<rect x="${x}" y="${Y(acc+v)}" width="${ww}" height="${Y(acc)-Y(acc+v)-1}" style="fill:${COL(k)}"><title>${k==='mix'?T.review:S[k].es}: ${v} h</title></rect>`;acc+=v});
+    [...ORDX,'mix'].forEach(k=>{const v=w.c[k]||0;if(!v)return;s+=`<rect x="${x}" y="${Y(acc+v)}" width="${ww}" height="${Y(acc)-Y(acc+v)-1}" style="fill:${COL(k)}"><title>${k==='mix'?T.review:S[k].es}: ${v} h</title></rect>`;acc+=v});
     s+=`<text x="${x+ww/2}" y="${Y(acc)-5}" text-anchor="middle" style="fill:var(--ink);font-weight:600">${acc}</text>${bw>=44||i%2===0?`<text x="${x+ww/2}" y="${H-B+16}" text-anchor="middle">${w.d.getUTCDate()} ${MES[w.d.getUTCMonth()]}</text>`:''}`});
   $('weekly').innerHTML=s+`<text x="${L}" y="${H-4}">${T.weekStart}</text></svg>`;}
   // by subject
@@ -286,30 +358,30 @@ function renderReparto(){
 /* ----- Calendar view ----- */
 const chip=(k,attrs='')=>`<button type="button" class="chip" data-k="${k}" ${attrs}><span class="badge" style="background:${COL(k)}">${ic(k)}</span>${k==='mix'?T.mixName:S[k].es}</button>`;
 function renderCalendar(){
-  $('legend').innerHTML=[...ORDER,'mix'].map(k=>chip(k,'tabindex="-1" style="cursor:default"')).join('')+`<span class="legend-phase" style="align-self:center"><span><i class="sw" style="background:var(--ink)"></i>${T.examLegend}</span><span><i class="sw" style="background:var(--grid);border:1px solid var(--line)"></i>${T.restLegend}</span></span>`;
+  $('legend').innerHTML=[...ORDX,'mix'].map(k=>chip(k,'tabindex="-1" style="cursor:default"')).join('')+`<span class="legend-phase" style="align-self:center"><span><i class="sw" style="background:var(--ink)"></i>${T.examLegend}</span><span><i class="sw" style="background:var(--grid);border:1px solid var(--line)"></i>${T.restLegend}</span></span>`;
   const byK=Object.fromEntries(days.map(x=>[x.k,x]));
-  const MONTHS=[];for(let y=START.getUTCFullYear(),m=START.getUTCMonth();y*12+m<=EXAM.getUTCFullYear()*12+EXAM.getUTCMonth();m++){if(m>11){m=0;y++}MONTHS.push([y,m])}
+  const MONTHS=[];for(let y=START.getUTCFullYear(),m=START.getUTCMonth();y*12+m<=END.getUTCFullYear()*12+END.getUTCMonth();m++){if(m>11){m=0;y++}MONTHS.push([y,m])}
   $('cal').innerHTML=MONTHS.map(([y,m])=>{
     const first=D(y,m,1),off=(first.getUTCDay()+6)%7,n=new Date(Date.UTC(y,m+1,0)).getUTCDate();
     let g=T.DOWS.map(x=>`<div class="dow">${x}</div>`).join('');
     for(let i=0;i<off;i++)g+='<div class="cell empty"></div>';
     for(let i=1;i<=n;i++){const d=D(y,m,i),k=iso(d),x=byK[k];
-      if(k===iso(EXAM)){g+=`<div class="cell exam" title="Mocks"><span>${i}</span><span class="h">MOCK</span></div>`;continue}
+      if(k===iso(EXAM)&&!x){g+=`<div class="cell exam" title="Mocks"><span>${i}</span><span class="h">MOCK</span></div>`;continue}
       if(!x){g+=`<div class="cell off"><span>${i}</span></div>`;continue}
-      const cls=['cell'];if(!x.h)cls.push('rest');if(k===todayK)cls.push('today-c');
-      g+=`<button type="button" class="${cls.join(' ')}" data-go="${k}" aria-label="${fmt(d)}: ${x.h} ${T.hours}"><span>${i}</span><span><span class="h">${x.h?x.h+'h':T.off}</span><span class="strip">${x.slots.map(s=>`<i style="background:${COL(s.s)};opacity:${done[s.uid]?.35:1}"></i>`).join('')}</span></span></button>`}
+      const cls=['cell'];const nx=(x.exams||[]).length;if(nx)cls.push('exam');else if(!x.h)cls.push('rest');if(k===todayK)cls.push('today-c');
+      g+=`<button type="button" class="${cls.join(' ')}" data-go="${k}" aria-label="${fmt(d)}: ${x.h} ${T.hours}"><span>${i}</span><span><span class="h">${x.h?x.h+'h':nx?'MOCK':T.off}</span><span class="strip">${x.slots.map(s=>`<i style="background:${COL(s.s)};opacity:${done[s.uid]?.35:1}"></i>`).join('')}</span></span></button>`}
     return `<div class="month"><h3>${MESL[m]} ${y}</h3><div class="mgrid">${g}</div></div>`}).join('');
   const weeks=[];const mon=d=>add(d,-((d.getUTCDay()+6)%7));
   days.forEach(x=>{const m=iso(mon(x.d));let w=weeks.find(w=>w.m===m);if(!w){w={m,list:[]};weeks.push(w)}w.list.push(x)});
   $('plan').innerHTML=weeks.map((w,i)=>{const a=w.list[0].d,b=w.list[w.list.length-1].d,h=w.list.reduce((s,x)=>s+x.h,0);
     const phases=[...new Set(w.list.map(x=>x.phase))].map(p=>`<span class="phase-pill ${PHC[p]}">${PHN(p)}</span>`).join('');
     return `<div class="week"><div class="week-h"><h3>${T.week} ${i+1}</h3><span class="meta num">${a.getUTCDate()} ${MES[a.getUTCMonth()]} – ${b.getUTCDate()} ${MES[b.getUTCMonth()]} · ${h} h</span>${phases}</div><div class="days">${w.list.map(x=>{
-      const body=x.h?`<ul class="slots">${x.slots.map((s,i)=>slotHTML(x,s,i)).join('')}</ul>`:`<p class="rest-note">${T.dayOff}${x.k.endsWith('-12-25')?' '+T.xmas:x.k.endsWith('-01-01')?' '+T.ny:''}</p>`;
+      const body=dayList(x)||`<p class="rest-note">${T.dayOff}${x.k.endsWith('-12-25')?' '+T.xmas:x.k.endsWith('-01-01')?' '+T.ny:''}</p>`;
       return `<article class="day${x.k===todayK?' is-today':''}" id="d-${x.k}"><div class="day-h"><b>${fmt(x.d)}</b><span>${x.h} h</span></div>${body}</article>`}).join('')}</div></div>`}).join('');
   applyFilter();
 }
 let active=null;
-$('filters').innerHTML=`<button type="button" class="chip" data-k="all" aria-pressed="true">${T.all}</button>`+ORDER.map(k=>chip(k,'aria-pressed="false"')).join('');
+$('filters').innerHTML=`<button type="button" class="chip" data-k="all" aria-pressed="true">${T.all}</button>`+ORDX.map(k=>chip(k,'aria-pressed="false"')).join('');
 function applyFilter(){
   document.querySelectorAll('#plan .slot').forEach(li=>li.hidden=!!active&&li.dataset.s!==active);
   document.querySelectorAll('#plan .day').forEach(d=>d.hidden=!!active&&!d.querySelector('.slot:not([hidden])'));
@@ -370,14 +442,14 @@ document.addEventListener('keydown',e=>{if(e.key==='Escape'){if(!cfm.hidden)cfCl
 const CL=LANG==='es'?{
   w:['¡Bien hecho!','¡Genial!','¡Una menos!','¡Así se hace!','¡Crack!'],
   left:n=>n===1?'Solo te queda 1 por hoy. ¡A por ella!':`Te quedan ${n} por hoy. Vamos con la siguiente:`,quizS:p=>`Mini test: ${p}%`,
-  dayT:'¡Día completado!',dayS:'Enhorabuena: hoy has cumplido el plan entero. Así es como llegas preparada al 11 de enero.',
+  dayT:'¡Día completado!',dayS:'Enhorabuena: hoy has cumplido el plan entero. Así es como llegas preparada a los mocks.',
   extraQ:'¿Te quedan 30 minutos y energía?',extraS:'Adelanta la siguiente sesión: cada una que haces antes es un colchón para los días complicados y te pone por encima del plan.',
   extraTag:d=>`De ${d}`,go:'Empezar ahora →',goX:'Adelantar esta →',later:'En un rato',enough:'Por hoy suficiente 😌',
   endT:'¡Plan completado entero!',endS:'Has hecho todas las sesiones. Repasa tus temas flojos y descansa antes de los mocks.',ok:'Cerrar',pts:'+10 puntos'
 }:{
   w:['Well done!','Great job!','One down!','Nailed it!','Awesome!'],
   left:n=>n===1?'Just 1 left for today. Go for it!':`${n} left for today. On to the next one:`,quizS:p=>`Mini test: ${p}%`,
-  dayT:'Day complete!',dayS:'Congratulations: you did the whole plan for today. This is exactly how you walk into 11 January ready.',
+  dayT:'Day complete!',dayS:'Congratulations: you did the whole plan for today. This is exactly how you walk into the mocks ready.',
   extraQ:'Got 30 more minutes and some energy?',extraS:'Get ahead with the next session: every one you do early is a cushion for busy days and puts you ahead of the plan.',
   extraTag:d=>`From ${d}`,go:'Start now →',goX:'Get ahead →',later:'In a bit',enough:'Enough for today 😌',
   endT:'Whole plan complete!',endS:'You’ve done every session. Review your weak topics and rest before the mocks.',ok:'Close',pts:'+10 points'
@@ -460,6 +532,7 @@ function renderSettings(){
   <div class="panel"><h3>${st.holH}</h3><div class="row2"><label>${st.from}<input id="holFrom" class="inp" type="date" value="${r.holFrom}" min="${iso(START)}" max="${iso(END)}"></label><label>${st.to}<input id="holTo" class="inp" type="date" value="${r.holTo}" min="${iso(START)}" max="${iso(END)}"></label></div>
     <div class="stps">${step('hol',r.hol,st.holHours)}</div>
     <label class="chk"><input id="xmasOff" type="checkbox" ${r.xmasOff?'checked':''}> ${st.xmas}</label><label class="chk"><input id="half" type="checkbox" ${r.half?'checked':''}> ${st.half}</label></div>
+  <div class="panel" id="mkPanel"></div>
   <div class="panel" id="setPrev"></div>
   <div class="actions" id="setAct"></div>`;
   const read=()=>({wd:[0,1,2,3,4,5,6].map(i=>+$('wd'+i).textContent),hol:+$('hol').textContent,holFrom:$('holFrom').value||r.holFrom,holTo:$('holTo').value||r.holTo,xmasOff:$('xmasOff').checked,half:$('half').checked});
@@ -470,9 +543,9 @@ function renderSettings(){
     if(mode==='confirm')a.innerHTML=`<div class="confirm-box"><b>${st.sure}</b><span>${st.sureNote}</span><div class="actions"><button type="button" class="btn warn" data-a="yes">${st.yes}</button><button type="button" class="btn ghost" data-a="no">${st.no}</button></div></div>`;
     else if(mode==='reset')a.innerHTML=`<div class="confirm-box"><b>${st.resetSure}</b><div class="actions"><button type="button" class="btn warn" data-a="reset-yes">${st.resetYes}</button><button type="button" class="btn ghost" data-a="no">${st.no}</button></div></div>`;
     else a.innerHTML=`<button type="button" class="btn" data-a="regen">${st.regen}</button>${(HS.rules||[]).length?`<button type="button" class="btn ghost" data-a="reset">${st.reset}</button>`:''}<button type="button" class="btn ghost" data-a="saveName">${st.saveName}</button>`}
-  preview();actions();
+  preview();actions();mkPanel(false);
   $('settings').oninput=preview;
-  $('settings').onclick=e=>{const b=e.target.closest('button');if(!b)return;
+  $('settings').onclick=e=>{const b=e.target.closest('button');if(!b)return;if(b.dataset.mk){mkAct(b);return}
     if(b.dataset.st){const el=$(b.dataset.st);const max=b.dataset.st==='hol'?8:6;el.textContent=Math.max(0,Math.min(max,+el.textContent+ +b.dataset.d));preview();return}
     const a=b.dataset.a;
     if(a==='regen')actions('confirm');else if(a==='reset')actions('reset');else if(a==='no')actions();
@@ -480,8 +553,30 @@ function renderSettings(){
     else if(a==='yes'){HS.name=$('setName').value.trim()||'Carlota';HS.rules=(HS.rules||[]).filter(x=>x.from<F).concat([Object.assign(read(),{from:F})]);store(HKEY,HS);store(MOVES_KEY,{});location.hash='hoy';location.reload()}
     else if(a==='reset-yes'){delete HS.rules;store(HKEY,HS);store(MOVES_KEY,{});location.hash='hoy';location.reload()}};
 }
+/* ----- Settings: adjust the mock timetable (all exams; each student only gets the ones for their subjects) ----- */
+const MKS=ESL?{h:'Calendario de mocks',note:'Tu plan desde el final de la Ronda 2 se organiza alrededor de estos exámenes: cada uno tiene sus sesiones en los días anteriores y un repaso final la víspera.',btn:'Ajustar calendario',save:'Guardar y rehacer el plan',add:'+ Añadir examen',reset:'Volver al calendario del colegio',cancel:'Cancelar',del:'Quitar',date:'Fecha',time:'Hora',min:'Minutos',subj:'Asignatura',name:'Nombre del examen',custom:'Calendario modificado por ti.',sci:'Science (Biología, Química y Física)',none:'Sin exámenes de tus asignaturas.',bad:'Revisa las filas marcadas: falta la fecha, la hora o la asignatura.'}
+ :{h:'Mock timetable',note:'From the end of Round 2, your plan is built around these exams: each one gets its sessions in the days before it and a final review the day before.',btn:'Adjust timetable',save:'Save and rebuild the plan',add:'+ Add exam',reset:'Back to the school timetable',cancel:'Cancel',del:'Remove',date:'Date',time:'Time',min:'Minutes',subj:'Subject',name:'Exam name',custom:'Timetable changed by you.',sci:'Science (Biology, Chemistry and Physics)',none:'No exams for your subjects.',bad:'Check the highlighted rows: date, time or subject is missing.'};
+let mkEdit=null;
+const mkSubjects=()=>[...ALL_SUBJ.filter(k=>!SCI.includes(k)).map(k=>[k,S[k].es]),['sci',MKS.sci],['lit',S.lit?S.lit.es:'Literature'],['soc',S.soc?S.soc.es:'Social Studies']];
+function mkPanel(edit){const el=$('mkPanel');if(!el)return;const custom=!!(load(MKEY).list||[]).length;
+  if(!edit){mkEdit=null;el.innerHTML=`<h3>${MKS.h}</h3><p class="note">${MKS.note}</p>${MK.length?`<ul class="mk-list">${MK.map(e=>`<li><b>${fmt(pd(e.d))} · ${e.t}</b><span>${esc(e.n)} · ${durT(e.m)}</span></li>`).join('')}</ul>`:`<p class="note">${MKS.none}</p>`}${custom?`<p class="note">${MKS.custom}</p>`:''}<div class="actions"><button type="button" class="btn ghost" data-mk="edit">📅 ${MKS.btn}</button></div>`;return}
+  mkEdit=mkEdit||MOCKS.map(e=>Object.assign({},e));
+  const opts=v=>mkSubjects().map(([k,n])=>`<option value="${k}"${k===v?' selected':''}>${esc(n)}</option>`).join('');
+  el.innerHTML=`<h3>${MKS.h}</h3><p class="note">${MKS.note}</p><div class="mk-ed">${mkEdit.map((e,i)=>`<div class="mk-row" data-i="${i}"><label>${MKS.date}<input class="inp" type="date" data-f="d" value="${esc(e.d||'')}"></label><label>${MKS.time}<input class="inp" type="time" data-f="t" value="${esc(e.t||'')}"></label><label>${MKS.min}<input class="inp" type="number" min="15" max="300" step="5" data-f="m" value="${+e.m||60}"></label><label>${MKS.subj}<select class="inp" data-f="k">${opts(e.k)}</select></label><label class="mk-name">${MKS.name}<input class="inp" type="text" data-f="n" value="${esc(e.n||'')}"></label><button type="button" class="btn ghost" data-mk="del" data-i="${i}">${MKS.del}</button></div>`).join('')}</div>
+  <p class="fit bad" id="mkBad" hidden>${MKS.bad}</p><div class="actions"><button type="button" class="btn ghost" data-mk="add">${MKS.add}</button><button type="button" class="btn" data-mk="save">${MKS.save}</button><button type="button" class="btn ghost" data-mk="reset">${MKS.reset}</button><button type="button" class="btn ghost" data-mk="cancel">${MKS.cancel}</button></div>`}
+function mkRead(){document.querySelectorAll('#mkPanel .mk-row').forEach(r=>{const e=mkEdit[+r.dataset.i];r.querySelectorAll('[data-f]').forEach(f=>{e[f.dataset.f]=f.dataset.f==='m'?+f.value:f.value})})}
+function mkAct(b){const a=b.dataset.mk;
+  if(a==='edit')return mkPanel(true);if(a==='cancel')return mkPanel(false);
+  mkRead();
+  if(a==='add'){const l=mkEdit[mkEdit.length-1]||{};mkEdit.push({d:l.d||'',t:'09:00',m:60,k:ORDER[0],n:''});return mkPanel(true)}
+  if(a==='del'){mkEdit.splice(+b.dataset.i,1);return mkPanel(true)}
+  if(a==='reset'){store(MKEY,{});location.hash='calendario';location.reload();return}
+  if(a==='save'){let bad=false;document.querySelectorAll('#mkPanel .mk-row').forEach(r=>{const e=mkEdit[+r.dataset.i],ok=/^\d{4}-\d\d-\d\d$/.test(e.d)&&/^\d\d:\d\d$/.test(e.t)&&e.k;r.classList.toggle('bad',!ok);if(!ok)bad=true});
+    if(bad){$('mkBad').hidden=false;return}
+    const nm=k=>(mkSubjects().find(x=>x[0]===k)||[k,k])[1];
+    store(MKEY,{list:mkEdit.map(e=>({d:e.d,t:e.t,m:+e.m||60,k:e.k,n:(e.n||'').trim()||nm(e.k)})),at:todayK});location.hash='calendario';location.reload()}}
 /* ----- Expose for the dashboard ----- */
-window.PLAN={START:iso(START),EXAM:iso(EXAM),R1_END,R2_END,PROF,overflow,mandatory,name:HS.name||'Carlota',ruleHours,DEF_RULE,HS,days,S,ORDER,COL,fmt,todayK,done,save,PH:Object.fromEntries(Object.entries(T.PH).map(([k,v])=>[k,[v,PHC[k]]])),moves,MOVES_KEY,slotHTML,renderToday,quiz,level,lang:LANG,base:BASE};
+window.PLAN={FIRST,LAST,MK,examHTML,START:iso(START),EXAM:iso(EXAM),R1_END,R2_END,PROF,overflow,mandatory,name:HS.name||'Carlota',ruleHours,DEF_RULE,HS,days,S,ORDER,COL,fmt,todayK,done,save,PH:Object.fromEntries(Object.entries(T.PH).map(([k,v])=>[k,[v,PHC[k]]])),moves,MOVES_KEY,slotHTML,renderToday,quiz,level,lang:LANG,base:BASE};
 renderReparto();renderCalendar();renderSubjects();renderSettings();
 if(PROF&&!VIEW&&PROF.tot!==mandatory().length){PROF.tot=mandatory().length;store(PKEY,PROF)}
 {let rw=innerWidth,rt;addEventListener('resize',()=>{clearTimeout(rt);rt=setTimeout(()=>{if(Math.abs(innerWidth-rw)>40){rw=innerWidth;renderReparto()}},250)})}

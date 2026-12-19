@@ -21,7 +21,7 @@ const T=ES?{
   resNoRoom:'Ya no quedan días para reagendar antes del examen.',
   undoBtn:'Volver al plan original',undoQ:'Las sesiones reagendadas volverán a su fecha original (lo que ya has marcado se mantiene).',undoYes:'Sí, volver al original',undoSure:'¿Seguro que quieres deshacer el reagendado?',
   movedNote:n=>`${n} ${n===1?'sesión reagendada':'sesiones reagendadas'} en el plan.`,
-  riskTitle:'Riesgo de cara al 11 de enero',
+  riskTitle:'Riesgo de cara a los mocks',
   riskG:'Bien encaminada',riskA:'Atención',riskR:'Riesgo alto',
   riskGd:'Con el ritmo actual llegas con todo el temario preparado.',
   riskAd:'Vas un poco justa: recupera lo retrasado esta semana.',
@@ -52,7 +52,7 @@ const T=ES?{
   resNoRoom:'There are no days left to reschedule into before the exam.',
   undoBtn:'Back to the original plan',undoQ:'Rescheduled sessions go back to their original dates (what you have ticked is kept).',undoYes:'Yes, restore the original',undoSure:'Are you sure you want to undo the rescheduling?',
   movedNote:n=>`${n} session${n===1?'':'s'} rescheduled in the plan.`,
-  riskTitle:'Risk for 11 January',
+  riskTitle:'Risk for the mocks',
   riskG:'On course',riskA:'Watch out',riskR:'High risk',
   riskGd:'At this pace you will have the whole syllabus ready.',
   riskAd:'It is getting tight: catch up on overdue sessions this week.',
@@ -281,15 +281,16 @@ function render(){
   const mLeft=mItems.filter(t=>!P.done[t.s.uid]).length;
   const href=(s,x)=>`${P.base}session.html?id=${s.id}&d=${x.k}&lang=${P.lang}${s.topics?'&topics='+s.topics:''}`;
   const card=({s,x})=>{const dn=!!P.done[s.uid];const q=P.quiz&&P.quiz[s.uid];const nm=s.s==='mix'?(s.kick?(P.lang==='es'?'Arranque':'Kick-off'):(P.lang==='es'?'Repaso':'Review')):P.S[s.s].es;
-    return `<li class="mc${dn?' is-done':''}" style="--c:${P.COL(s.s)}"><div class="mc-top"><span class="mc-sub">${nm} · 1 h</span>${q?`<span class="qb ${P.level(q.p)}">${q.p}%</span>`:''}</div>
+    return `<li class="mc${dn?' is-done':''}" style="--c:${P.COL(s.s)}"><div class="mc-top"><span class="mc-sub">${s.tm?s.tm+' · ':''}${nm} · 1 h</span>${q?`<span class="qb ${P.level(q.p)}">${q.p}%</span>`:''}</div>
       ${s.id?`<a class="mc-title" href="${href(s,x)}">${s.t}</a>`:`<span class="mc-title">${s.t}</span>`}<p class="mc-dt">${s.dt}</p>
       <div class="mc-act">${s.id?`<a class="mc-open" href="${href(s,x)}">${T.open} →</a>`:'<span></span>'}${/-r1-\d\d$/.test(s.id||'')?`<button type="button" class="mc-prc" data-practice="${s.id}" data-title="${String(s.t).replace(/"/g,'&quot;')}">🃏 ${ES?'Practicar':'Practice'}</button>`:''}<label class="mc-done"><input type="checkbox" data-id="${s.uid}" aria-label="${T.doneBtn}: ${s.t}" ${dn?'checked':''}><span>${dn?'✓ ':''}${T.doneBtn}</span></label></div></li>`};
-  const mission=mDay?(mDay.h?(mLeft===0&&mDay.k===c.K?`<p class="m-done">${T.missionDone}</p>`:'')+`<ul class="mcards">${mItems.map(card).join('')}</ul>`:`<p class="m-done">${T.missionOff}</p>`):`<p class="m-done">${T.end1}</p>`;
+  const exC=mDay?(mDay.exams||[]).map(e=>`<li class="mc" style="--c:var(--ink)"><div class="mc-top"><span class="mc-sub">MOCK · ${e.t}</span></div><span class="mc-title">📝 ${e.n}</span><p class="mc-dt">${e.m} min</p></li>`).join(''):'';
+  const mission=mDay?((mDay.h||exC)?(mLeft===0&&mDay.h&&mDay.k===c.K?`<p class="m-done">${T.missionDone}</p>`:'')+`<ul class="mcards">${exC}${mItems.map(card).join('')}</ul>`:`<p class="m-done">${T.missionOff}</p>`):`<p class="m-done">${T.end1}</p>`;
   box.innerHTML=`
   <header class="hero2" style="--st:${stColor}">
     <div class="h-deco" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
     <div class="h-main">
-      <div class="h-brand"><img src="${P.base}apple-touch-icon.png" alt=""><span>IGCSE · Mocks 11.01.27</span></div>
+      <div class="h-brand"><img src="${P.base}apple-touch-icon.png" alt=""><span>IGCSE · Mocks ${String(P.EXAM||'').slice(8,10)}.${String(P.EXAM||'').slice(5,7)}.${String(P.EXAM||'').slice(2,4)}</span></div>
       <h1>${T.hi}</h1>
       <p class="h-m1">${m1}</p><p class="h-m2">${m2}</p>
       <div class="h-chips"><span>🔥 ${T.streak(c.streak)}</span><span>⭐ ${c.xp} ${T.xp}</span><span title="${T.toNext(250-(c.xp%250))}">🏅 ${T.level(c.lvl)}<i class="lv"><i style="width:${c.lvlP}%"></i></i></span></div>

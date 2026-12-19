@@ -106,7 +106,7 @@ const m=id.match(/^([a-z]+)-(r1|r2)-(\d\d)$/);
 const subj=m?m[1]:(id.startsWith('f-')?null:null);
 const meta=[];
 if(m&&SUBJ[m[1]]){meta.push(`<span class="pill" style="background:var(--c-${m[1]})">${SUBJ[m[1]][0]}</span>`);{const L1=SUBJ[m[1]][1],ix=Array.isArray(L1)?L1.indexOf(id):+m[3]-1;meta.push(`<span class="pill ghost">${m[2]==='r1'?(ix>=0?'Round 1 · topic '+(ix+1):'Round 1 · June (not in the mock)'):'Round 2 · revision'}</span>`)}}
-else meta.push(`<span class="pill" style="background:var(--c-mix)">${id.startsWith('f-')?'Final sprint':'Plan'}</span>`);
+else meta.push(`<span class="pill" style="background:var(--c-mix)">${id.startsWith('f-')?'Final sprint':id.startsWith('mk-')?(lang==='es'?'Periodo de mocks':'Mock period'):'Plan'}</span>`);
 if(/^\d{4}-\d\d-\d\d$/.test(d)){const x=new Date(d+'T12:00:00');meta.push(`<span class="pill ghost">${DOW[x.getDay()]} ${x.getDate()} ${MON[x.getMonth()]} ${x.getFullYear()}</span>`)}
 meta.push('<span class="pill ghost">60 min</span>');
 document.getElementById('meta').innerHTML=meta.join('');
@@ -122,7 +122,7 @@ function render(md){
 const firstLine=md=>((md.match(/^#\s+(.+)$/m)||[])[1]||'').trim();
 
 if(!id){document.getElementById('doc').innerHTML='<p class="state">No session selected.</p>';}
-else fetch('content/'+id+'.md',{cache:'no-cache'}).then(r=>{if(!r.ok)throw 0;return r.text()}).then(render).catch(()=>{
+else fetch('content/'+(id.match(/^mk-([a-z]+)-\d+$/)?'mk-'+id.match(/^mk-([a-z]+)-\d+$/)[1]:id)+'.md',{cache:'no-cache'}).then(r=>{if(!r.ok)throw 0;return r.text()}).then(render).catch(()=>{
   document.getElementById('doc').innerHTML='<p class="state">This session page is not available yet.</p>'});
 
 // Weekly review: list that week's topics

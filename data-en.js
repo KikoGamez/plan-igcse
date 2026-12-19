@@ -16,7 +16,7 @@ DATA.T={
  DIA:['Sun','Mon','Tue','Wed','Thu','Fri','Sat'],DOWS:['M','T','W','T','F','S','S'],
  kickT:'Kick-off: get organised',kickD:'Download syllabuses and past papers, set up folders, the error log and Anki.',
  revT:'Weekly review',revD:'Flashcards for the whole week + 10 mixed questions. Update the error log.',
- freeT:'Free review',freeD:'Unfinished or weakest topics.',
+ freeT:'Backup: catch-up or review',freeD:'Catch up on overdue sessions. If you are up to date, review your weakest topics.',bkName:'Backup',
  stats:(t,d,r1,r2)=>[[t+' h','of study in total'],[d+' days','from 16 Nov to the last mock'],[r1+' h','Round 1: whole syllabus'],[r2+' h','Round 2 and mock period']],
  routeAria:'Phases: Round 1 from 16 Nov to 30 Dec, Round 2 from 31 Dec to 8 Jan, from 30 December topic revision and each exam’s past papers; mocks 13–22 January',
  r1Label:'ROUND 1 · whole syllabus',r1Sub:'16 Nov → 29 Dec · ',r2Label:'ROUND 2 · past papers',r2Sub:'31 Dec → 8 Jan',sprint:'revision and mocks',holidays:'22 Dec · holidays: 4 h/day',examL:'13 Jan · MOCKS',todayL:'TODAY',
@@ -106,7 +106,7 @@ DATA.METHOD=`
 </div>
 
 <h3 class="m-h">The last days</h3>
-<div class="panel"><ul class="m-steps"><li><b>From 30 December:</b> a second pass over the syllabus, two topics per session, for the subjects whose mocks come first. Each mock’s past papers go in the week before it, and the day before each mock you revise that subject.</li><li><b>The night before:</b> get your equipment ready (black pens, pencil, rubber, ruler, compasses, protractor, calculator with batteries), check the timetable and go to bed early.</li><li><b>In the exam:</b> read every question, start with what you know, watch the clock (about 1 minute per mark) and leave 5 minutes to check.</li></ul></div>
+<div class="panel"><ul class="m-steps"><li><b>After Round 1:</b> once Round 1 is finished, a second pass over the syllabus: one or two topics per session depending on your hours, up to each subject’s exam. Each mock’s past papers go in the week before it, and the day before each mock you revise that subject. Spare hours are backup: to catch up on delays or revise your weakest topics.</li><li><b>The night before:</b> get your equipment ready (black pens, pencil, rubber, ruler, compasses, protractor, calculator with batteries), check the timetable and go to bed early.</li><li><b>In the exam:</b> read every question, start with what you know, watch the clock (about 1 minute per mark) and leave 5 minutes to check.</li></ul></div>
 `;
 DATA.T.nav.ajustes='Settings';DATA.T.navSub.ajustes='Study hours';
 DATA.T.views.ajustes=['Settings','Study hours','Choose how many hours to study each day. When you regenerate, everything still to do (overdue included) is spread from today with the new hours; what is done stays done.'];
@@ -115,7 +115,7 @@ DATA.T.set={nameH:'Name',nameNote:'Shown in the messages on the Today screen. Us
  days:['Monday','Tuesday','Wednesday','Thursday','Friday','Saturday','Sunday'],
  holH:'Holidays',from:'From',to:'To',holHours:'Hours per day in the holidays',xmas:'Days off on 25 December and 1 January',half:'Half days on 24 and 31 December',
  prevH:'Does everything fit?',cap:'Hours available from today',need:'Sessions left',
- fits:n=>n>0?`Everything fits, with ${n} h spare for free review.`:'Everything fits exactly.',short:n=>`${n} h short: not everything fits. Add hours to make it.`,
+ fits:(r,b)=>r+b>0?`Everything fits. The rest of the time: ${r} h of topic revision and ${b} h of backup for delays.`:'Everything fits exactly.',short:n=>`${n} h short: not everything fits. Add hours to make it.`,
  applies:d=>`Changes apply from ${d}. Earlier days don’t change.`,
  regen:'Regenerate plan',reset:'Back to the original hours',saveName:'Save the name only',
  sure:'Are you sure you want to regenerate the plan?',sureNote:'Sessions still to do, overdue ones included, will be spread again from today with these hours. What you have done is kept.',yes:'Yes, regenerate',no:'Cancel',

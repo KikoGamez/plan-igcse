@@ -16,7 +16,7 @@ DATA.T={
  DIA:['Dom','Lun','Mar','Mié','Jue','Vie','Sáb'],DOWS:['L','M','X','J','V','S','D'],
  kickT:'Arranque: organizar el material',kickD:'Descargar syllabus y past papers, preparar carpetas, cuaderno de errores y Anki.',
  revT:'Repaso semanal',revD:'Flashcards de toda la semana + 10 preguntas mezcladas. Actualizar el cuaderno de errores.',
- freeT:'Repaso libre',freeD:'Temas pendientes o más débiles.',
+ freeT:'Backup: retrasos o repaso',freeD:'Recupera las sesiones atrasadas. Si vas al día, repasa tus temas más flojos.',bkName:'Backup',
  stats:(t,d,r1,r2)=>[[t+' h','de estudio en total'],[d+' días','del 16-nov al último mock'],[r1+' h','Ronda 1: todo el temario'],[r2+' h','Ronda 2 y periodo de mocks']],
  routeAria:'Fases: Ronda 1 del 16-nov al 29-dic; desde el 30-dic, repaso de temas y past papers de cada examen; mocks del 13 al 22 de enero',
  r1Label:'RONDA 1 · todo el temario',r1Sub:'16 nov → 29 dic · ',r2Label:'RONDA 2 · past papers',r2Sub:'31 dic → 8 ene',sprint:'repaso y mocks',holidays:'22 dic · vacaciones: 4 h/día',examL:'13 ene · MOCKS',todayL:'HOY',
@@ -106,7 +106,7 @@ DATA.METHOD=`
 </div>
 
 <h3 class="m-h">Los últimos días</h3>
-<div class="panel"><ul class="m-steps"><li><b>Desde el 30 de diciembre:</b> segunda vuelta al temario, dos temas por sesión, empezando por las asignaturas que tienen antes el mock. Los past papers de cada mock van en la semana anterior, y la víspera de cada examen repasas esa asignatura.</li><li><b>La noche antes:</b> prepara el material (bolígrafos negros, lápiz, goma, regla, compás, transportador, calculadora con pilas), mira el horario y acuéstate pronto.</li><li><b>En el examen:</b> lee todas las preguntas, empieza por lo que sabes, vigila el reloj (aprox. 1 minuto por punto) y deja 5 minutos para revisar.</li></ul></div>
+<div class="panel"><ul class="m-steps"><li><b>Después de la ronda 1:</b> en cuanto acabas la ronda 1, segunda vuelta al temario: uno o dos temas por sesión según las horas que tengas, hasta el examen de cada asignatura. Los past papers de cada mock van en la semana anterior y la víspera de cada examen repasas esa asignatura. Las horas que sobran son de backup: para recuperar retrasos o repasar lo más flojo.</li><li><b>La noche antes:</b> prepara el material (bolígrafos negros, lápiz, goma, regla, compás, transportador, calculadora con pilas), mira el horario y acuéstate pronto.</li><li><b>En el examen:</b> lee todas las preguntas, empieza por lo que sabes, vigila el reloj (aprox. 1 minuto por punto) y deja 5 minutos para revisar.</li></ul></div>
 `;
 DATA.T.nav.ajustes='Ajustes';DATA.T.navSub.ajustes='Horas de estudio';
 DATA.T.views.ajustes=['Ajustes','Horas de estudio','Elige cuántas horas quieres estudiar cada día. Al regenerar, todo lo pendiente (incluido lo retrasado) se reparte desde hoy con las nuevas horas; lo ya hecho no cambia.'];
@@ -115,7 +115,7 @@ DATA.T.set={nameH:'Nombre',nameNote:'Aparece en los mensajes de la pantalla Hoy.
  days:['Lunes','Martes','Miércoles','Jueves','Viernes','Sábado','Domingo'],
  holH:'Vacaciones',from:'Desde',to:'Hasta',holHours:'Horas al día en vacaciones',xmas:'Libres el 25 de diciembre y el 1 de enero',half:'Media jornada el 24 y el 31 de diciembre',
  prevH:'¿Cabe todo?',cap:'Horas disponibles desde hoy',need:'Sesiones pendientes',
- fits:n=>n>0?`Cabe todo y sobran ${n} h, que serán de repaso libre.`:'Cabe todo justo.',short:n=>`Faltan ${n} h: no cabe todo. Añade horas para llegar.`,
+ fits:(r,b)=>r+b>0?`Cabe todo. El resto del tiempo: ${r} h de repaso de temas y ${b} h de backup para retrasos.`:'Cabe todo justo.',short:n=>`Faltan ${n} h: no cabe todo. Añade horas para llegar.`,
  applies:d=>`Los cambios se aplican desde el ${d}. Los días anteriores no cambian.`,
  regen:'Regenerar plan',reset:'Volver a las horas originales',saveName:'Guardar solo el nombre',
  sure:'¿Seguro que quieres regenerar el plan?',sureNote:'Las sesiones pendientes y las retrasadas se repartirán de nuevo desde hoy con estas horas. Lo que ya has hecho se mantiene.',yes:'Sí, regenerar',no:'Cancelar',

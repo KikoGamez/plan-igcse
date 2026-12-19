@@ -95,7 +95,7 @@ function layout(P,order,o){o=o||{};
   const s1=Math.max(0,N1-c1),s2=Math.max(0,N2-c2);
   return {days:all,N1,N2,c1,c2,need:N1+N2,hours:all.reduce((a,x)=>a+x.h,0),short:s1+Math.max(0,s2-Math.max(0,c1-N1)),r1short:s1,fits:s1+Math.max(0,s2-Math.max(0,c1-N1))===0}}
 window.IGLayout=(P,order)=>layout(P,order.filter(k=>S[k]));
-const FREE=()=>({s:'mix',t:T.freeT,dt:T.freeD});
+const FREE=()=>({s:'mix',t:T.freeT,dt:T.freeD,bk:true});
 function placeProf(LYdays,R1,R2,fk){LYdays.forEach(x=>{const slots=[];
     if(x.phase==='f'){const src=(FINAL[fk.keys[fk.i++]]||[]).filter(s=>ORDER.includes(s.s));slots.push(...src.slice(0,x.h))}
     else{const st=x.phase==='r1'?R1:R2,used=new Set();
@@ -113,7 +113,7 @@ function genBase(R1,R2,from,to){for(let d=new Date(from);d<=to;d=add(d,1)){
     let n=h;const st=phase==='r1'?R1:R2,used=new Set(),tail=[];
     if(k==='2026-11-16'){slots.push({s:'mix',t:T.kickT,dt:T.kickD,kick:true,id:'kickoff'});n--}
     if(phase==='r1'&&d.getUTCDay()===0&&n>0){tail.push({s:'mix',t:T.revT,dt:T.revD,id:'weekly-review'});n--}
-    for(let i=0;i<n;i++){let q=st,p=pick(st,used,n-i);if(!p&&phase==='r1'&&st!==R2){q=R2;p=pick(R2,used,n-i)}if(!p){slots.push({s:'mix',t:T.freeT,dt:T.freeD});continue}used.add(p.s);slots.push(p);
+    for(let i=0;i<n;i++){let q=st,p=pick(st,used,n-i);if(!p&&phase==='r1'&&st!==R2){q=R2;p=pick(R2,used,n-i)}if(!p){slots.push({s:'mix',t:T.freeT,dt:T.freeD,bk:true});continue}used.add(p.s);slots.push(p);
       if(isPair(p.t)&&q.q[p.s].length){const [t,dt,id]=q.q[p.s].shift();q.pass[p.s]+=1/q.tot[p.s];slots.push({s:p.s,t,dt,id});i++}}
     slots.push(...tail);
   }
@@ -166,17 +166,24 @@ const R2DROP=new Set(['math-r2-03','math-r2-06','stats-r2-03','bio-r2-03','chem-
 /* Which past papers prepare which exam (0 = the subject's first mock, 1 = its second) */
 const PG={math:[[['math-r2-01','math-r2-02'],0],[['math-r2-04','math-r2-05'],1]],stats:[[['stats-r2-01','stats-r2-02'],0]],bio:[[['bio-r2-01','bio-r2-02'],0]],
   chem:[[['chem-r2-02'],0],[['chem-r2-01'],1]],bus:[[['bus-r2-01'],0],[['bus-r2-03'],1]],eng:[[['eng-r2-01'],0]],fr:[[['fr-r2-01'],0],[['fr-r2-03'],0]],spa:[[['spa-r2-01'],0]]};
-let FIRST=null,LAST=null,MS=null;
-if(MK.length){FIRST=MK[0].d;LAST=MK[MK.length-1].d;
+let FIRST=null,LAST=null,MS=null,MOCKH=null;
+if(MK.length){FIRST=MK[0].d;LAST=MK[MK.length-1].d;EXAM=pd(FIRST);END=pd(LAST)}
+function buildMock(){if(!MK.length)return;
   const st=days.find(x=>x.phase!=='r1'||x.slots.some(s=>s.id&&/-r2-\d\d$/.test(s.id)));MS=st?st.k:iso(add(pd(days[days.length-1].k),1));
   const lim=iso(add(pd(FIRST),-3));if(MS>lim)MS=lim;if(MS<FIX)MS=FIX;if(MS<days[0].k)MS=days[0].k;
   const cut=days.filter(x=>x.k>=MS);days.splice(days.length-cut.length);
   const fixed={};cut.forEach(x=>x.slots.forEach(s=>{if(s.id&&/-r1-\d\d$/.test(s.id))(fixed[x.k]=fixed[x.k]||[]).push(s)}));
+  /* Round 1 sessions that did not fit go first into the mock period; Round 2 and final-sprint sessions are re-planned there */
+  const late=overflow.filter(s=>s.id&&/-r1-\d\d$/.test(s.id));overflow=overflow.filter(s=>!late.includes(s)&&!(s.id&&(/-r2-\d\d$/.test(s.id)||/^f-/.test(s.id))));
   const before=new Set(days.flatMap(x=>x.slots.map(s=>s.id)).filter(Boolean));
   let HS0={};try{HS0=window.IGVIEW?(window.IGVIEW['igcse-hours-v1']||{}):(JSON.parse(localStorage.getItem('igcse-hours-v1')||'{}')||{})}catch(e){}
   const R0=Object.assign({},PROF?PROF.rule:{wd:[2,2,2,2,2,4,4],hol:4,holFrom:'2026-12-22',holTo:'2027-01-10',xmasOff:true,half:true},(HS0.rules||[]).slice(-1)[0]||{});
-  const mh=(k,d)=>{if(k>=LAST)return 0;return PROF||HS0.rules?ruleHours(R0,k,d):(k in SPECIAL?SPECIAL[k]:k>=R0.holFrom&&k<=R0.holTo?R0.hol:R0.wd[(d.getUTCDay()+6)%7])};
-  const md=[];for(let d=pd(MS);iso(d)<=LAST;d=add(d,1)){const k=iso(d),fx=(fixed[k]||[]).slice(),h=Math.max(mh(k,d),fx.length);md.push({d:new Date(d),k,h,phase:'m',fx,pp:[],rv:[],exams:MK.filter(e=>e.d===k),cnt:{}})}
+  /* After the holidays: a mock day leaves the afternoon (3 h); the school days before the first mock (short school days)
+     and the weekends inside the mock period are 6 h; nothing on the last mock day */
+  const mockAdj=(k,d,b,holTo)=>{if(k>=LAST)return 0;if(k<=holTo)return b;if(MK.some(e=>e.d===k))return 3;if(k<FIRST||[0,6].includes(d.getUTCDay()))return 6;return b};
+  MOCKH=(r,k,d)=>mockAdj(k,d,ruleHours(r,k,d),r.holTo);
+  const mh=(k,d)=>mockAdj(k,d,PROF||HS0.rules?ruleHours(R0,k,d):(k in SPECIAL?SPECIAL[k]:k>=R0.holFrom&&k<=R0.holTo?R0.hol:R0.wd[(d.getUTCDay()+6)%7]),R0.holTo);
+  const md=[];for(let d=pd(MS);iso(d)<=LAST;d=add(d,1)){const k=iso(d),fx=(fixed[k]||[]).slice();while(late.length&&fx.length<mh(k,d))fx.push(late.shift());const h=Math.max(mh(k,d),fx.length);md.push({d:new Date(d),k,h,phase:'m',fx,pp:[],rv:[],exams:MK.filter(e=>e.d===k),cnt:{}})}
   const left=x=>x.h-x.fx.length-x.pp.reduce((a,g)=>a+g.ids.length,0)-x.rv.length-(x.ev||[]).length;
   md.forEach(x=>x.fx.forEach(s=>x.cnt[s.s]=(x.cnt[s.s]||0)+1));
   /* Exam dates per subject (Science counts for Biology, Chemistry and Physics); a subject without a mock uses the last mock */
@@ -196,48 +203,53 @@ if(MK.length){FIRST=MK[0].d;LAST=MK[MK.length-1].d;
   groups.sort((a,b)=>a.E.localeCompare(b.E)||ORDER.indexOf(a.k)-ORDER.indexOf(b.k));
   groups.forEach(g=>{const n=g.ids.length,lo=iso(add(pd(g.E),-(g.win||7)));
     const okD=x=>x.k<g.E&&left(x)>=n&&!x.pp.some(p=>p.k===g.k)&&(!focus(x)||g.k==='stats'||SCI.includes(g.k));
-    let c=md.filter(x=>x.k>=lo&&okD(x));if(!c.length){c=md.filter(x=>x.k<lo&&okD(x)).slice(-1)}if(!c.length)return;
+    let c=md.filter(x=>x.k>=lo&&okD(x));if(!c.length){c=md.filter(x=>x.k<lo&&okD(x)).slice(-1)}
+    if(!c.length){g.items.forEach(([t,dt,id])=>overflow.push({s:g.k,t,dt,id,uid:id,orig:g.E,ph:'m'}));return}
     /* keep the day before another subject's exam free for that subject */
     const other=x=>{const nx=md.find(y=>y.k>x.k&&y.exams.length);return nx&&nx.k!==g.E&&iso(add(x.d,1))===nx.k&&nx.exams.some(e=>!['lit','soc'].includes(e.k))&&!nx.exams.some(e=>e.k===g.k||(e.k==='sci'&&SCI.includes(g.k)))?1:0};
     const sc=x=>(g.win?0:left(x))-3*other(x);const best=c.reduce((a,x)=>sc(x)>=sc(a)?x:a);best.pp.push(g);best.cnt[g.k]=(best.cnt[g.k]||0)+n;
     g.items.forEach(()=>{})});
-  /* 2) Topic revision, two topics per session, in syllabus order */
-  const RV={};SUBJ.forEach(k=>{const ids=S[k]?S[k].r1.map((e,i)=>[rid(k,i),e[0],i+1]):[];const L=[];for(let i=0;i<ids.length;i+=2)L.push(ids.slice(i,i+2));RV[k]=L});
-  md.forEach(x=>{(x.ev||[]).forEach(k=>{if(k==='sci')k=SCI.filter(s=>RV[s]&&RV[s].length).sort((a,b)=>RV[b].length-RV[a].length)[0];if(k&&RV[k]&&RV[k].length)x.rv.push([k,RV[k].shift()])});x.ev=[];
-    for(let i=left(x);i>0;i--){const fo=focus(x);let best=null,bs=0;
-    SUBJ.forEach(k=>{if(!RV[k].length||(x.cnt[k]||0)>=(fo&&k==='stats'?3:2))return;const E=EX[k].find(e=>e>x.k);if(!E)return;
-      const dd=Math.round((pd(E)-x.d)/864e5);if(k==='soc'&&dd>3)return;
-      const av=md.filter(y=>y.k>=x.k&&y.k<E).reduce((a,y)=>a+Math.max(0,left(y)),0);
-      let s=RV[k].length/Math.max(1,av)*(k==='bus'&&x.k<'2027-01-11'?.5:1)*(k==='soc'?.5:1);
-      if(fo)s*=k==='stats'?4:SCI.includes(k)?2:.1;
-      if(s>bs){bs=s;best=k}});
-    if(!best)break;x.rv.push([best,RV[best].shift()]);x.cnt[best]=(x.cnt[best]||0)+1}});
-  const TM={1:['17:00'],2:['17:00','18:15'],3:['10:00','11:15','17:00'],4:['10:00','11:15','17:00','18:15'],5:['10:00','11:15','12:30','17:00','18:15'],6:['10:00','11:15','12:30','16:00','17:15','18:30']};
+  /* 2) Topic revision in syllabus order: one topic per session when the hours allow it, otherwise two.
+     First the day before each exam and the Statistics weekend, then each subject spread evenly up to its first exam
+     (Business more and more towards its exams). Hours left over are backup for delays. */
+  const nT=SUBJ.reduce((a,k)=>a+(S[k]?S[k].r1.length:0),0),FREEH=md.reduce((a,x)=>a+Math.max(0,left(x)),0);
+  /* as many sessions as the hours allow, keeping about 10% as backup: some topics alone, the rest in pairs */
+  const ratio=Math.min(1,Math.floor(FREEH*.9)/Math.max(1,nT));
+  const RV={};SUBJ.forEach(k=>{const ids=S[k]?S[k].r1.map((e,i)=>[rid(k,i),e[0],i+1]):[];const n=ids.length,m=Math.min(n,Math.max(Math.ceil(n/2),Math.round(n*ratio))),L=[];
+    for(let j=0;j<m;j++)L.push(ids.slice(Math.round(j*n/m),Math.round((j+1)*n/m)));RV[k]=L.filter(g=>g.length)});
+  const want={};SUBJ.forEach(k=>want[k]=RV[k].length);
+  const put=(x,k,counted)=>{x.rv.push(k);if(!counted)x.cnt[k]=(x.cnt[k]||0)+1;want[k]--};
+  const sciNext=()=>SCI.filter(k=>want[k]>0&&ORDER.includes(k)).sort((a,b)=>want[b]-want[a]||ORDER.indexOf(a)-ORDER.indexOf(b))[0];
+  md.forEach(x=>{const ev=x.ev||[];x.ev=[];ev.forEach(k=>{if(k==='sci')k=sciNext();if(k&&want[k]>0)put(x,k,true)})});
+  md.filter(focus).forEach(x=>{for(let i=0;i<2&&want.stats>0&&left(x)>0;i++)put(x,'stats');const c=sciNext();if(c&&left(x)>0)put(x,c)});
+  const DL=k=>EX[k][0];
+  SUBJ.filter(k=>want[k]>0).sort((a,b)=>DL(a).localeCompare(DL(b))||ORDER.indexOf(a)-ORDER.indexOf(b)).forEach(k=>{
+    const W=md.filter(x=>x.k<DL(k)&&x.h>0),n=want[k];
+    for(let i=0;i<n;i++){let t=(i+.5)/n;if(k==='bus')t=Math.sqrt(t);const c=Math.min(W.length-1,Math.floor(t*W.length));
+      const ok=x=>x&&left(x)>0&&(x.cnt[k]||0)<2;
+      /* near the target day, the one with most hours still free (so backup hours end up spread out) */
+      let got=null;for(let r=0;r<W.length&&!got;r++){const near=W.slice(Math.max(0,c-r-1),c+r+2).filter(ok);if(near.length)got=near.reduce((a,x)=>left(x)>left(a)?x:a)}
+      if(!got){const W2=md.filter(x=>x.k>=DL(k)&&x.k<EX[k][EX[k].length-1]&&left(x)>0&&(x.cnt[k]||0)<2);got=W2[0]||null}
+      if(got)put(got,k)}});
+  md.forEach(x=>x.rv=x.rv.map(k=>[k,RV[k].shift()]).filter(r=>r[1]));
+  /* Start times: an exam day only has the afternoon; a short day is the evening; a long day starts in the morning */
+  const AFT=['16:00','17:15','18:30','19:45','21:00'],MOR=['10:00','11:15','12:30'];
+  const tms=(n,ex)=>ex?AFT.slice(0,n):n<=2?['17:00','18:15'].slice(0,n):MOR.slice(0,n<=4?2:3).concat(AFT).slice(0,n);
   const seq={};
   md.forEach(x=>{const out=x.fx.slice();
     x.rv.forEach(([k,pair])=>{const n=seq[k]=(seq[k]||0)+1;
       {const ts=pair.map(([id,t,i])=>`${ESL?'Tema':'Topic'} ${i}: ${t}`);out.push({s:k,t:ts.join(' + '),dt:ESL?'Estudia los apuntes de '+(pair.length>1?'estos dos temas':'este tema')+' y repasa sus flashcards.':'Study the notes for '+(pair.length>1?'these two topics':'this topic')+' and go over their flashcards.',id:`rv-${k}-${pad2(n)}`,topics:pair.map(p=>p[0]).join(',')})}});
     const pp=[];x.pp.forEach(g=>g.items.forEach(([t,dt,id])=>pp.push({s:g.k,t,dt,id})));
     if(x.h>=3)out.splice(x.fx.length,0,...pp);else out.push(...pp);
-    const tm=TM[out.length]||[];out.forEach((s,i)=>s.tm=tm[i]||'');
-    days.push({d:x.d,k:x.k,h:out.length,phase:'m',slots:out,exams:x.exams})});
-  EXAM=pd(FIRST);END=pd(LAST);R1_END=iso(add(pd(MS),-1));R2_END=R1_END;
+    let b=0;while(out.length<x.h)out.push({s:'mix',t:T.freeT,dt:T.freeD,bk:true,uid:`x@${x.k}-${b++}`});
+    const tm=tms(out.length,x.exams.length>0);out.forEach((s,i)=>s.tm=tm[i]||'');
+    out.forEach((s,i)=>{s.uid=s.uid||s.id||('x@'+x.k+'-'+i);s.orig=s.orig||x.k;s.ph=s.ph||'m'});
+    days.push({d:x.d,k:x.k,h:out.length,base:out.length,phase:'m',slots:out,exams:x.exams})});
+  R1_END=iso(add(pd(MS),-1));R2_END=R1_END;
 }
 function mkText(k,n){const L=ESL?{lit:['Literatura: textos del examen y citas clave','Relee los poemas o textos que entran y aprende citas por tema y personaje.'],soc:['Sociales: estudiar los apuntes de clase','Repasa tus apuntes y haz un esquema de cada tema.']}
   :{lit:['Literature: set texts and key quotations','Re-read the poems or texts on the exam and learn quotations by theme and character.'],soc:['Social Studies: study your class notes','Go through your notes and make an outline of each unit.']};
   return L[k]||[k,'']}
-const ORDX=ORDER.concat(['lit','soc'].filter(k=>days.some(x=>x.slots.some(s=>s.s===k))));
-/* A student's own dates and subjects replace Carlota's fixed texts */
-if(PROF){const dm=k=>{const d=pd(k);return `${d.getUTCDate()} ${MES[d.getUTCMonth()]}`},ES=LANG==='es',n=ORDER.length,fs=add(pd(R2_END),1);
-  const num=['','una','dos','tres','cuatro','cinco','seis','siete','ocho','nueve'][n]||String(n),numE=['','one','two','three','four','five','six','seven','eight','nine'][n]||String(n);
-  T.r1Sub=`${dm(iso(START))} → ${dm(R1_END)} · `;T.r2Sub=R2_END>R1_END?`${dm(iso(add(pd(R1_END),1)))} → ${dm(R2_END)}`:'';
-  T.examL=`${dm(iso(EXAM))} · MOCKS`;T.examLegend=`${dm(iso(EXAM))}: mocks`;
-  T.holidays=`${dm(PROF.rule.holFrom)} · ${ES?`vacaciones: ${PROF.rule.hol} h/día`:`holidays: ${PROF.rule.hol} h/day`}`;
-  const st0=T.stats;T.stats=(t,d,r1,r2)=>{const a=st0(t,d,r1,r2);a[1][1]=ES?`del ${dm(iso(START))} al ${dm(iso(END))}`:`from ${dm(iso(START))} to ${dm(iso(END))}`;return a};
-  T.routeAria=ES?`Fases: Ronda 1 hasta el ${dm(R1_END)}, Ronda 2 hasta el ${dm(R2_END)}, mocks el ${dm(iso(EXAM))}`:`Phases: Round 1 to ${dm(R1_END)}, Round 2 to ${dm(R2_END)}, mocks on ${dm(iso(EXAM))}`;
-  if(T.views&&T.views.reparto){const v=T.views.reparto.slice();v[2]=v[2].replace(/^Con nueve asignaturas/,`Con ${num} asignatura${n===1?'':'s'}`).replace(/^With nine subjects/,`With ${numE} subject${n===1?'':'s'}`);T.views.reparto=v}
-}
-if(FIRST){const dm=k=>{const d=pd(k);return `${d.getUTCDate()} ${MES[d.getUTCMonth()]}`};T.examL=`${dm(FIRST)}${LAST>FIRST?'–'+dm(LAST):''} · MOCKS`;T.examLegend=ESL?'examen mock':'mock exam'}
 days.forEach(x=>{x.base=x.slots.length;x.slots.forEach((s,i)=>{s.uid=s.id==='weekly-review'?'weekly-review@'+x.k:(s.id||('x@'+x.k+'-'+i));s.orig=x.k;s.ph=x.phase})});
 leftover.forEach(s=>{s.uid=s.id;s.orig=R1_END;s.ph='r1'});
 /* ----- Custom study hours ("Regenerate plan") ----- */
@@ -262,11 +274,24 @@ function applyRule(r){
     while(n>0&&qi<queue.length){let s=queue[qi];
       if(isPair(s.t)&&n<2){let j=qi+1;while(j<queue.length&&(isPair(queue[j].t)||/\(2\/2\)/.test(queue[j].t)))j++;if(j<queue.length){x.slots.push(queue.splice(j,1)[0]);n--;continue}break}
       x.slots.push(s);qi++;n--;if(isPair(s.t)&&qi<queue.length){x.slots.push(queue[qi]);qi++;n--}}
-    let f=0;while(n>0){x.slots.push({s:'mix',t:T.freeT,dt:T.freeD,uid:`x@${x.k}-${f++}`,orig:x.k,ph:x.phase});n--}
+    let f=0;while(n>0){x.slots.push({s:'mix',t:T.freeT,dt:T.freeD,bk:true,uid:`x@${x.k}-${f++}`,orig:x.k,ph:x.phase});n--}
     x.base=cap;x.h=x.slots.length}
   overflow=queue.slice(qi);
 }
 (HS.rules||[]).forEach(applyRule);
+buildMock();
+const ORDX=ORDER.concat(['lit','soc'].filter(k=>days.some(x=>x.slots.some(s=>s.s===k))));
+/* A student's own dates and subjects replace Carlota's fixed texts */
+if(PROF){const dm=k=>{const d=pd(k);return `${d.getUTCDate()} ${MES[d.getUTCMonth()]}`},ES=LANG==='es',n=ORDER.length,fs=add(pd(R2_END),1);
+  const num=['','una','dos','tres','cuatro','cinco','seis','siete','ocho','nueve'][n]||String(n),numE=['','one','two','three','four','five','six','seven','eight','nine'][n]||String(n);
+  T.r1Sub=`${dm(iso(START))} → ${dm(R1_END)} · `;T.r2Sub=R2_END>R1_END?`${dm(iso(add(pd(R1_END),1)))} → ${dm(R2_END)}`:'';
+  T.examL=`${dm(iso(EXAM))} · MOCKS`;T.examLegend=`${dm(iso(EXAM))}: mocks`;
+  T.holidays=`${dm(PROF.rule.holFrom)} · ${ES?`vacaciones: ${PROF.rule.hol} h/día`:`holidays: ${PROF.rule.hol} h/day`}`;
+  const st0=T.stats;T.stats=(t,d,r1,r2)=>{const a=st0(t,d,r1,r2);a[1][1]=ES?`del ${dm(iso(START))} al ${dm(iso(END))}`:`from ${dm(iso(START))} to ${dm(iso(END))}`;return a};
+  T.routeAria=ES?`Fases: Ronda 1 hasta el ${dm(R1_END)}, Ronda 2 hasta el ${dm(R2_END)}, mocks el ${dm(iso(EXAM))}`:`Phases: Round 1 to ${dm(R1_END)}, Round 2 to ${dm(R2_END)}, mocks on ${dm(iso(EXAM))}`;
+  if(T.views&&T.views.reparto){const v=T.views.reparto.slice();v[2]=v[2].replace(/^Con nueve asignaturas/,`Con ${num} asignatura${n===1?'':'s'}`).replace(/^With nine subjects/,`With ${numE} subject${n===1?'':'s'}`);T.views.reparto=v}
+}
+if(FIRST){const dm=k=>{const d=pd(k);return `${d.getUTCDate()} ${MES[d.getUTCMonth()]}`};T.examL=`${dm(FIRST)}${LAST>FIRST?'–'+dm(LAST):''} · MOCKS`;T.examLegend=ESL?'examen mock':'mock exam'}
 const MOVES_KEY='igcse-moves-v1';let moves={};try{moves=VIEW?JSON.parse(JSON.stringify(VIEW[MOVES_KEY]||{})):(JSON.parse(localStorage.getItem(MOVES_KEY)||'{}')||{})}catch(e){moves={}}
 (function(){const byK=Object.fromEntries(days.map(x=>[x.k,x]));const add2={};days.forEach(x=>{x.slots=x.slots.filter(s=>{const t=moves[s.uid];if(t&&t!==x.k&&byK[t]){s.moved=true;(add2[t]=add2[t]||[]).push(s);return false}return true})});days.forEach(x=>{if(add2[x.k]){let n=Math.max(0,x.slots.length+add2[x.k].length-x.base);x.slots=x.slots.filter(s=>{if(n>0&&!s.id&&!s.kick){n--;return false}return true}).concat(add2[x.k])}x.h=x.slots.length})})();
 const TOTAL=days.reduce((a,x)=>a+x.h,0);
@@ -307,7 +332,7 @@ window.addEventListener('hashchange',route);
 
 /* ----- Slots ----- */
 function sessionHref(s,x){return `${BASE}session.html?id=${s.id}&d=${x.k}&lang=${LANG}${s.topics?'&topics='+s.topics:''}`}
-function slotHTML(x,s,i){const uid=s.uid,id='c-'+uid.replace(/[^a-zA-Z0-9-]/g,'_');const name=s.s==='mix'?(s.kick?T.kick:T.rev):S[s.s].es;
+function slotHTML(x,s,i){const uid=s.uid,id='c-'+uid.replace(/[^a-zA-Z0-9-]/g,'_');const name=s.s==='mix'?(s.kick?T.kick:s.bk?T.bkName:T.rev):S[s.s].es;
   const q=quiz[uid];const qb=q?` <span class="qb ${level(q.p)}">${q.p}%</span>`:'';
   const inner=`<span class="sn" style="color:${COL(s.s)}">${s.tm?s.tm+' · ':''}${name} · 1 h${s.moved?' · ↻ '+T.moved:''}</span><span class="tp">${esc(s.t)}${s.id?' →':''}${qb}</span><span class="dt">${esc(s.dt)}</span>`;
   return `<li class="slot" data-s="${s.s}"><input type="checkbox" id="${id}" data-id="${uid}" aria-label="${esc(s.t)}" ${done[uid]?'checked':''}><span class="rail" style="background:${COL(s.s)}"></span>${s.id?`<a class="sl-body" href="${sessionHref(s,x)}">${inner}</a>`:`<div class="sl-body">${inner}</div>`}</li>`}
@@ -474,7 +499,7 @@ function nextTasks(){
   const tDay=days.find(x=>x.k===K);const tReq=tDay?tDay.slots.filter(s=>s.id):[];
   return {K,today:pend.filter(t=>t.x.k<=K),ahead:pend.filter(t=>t.x.k>K),tTot:tReq.length,tDone:tReq.filter(s=>done[s.uid]).length}
 }
-function taskCard(t,tag){const s=t.s,nm=s.s==='mix'?(s.kick?T.kick:T.rev):S[s.s].es;
+function taskCard(t,tag){const s=t.s,nm=s.s==='mix'?(s.kick?T.kick:s.bk?T.bkName:T.rev):S[s.s].es;
   return `<a class="cel-card" href="${sessionHref(s,t.x)}" style="--c:${COL(s.s)}"><span class="cel-ic">${ic(s.s)}</span><span class="cel-tx"><span class="cel-sub">${esc(nm)} · 1 h${tag?' · '+esc(tag):''}</span><b>${esc(s.t)}</b><span class="cel-dt">${esc(s.dt)}</span></span></a>`}
 function confetti(){const cols=['#FFB020','#2F5BE0','#30A46C','#E5484D','#8A4BD6','#0A94C2'];let h='<div class="cel-conf" aria-hidden="true">';
   for(let i=0;i<28;i++)h+=`<i style="left:${Math.random()*100}%;background:${cols[i%cols.length]};animation-delay:${(Math.random()*.4).toFixed(2)}s;--r:${Math.round(Math.random()*720-360)}deg;--x:${Math.round(Math.random()*120-60)}px"></i>`;
@@ -546,9 +571,10 @@ function renderSettings(){
   <div class="panel" id="setPrev"></div>
   <div class="actions" id="setAct"></div>`;
   const read=()=>({wd:[0,1,2,3,4,5,6].map(i=>+$('wd'+i).textContent),hol:+$('hol').textContent,holFrom:$('holFrom').value||r.holFrom,holTo:$('holTo').value||r.holTo,xmasOff:$('xmasOff').checked,half:$('half').checked});
-  function preview(){const nr=read();let cap=0;days.filter(x=>x.k>=F).forEach(x=>cap+=ruleHours(nr,x.k,x.d));
+  function preview(){const nr=read();let cap=0;days.filter(x=>x.k>=F).forEach(x=>cap+=x.phase==='m'&&MOCKH?MOCKH(nr,x.k,x.d):ruleHours(nr,x.k,x.d));
     const need=mandatory().filter(s=>!done[s.uid]).length;const diff=cap-need;
-    $('setPrev').innerHTML=`<h3>${st.prevH}</h3><div class="kv"><span>${st.cap}</span><b class="num">${cap} h</b><span>${st.need}</span><b class="num">${need} h</b></div><p class="fit ${diff>=0?'ok':'bad'}">${diff>=0?st.fits(diff):st.short(-diff)}</p><p class="note">${st.applies(fmt(new Date(F+'T00:00:00Z')))}</p>`}
+    const rvN=days.filter(x=>x.k>=F).reduce((a,x)=>a+x.slots.filter(s=>s.id&&/^rv-/.test(s.id)&&!done[s.uid]).length,0);
+    $('setPrev').innerHTML=`<h3>${st.prevH}</h3><div class="kv"><span>${st.cap}</span><b class="num">${cap} h</b><span>${st.need}</span><b class="num">${need} h</b></div><p class="fit ${diff>=0?'ok':'bad'}">${diff>=0?st.fits(Math.min(diff,rvN),Math.max(0,diff-rvN)):st.short(-diff)}</p><p class="note">${st.applies(fmt(new Date(F+'T00:00:00Z')))}</p>`}
   function actions(mode){const a=$('setAct');
     if(mode==='confirm')a.innerHTML=`<div class="confirm-box"><b>${st.sure}</b><span>${st.sureNote}</span><div class="actions"><button type="button" class="btn warn" data-a="yes">${st.yes}</button><button type="button" class="btn ghost" data-a="no">${st.no}</button></div></div>`;
     else if(mode==='reset')a.innerHTML=`<div class="confirm-box"><b>${st.resetSure}</b><div class="actions"><button type="button" class="btn warn" data-a="reset-yes">${st.resetYes}</button><button type="button" class="btn ghost" data-a="no">${st.no}</button></div></div>`;

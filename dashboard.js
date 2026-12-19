@@ -216,7 +216,7 @@ function planMoves(c){
 }
 
 const fd=d=>ES?P.fmt(d).replace(/^./,ch=>ch.toLowerCase()):P.fmt(d);
-function nmOf(s){return s.s==='mix'?(s.kick?(ES?'Arranque':'Kick-off'):(ES?'Repaso':'Review')):P.S[s.s].es}
+function nmOf(s){return s.s==='mix'?(s.kick?(ES?'Arranque':'Kick-off'):s.bk?'Backup':(ES?'Repaso':'Review')):P.S[s.s].es}
 function options(t,K){
   const nm=t.s.s;
   return P.days.filter(x=>x.k>=K&&x.k<=(P.R2_END||'2027-01-08')&&x.base>0).map(x=>{
@@ -281,7 +281,7 @@ function render(){
   const mItems=mDay?mDay.slots.map((s,i)=>({s,i,x:mDay})).sort((a,b)=>(!!P.done[a.s.uid])-(!!P.done[b.s.uid])||a.i-b.i):[];
   const mLeft=mItems.filter(t=>!P.done[t.s.uid]).length;
   const href=(s,x)=>`${P.base}session.html?id=${s.id}&d=${x.k}&lang=${P.lang}${s.topics?'&topics='+s.topics:''}`;
-  const card=({s,x})=>{const dn=!!P.done[s.uid];const q=P.quiz&&P.quiz[s.uid];const nm=s.s==='mix'?(s.kick?(P.lang==='es'?'Arranque':'Kick-off'):(P.lang==='es'?'Repaso':'Review')):P.S[s.s].es;
+  const card=({s,x})=>{const dn=!!P.done[s.uid];const q=P.quiz&&P.quiz[s.uid];const nm=s.s==='mix'?(s.kick?(P.lang==='es'?'Arranque':'Kick-off'):s.bk?'Backup':(P.lang==='es'?'Repaso':'Review')):P.S[s.s].es;
     return `<li class="mc${dn?' is-done':''}" style="--c:${P.COL(s.s)}"><div class="mc-top"><span class="mc-sub">${s.tm?s.tm+' · ':''}${nm} · 1 h</span>${q?`<span class="qb ${P.level(q.p)}">${q.p}%</span>`:''}</div>
       ${s.id?`<a class="mc-title" href="${href(s,x)}">${s.t}</a>`:`<span class="mc-title">${s.t}</span>`}<p class="mc-dt">${s.dt}</p>
       <div class="mc-act">${s.id?`<a class="mc-open" href="${href(s,x)}">${T.open} →</a>`:'<span></span>'}${/-r1-\d\d$/.test(s.id||'')?`<button type="button" class="mc-prc" data-practice="${s.id}" data-title="${String(s.t).replace(/"/g,'&quot;')}">🃏 ${ES?'Practicar':'Practice'}</button>`:''}<label class="mc-done"><input type="checkbox" data-id="${s.uid}" aria-label="${T.doneBtn}: ${s.t}" ${dn?'checked':''}><span>${dn?'✓ ':''}${T.doneBtn}</span></label></div></li>`};

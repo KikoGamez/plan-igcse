@@ -267,7 +267,11 @@ function ruleHours(r,k,d){if(r.xmasOff&&(k==='2026-12-25'||k==='2027-01-01'))ret
 let overflow=leftover.slice();
 function applyRule(r){
   const F=r.from;const past=days.filter(x=>x.k<F),fut=days.filter(x=>x.k>=F&&x.phase!=='m');if(!fut.length)return;
-  const overdue=[];past.forEach(x=>{x.slots=x.slots.filter(s=>{if(done[s.uid]||!s.id)return true;overdue.push(s);return false});x.h=x.slots.length});
+  // which past sessions were still pending when the rule was set: frozen in r.od, so marking one done later
+  // does not send it back to its old day and pull a new session into today
+  if(!Array.isArray(r.od)){r.od=[];past.forEach(x=>x.slots.forEach(s=>{if(s.id&&!done[s.uid])r.od.push(s.uid)}));odNew=true}
+  const od=new Set(r.od);
+  const overdue=[];past.forEach(x=>{x.slots=x.slots.filter(s=>{if(!s.id||!od.has(s.uid))return true;overdue.push(s);return false});x.h=x.slots.length});
   const queue=[...overdue,...overflow,...fut.flatMap(x=>x.slots.filter(s=>s.id))];overflow=[];
   let qi=0;
   for(const x of fut){const cap=ruleHours(r,x.k,x.d);x.slots=[];let n=cap;
@@ -278,7 +282,9 @@ function applyRule(r){
     x.base=cap;x.h=x.slots.length}
   overflow=queue.slice(qi);
 }
+let odNew=false;
 (HS.rules||[]).forEach(applyRule);
+if(odNew)store(HKEY,HS);
 buildMock();
 const ORDX=ORDER.concat(['lit','soc'].filter(k=>days.some(x=>x.slots.some(s=>s.s===k))));
 /* A student's own dates and subjects replace Carlota's fixed texts */
